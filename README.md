@@ -8,6 +8,10 @@ La app de Nícol para prepararse al examen de ingreso a la Normal de Camiri (ESF
 - Mini simulacro, práctica por ámbito, reto de 3 vidas y repaso de errores, con el sustento de cada respuesta.
 - **El camino de Nícol:** cada día que cumple la meta de 20 preguntas, su personaje avanza un paso; son 40 pasos (Puente del Parapetí, Mitad del camino, Mirador de la serranía) hasta la ESFM Camiri.
 - Ejercicios de razonamiento que se generan solos, rachas diarias, niveles, sonidos y confeti.
+- **Mensajes de ánimo:** en cada parada del camino (pasos 10, 20, 30 y 40) se abre una carta motivadora; los sobres quedan en el camino para releerlos. Los textos están en `LETTERS`, dentro de `index.html`, y se pueden personalizar.
+- **Recordatorio diario:** agrega a Google Calendar (o como archivo .ics en iPhone) un aviso diario a la hora que ella elija, hasta el 15 de febrero.
+- **Compartir mi avance:** arma un mensaje de WhatsApp con su paso, racha, nivel, meta del día y aciertos por ámbito.
+- 60 preguntas de habilidades socioemocionales (antes 30).
 - El nombre se puede cambiar con «Cambiar nombre», al pie de la pantalla de inicio.
 - Se instala como app en el celular y funciona sin internet después de abrirla una vez.
 

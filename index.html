@@ -63,6 +63,24 @@ a{color:inherit;text-underline-offset:3px}
 .dt.on{fill:var(--yel);stroke:#a87f14}
 .dt.big{stroke-width:3}
 .tnote{margin:8px 0 0}
+.tacts{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.tact{display:inline-flex;align-items:center;gap:8px;font-weight:700;color:var(--ink)}
+.tact svg{width:18px;height:18px;flex:none;color:var(--acc)}
+.tact:hover{border-color:var(--ink)}
+.env{cursor:pointer}
+.env:focus{outline:none}
+.env:focus-visible .envi>rect:first-child{stroke:var(--yel);stroke-width:2.5px}
+.env.fresh .envi{animation:envp 1.3s ease-in-out infinite}
+@keyframes envp{0%,100%{transform:scale(1)}50%{transform:scale(1.2)}}
+.letter{text-align:left;background:#fff8e6;color:#2b2218;border:1px solid #e6d3a6;border-radius:12px;padding:14px 16px 12px;margin:16px 0 6px;box-shadow:0 6px 16px rgba(0,0,0,.12);transform:rotate(-.6deg)}
+.letter .lh{margin:0 0 6px;font-size:13px;font-weight:700;letter-spacing:.05em;text-transform:uppercase;color:#a0651f}
+.letter .lt{margin:0;font:700 19px/1.4 Kalam,"Segoe Print",cursive}
+.letter .lf{margin:10px 0 0;text-align:right;font:700 16px/1.2 Kalam,"Segoe Print",cursive;color:#6a5235}
+.lst{margin:0;color:var(--mut);font-size:14px;font-weight:700}
+.tlab{display:block;font-weight:700;margin:14px 0 4px}
+.note.small{font-size:14px;margin-top:12px}
+.note.small .lnk{padding:4px 0;min-height:0;font-size:14px}
+@media (prefers-reduced-motion:reduce){.env.fresh .envi{animation:none}}
 .nmi{width:100%;font-family:inherit;font-weight:700;font-size:21px;line-height:1.3;padding:10px 14px;border-radius:12px;border:1.5px solid var(--line);background:var(--bg);color:var(--ink);margin-top:4px}
 .nmi:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
 .hud{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
@@ -421,7 +439,16 @@ ${braid}
 <g transform="translate(0 -84)"><rect x="${-pw / 2}" y="-11" width="${pw}" height="20" rx="10" fill="#1d4b37" stroke="#f3cb4e" stroke-width="1.5"/><text x="0" y="4" text-anchor="middle" font-size="12.5" font-weight="700" fill="#f4f7f2" style="paint-order:normal;stroke:none">${name}</text></g>
 </g>`;
   }
-  function svg(done, name, from) {
+  const ENV = { 10: [-30, -30], 20: [-30, -30], 30: [-30, -30], 40: [-36, -26] };
+  function envelope(k, open, fresh) {
+    const lbl = open ? `Leer el mensaje de ${STATIONS[k]}` : `Mensaje cerrado: se abre al llegar a ${STATIONS[k]}`;
+    const body = '<rect x="-10" y="-7" width="20" height="14" rx="2.2" fill="#fffaf0" stroke="#b08d4f" stroke-width="1.3"/>';
+    const inner = open
+      ? `<path d="M-10 -5.8 L0 -15 L10 -5.8 Z" fill="#fbefd2" stroke="#b08d4f" stroke-width="1.3" stroke-linejoin="round"/><rect x="-7" y="-12.5" width="14" height="11" rx="1" fill="#ffffff" stroke="#d6c294" stroke-width=".8"/><path d="M-4.5 -9.5 H4.5 M-4.5 -6.8 H3" stroke="#c9b27e" stroke-width=".9" stroke-linecap="round"/>${body}<path d="M-10 6.6 L-1.8 -.4 M10 6.6 L1.8 -.4" stroke="#d6c294" stroke-width="1"/><path d="M0 3.6 C-3.6 .8 -2.7 -2.3 0 -.8 C2.7 -2.3 3.6 .8 0 3.6 Z" fill="#e0533d"/>`
+      : `${body}<path d="M-10 -6.2 L0 1.6 L10 -6.2" fill="none" stroke="#b08d4f" stroke-width="1.3" stroke-linejoin="round"/><circle cx="0" cy="1.4" r="3" fill="#d9573f"/><path d="M-1.3 1.4 H1.3" stroke="#f6c9bd" stroke-width=".9" stroke-linecap="round"/>`;
+    return `<g class="env${open ? ' open' : ''}${fresh ? ' fresh' : ''}" data-act="letter" data-s="${k}" role="button" tabindex="0" aria-label="${lbl}"><g class="envi"><rect x="-16" y="-19" width="32" height="30" fill="transparent"/>${inner}</g></g>`;
+  }
+  function svg(done, name, from, read) {
     const at = Math.max(0, Math.min(TOTAL, done));
     const pts = []; for (let i = 0; i <= TOTAL; i++) pts.push(P(i / TOTAL).map(r1));
     const [ax, ay] = pts[at];
@@ -434,7 +461,7 @@ ${braid}
     const [bx, by] = P(0.25), [mx, my] = P(0.75);
     const ang = Math.atan2(P(0.27)[1] - P(0.23)[1], P(0.27)[0] - P(0.23)[0]) * 180 / Math.PI;
     const stars = [[60, 30], [140, 60], [230, 24], [330, 48], [420, 20], [520, 52], [610, 28], [700, 58], [790, 22], [880, 44]].map(([x, y]) => `<circle cx="${x}" cy="${y}" r="1.6"/>`).join('');
-    return `<svg class="tsvg" viewBox="0 0 ${W} ${H}" role="img" aria-label="Camino de ${name} a la ESFM: paso ${at} de ${TOTAL}">
+    return `<svg class="tsvg" viewBox="0 0 ${W} ${H}" role="group" aria-label="Camino de ${name} a la ESFM: paso ${at} de ${TOTAL}">
 <defs><filter id="avo" x="-30%" y="-15%" width="160%" height="130%" color-interpolation-filters="sRGB"><feMorphology in="SourceAlpha" operator="dilate" radius="1.15" result="d"/><feFlood flood-color="#ffffff" flood-opacity=".9"/><feComposite in2="d" operator="in" result="o"/><feMerge><feMergeNode in="o"/><feMergeNode in="SourceGraphic"/></feMerge></filter><linearGradient id="tsk" x1="0" y1="0" x2="0" y2="1"><stop offset="0" style="stop-color:var(--sk1)"/><stop offset="1" style="stop-color:var(--sk2)"/></linearGradient></defs>
 <rect width="${W}" height="${H}" fill="url(#tsk)"/>
 <g style="fill:var(--star)">${stars}</g>
@@ -455,6 +482,7 @@ ${building(858, 178)}
 ${dots}
 ${lab(10, 0, 34)}${lab(20, 13, 52)}${lab(30, -4, 34, 'end')}
 <text x="904" y="206" text-anchor="middle" class="tl${at >= TOTAL ? ' done' : ''}">ESFM Camiri</text>
+${[10, 20, 30, 40].map(k => { const [x, y] = pts[k], [dx, dy] = ENV[k], open = k <= at; return `<g transform="translate(${r1(x + dx)} ${r1(y + dy)}) scale(1.25)">${envelope(k, open, open && !(read && read[k]))}</g>`; }).join('')}
 <g class="walker" data-x="${ax}" data-y="${ay}" transform="translate(${ax} ${ay - 2})">${avatar(name)}</g>
 </svg>`;
   }
@@ -673,13 +701,13 @@ const DISC = ['Física', 'Matemática', 'Química', 'Geografía', 'Psicología',
 const LET = 'ABCD';
 const META = 85, GOAL = 20;
 const EXAM = new Date(2027, 0, 19); // fecha estimada: repite el calendario 2026
-const LVN = ['Postulante', 'Aprendiz', 'Constante', 'Lector atento', 'Mente lógica', 'Estudiante dedicado', 'Futuro maestro', 'Maestro en camino', 'Casi en la Normal', 'Listo para el examen', 'Imparable'];
+const LVN = ['Postulante', 'Aprendiz', 'Constante', 'Lectora atenta', 'Mente lógica', 'Estudiante dedicada', 'Futura maestra', 'Maestra en camino', 'Casi en la Normal', 'Lista para el examen', 'Imparable'];
 const FRASES = [
   'Cada pregunta que respondes hoy es una que no te sorprenderá en el examen.',
-  'No tienes que ser el mejor de todos; solo un poco mejor que ayer.',
+  'No tienes que ser la mejor de todos; solo un poco mejor que ayer.',
   'Diez minutos hoy valen más que tres horas la noche antes del examen.',
   'Equivocarte aquí es entrenar. Hoy entrena.',
-  'Tu comunidad necesita buenos maestros. Prepárate para ser uno.',
+  'Tu comunidad necesita buenas maestras. Prepárate para ser una.',
   'La constancia le gana a la suerte.',
   'Cada racha empieza con un día. Que hoy sea ese día.',
   'Leer con calma también se entrena.',
@@ -690,6 +718,14 @@ const FRASES = [
   'Un error entendido vale más que un acierto con suerte.',
   'Tu meta está más cerca que ayer.'
 ];
+// Mensajes de ánimo que se abren al llegar a cada parada del camino (se pueden personalizar).
+const LETTER_FROM = 'Quienes creemos en ti';
+const LETTERS = {
+  10: n => `${n}: ya cruzaste el primer puente. Lo más difícil era empezar, y lo hiciste. Diez días de práctica dicen mucho de ti; sigue así, un día a la vez.`,
+  20: n => `Ya vas por la mitad, ${n}. Todo lo que aprendiste en estos veinte días ya es tuyo y nadie te lo quita. Si algún día te cuesta, recuerda por qué empezaste: tu meta te está esperando.`,
+  30: n => `Desde este mirador ya se ve la ESFM. Llegaste hasta aquí con constancia, y la constancia es lo que hace a una buena maestra. Faltan diez pasos: confía en ti, estás más preparada de lo que crees.`,
+  40: n => `¡Llegaste, ${n}! Cuarenta días de esfuerzo te trajeron hasta la puerta de la Normal. Estamos muy orgullosos de ti. Ahora entra al examen con calma y con la frente en alto: ya demostraste que puedes, futura maestra.`
+};
 const MODES = {
   sim: { t: 'Simulacro completo', n: { CL: 30, RL: 30, CG: 20, HSE: 20 }, min: 120, exam: true },
   mini: { t: 'Mini simulacro', n: { CL: 6, RL: 6, CG: 4, HSE: 4 }, min: 24, exam: true },
@@ -707,6 +743,8 @@ const I = {
   heart: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.5s-7.5-4.6-7.5-10.4A4.2 4.2 0 0 1 12 7.4a4.2 4.2 0 0 1 7.5 2.7c0 5.8-7.5 10.4-7.5 10.4z" fill="currentColor"/></svg>',
   redo: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19.5 12.5a7.5 7.5 0 1 1-2.2-5.4M19.5 4v4.6h-4.6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>',
   book: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 5.5c3-1.2 5.6-1 8.5 1 2.9-2 5.5-2.2 8.5-1v13c-3-1.2-5.6-1-8.5 1-2.9-2-5.5-2.2-8.5-1z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M12 6.5v13" stroke="currentColor" stroke-width="2"/></svg>',
+  bell: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 16.5V11a6 6 0 0 1 12 0v5.5l1.6 2.2H4.4z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M10 21a2.2 2.2 0 0 0 4 0" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>',
+  share: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8.3 10.8l7.4-4.1M8.3 13.2l7.4 4.1" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.8" cy="5.6" r="2.8" fill="currentColor"/><circle cx="6.2" cy="12" r="2.8" fill="currentColor"/><circle cx="17.8" cy="18.4" r="2.8" fill="currentColor"/></svg>',
   down: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 10.5l5 5 5-5M5 20h14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>'
 };
 let BANK = [], TX = {}, TXL = [], HSES = [];
@@ -750,7 +788,7 @@ function daysLeft() { const t = new Date(); t.setHours(0, 0, 0, 0); return Math.
 const nm = () => (st.name || 'Nícol').trim() || 'Nícol';
 const goalDays = () => Object.values(st.days || {}).filter(n => n >= GOAL).length;
 const steps = () => Math.min(TRAIL.TOTAL, goalDays());
-const STATION_MSG = { 10: '¡Cruzó el Puente del Parapetí!', 20: '¡Llegó a la mitad del camino!', 30: 'Llegó al Mirador de la serranía: ya se ve la ESFM.', 40: '¡Llegó a la ESFM Camiri! Ahora a mantener el ritmo hasta el examen.' };
+const STATION_MSG = { 1: '¡Su primer paso! Así empiezan los grandes caminos.', 10: '¡Cruzó el Puente del Parapetí!', 20: '¡Llegó a la mitad del camino!', 30: 'Llegó al Mirador de la serranía: ya se ve la ESFM.', 40: '¡Llegó a la ESFM Camiri! Ahora a mantener el ritmo hasta el examen.' };
 function frase() { const t = new Date(), y = new Date(t.getFullYear(), 0, 0); return FRASES[Math.floor((t - y) / 864e5) % FRASES.length]; }
 
 // ── Sonido y vibración
@@ -882,7 +920,9 @@ function milestone(b) {
   if (!b.g && today() >= GOAL) {
     const raw = goalDays(), p = Math.min(TRAIL.TOTAL, raw), extra = up ? `Además subiste al nivel ${L.n}: ${L.name}. ` : '';
     if (raw > TRAIL.TOTAL) return cele({ t: `¡Meta del día cumplida, ${n}!`, big: '¡Ya en la ESFM!', sub: 'Hoy sumaste otro día de preparación para el examen.', m: `${extra}${pl(sk, 'día')} de racha. Cada día más cerca.` });
-    return cele({ t: `¡Meta del día cumplida, ${n}!`, big: `Paso ${p} de ${TRAIL.TOTAL}`, sub: STATION_MSG[p] || `${n} avanzó un paso en su camino a la ESFM.`, m: `${extra}${pl(sk, 'día')} de racha. Cada día más cerca.` });
+    const letter = LETTERS[p] ? p : 0;
+    if (letter) { st.read = st.read || {}; st.read[letter] = true; save(); }
+    return cele({ t: `¡Meta del día cumplida, ${n}!`, big: `Paso ${p} de ${TRAIL.TOTAL}`, sub: STATION_MSG[p] || `${n} avanzó un paso en su camino a la ESFM.`, m: `${extra}${pl(sk, 'día')} de racha. Cada día más cerca.`, letter });
   }
   if (up) return cele({ t: `¡Subiste de nivel, ${n}!`, big: `Nivel ${L.n}`, sub: L.name, m: 'Cada respuesta te acerca a la Normal. Sigue así.' });
 }
@@ -1052,7 +1092,58 @@ function areaBars() {
 function trailBand() {
   const n = nm(), p = steps(), td = today(), dl = daysLeft();
   const hoy = td >= GOAL ? 'hoy ya avanzó' : `hoy: ${Math.min(td, GOAL)}/${GOAL} para avanzar`;
-  return `<section class="in trailw"><div class="thead"><h2>El camino de ${esc(n)} a la ESFM</h2><p class="tmeta"><b>Paso ${p} de ${TRAIL.TOTAL}</b> · ${hoy}${dl > 0 ? ` · ${dl} días para el examen (fecha estimada: 19 de enero)` : ''}</p></div><div class="trail" id="trail">${TRAIL.svg(p, esc(n))}</div><p class="note tnote">Cada día que cumples la meta de ${GOAL} preguntas, ${esc(n)} avanza un paso. Son ${TRAIL.TOTAL} pasos hasta la ESFM.</p></section>`;
+  return `<section class="in trailw"><div class="thead"><h2>El camino de ${esc(n)} a la ESFM</h2><p class="tmeta"><b>Paso ${p} de ${TRAIL.TOTAL}</b> · ${hoy}${dl > 0 ? ` · ${dl} días para el examen (fecha estimada: 19 de enero)` : ''}</p></div><div class="trail" id="trail">${TRAIL.svg(p, esc(n), undefined, st.read || {})}</div><p class="note tnote">Cada día que cumples la meta de ${GOAL} preguntas, ${esc(n)} avanza un paso. Son ${TRAIL.TOTAL} pasos hasta la ESFM, y en cada parada te espera un mensaje.</p><div class="tacts"><button class="chipb tact" data-act="remind">${I.bell}Recordatorio diario</button><button class="chipb tact" data-act="share">${I.share}Compartir mi avance</button></div></section>`;
+}
+const letterCard = k => `<div class="letter"><p class="lh">Un mensaje para ti</p><p class="lt">${esc(LETTERS[k](nm()))}</p><p class="lf">— ${esc(LETTER_FROM)}</p></div>`;
+function openLetter(k) {
+  const p = steps();
+  if (!LETTERS[k]) return;
+  if (k > p) { SND.tap(); toast(`Este mensaje se abre en ${TRAIL.STATIONS[k]}: te ${k - p === 1 ? 'falta' : 'faltan'} ${pl(k - p, 'paso')}.`); return; }
+  st.read = st.read || {}; st.read[k] = true; save();
+  S.dlg = { letter: k }; SND.tap(); render();
+}
+const pad2 = v => String(v).padStart(2, '0');
+const isIOS = () => /iPad|iPhone|iPod/.test(navigator.userAgent) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+function remindTimes(hhmm) {
+  const [h, m] = (/^\d{1,2}:\d{2}$/.test(hhmm || '') ? hhmm : '19:00').split(':').map(Number);
+  const a = new Date(); a.setHours(h, m, 0, 0); const b = new Date(a.getTime() + 20 * 60000);
+  const f = d => `${d.getFullYear()}${pad2(d.getMonth() + 1)}${pad2(d.getDate())}T${pad2(d.getHours())}${pad2(d.getMinutes())}00`;
+  return [f(a), f(b)];
+}
+const REMIND_TXT = () => `${nm()}, hoy te toca tu paso`;
+const REMIND_INFO = 'Responde 20 preguntas y avanza un paso hacia la ESFM.';
+function gcalUrl(hhmm) {
+  const [a, b] = remindTimes(hhmm);
+  let tz = ''; try { tz = Intl.DateTimeFormat().resolvedOptions().timeZone || ''; } catch (e) { }
+  const q = new URLSearchParams({ action: 'TEMPLATE', text: REMIND_TXT(), dates: `${a}/${b}`, details: `${REMIND_INFO}\n${APP_URL}`, recur: 'RRULE:FREQ=DAILY;UNTIL=20270216T035959Z' });
+  if (tz) q.set('ctz', tz);
+  return `https://calendar.google.com/calendar/render?${q}`;
+}
+function icsText(hhmm) {
+  const [a, b] = remindTimes(hhmm), e = t => t.replace(/\\/g, '\\\\').replace(/[;,]/g, m => '\\' + m).replace(/\n/g, '\\n');
+  const fold = l => { let o = ''; while (l.length > 70) { o += l.slice(0, 70) + '\r\n '; l = l.slice(70); } return o + l; };
+  const now = new Date().toISOString().replace(/[-:]/g, '').replace(/\.\d+/, '');
+  return ['BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//Nicol avanza//ES', 'CALSCALE:GREGORIAN', 'METHOD:PUBLISH', 'BEGIN:VEVENT',
+    `UID:nicol-avanza-${Date.now()}@jhongith.github.io`, `DTSTAMP:${now}`, `DTSTART:${a}`, `DTEND:${b}`, 'RRULE:FREQ=DAILY;UNTIL=20270215T235959',
+    `SUMMARY:${e(REMIND_TXT())}`, `DESCRIPTION:${e(`${REMIND_INFO} ${APP_URL}`)}`, `URL:${APP_URL}`,
+    'BEGIN:VALARM', 'ACTION:DISPLAY', `DESCRIPTION:${e(REMIND_TXT())}`, 'TRIGGER:PT0M', 'END:VALARM', 'END:VEVENT', 'END:VCALENDAR'].map(fold).join('\r\n') + '\r\n';
+}
+function downloadIcs(hhmm) {
+  try {
+    const u = URL.createObjectURL(new Blob([icsText(hhmm)], { type: 'text/calendar;charset=utf-8' }));
+    const a = D.createElement('a'); a.href = u; a.download = 'recordatorio-nicol.ics'; D.body.appendChild(a); a.click(); a.remove();
+    setTimeout(() => URL.revokeObjectURL(u), 60000);
+  } catch (e) { toast('No se pudo crear el archivo del recordatorio.'); }
+}
+function shareText() {
+  const p = steps(), td = today(), L = lvOf(st.pts), sk = streak();
+  const out = ['¡Hola! Así va mi preparación para la ESFM Camiri:', `📍 Voy en el paso ${p} de ${TRAIL.TOTAL} de mi camino`, `🔥 Racha: ${pl(sk, 'día')} seguido${sk === 1 ? '' : 's'}`, `🎯 Hoy: ${Math.min(td, GOAL)} de ${GOAL} preguntas${td >= GOAL ? ' ✅' : ''}`, `⭐ Nivel ${L.n}: ${L.name}`];
+  const acc = ORD.filter(a => st.area[a] && st.area[a].n).map(a => `${AREAS[a].c} ${pct(st.area[a].ok, st.area[a].n)} %`);
+  if (acc.length) out.push(`📊 Aciertos: ${acc.join(' · ')}`);
+  const best = st.hist.filter(h => h.m === 'sim').reduce((m, h) => Math.max(m, pct(h.ok, h.n)), -1);
+  if (best >= 0) out.push(`📝 Mejor simulacro: ${best}/100`);
+  out.push('Cada día más cerca 💪');
+  return out.join('\n');
 }
 let waved = false;
 function wave(w, delay) {
@@ -1164,7 +1255,15 @@ function vDlg() {
   }
   if (d.cele) {
     const c = d.cele;
-    return box(`<div class="cele"><p class="ct">${esc(c.t)}</p><p class="cb">${esc(c.big)}</p><p class="cs">${esc(c.sub)}</p><p class="cm">${esc(c.m)}</p><button class="btn" data-act="dclose">¡Sigamos!</button></div>`, c.t);
+    return box(`<div class="cele"><p class="ct">${esc(c.t)}</p><p class="cb">${esc(c.big)}</p><p class="cs">${esc(c.sub)}</p>${c.letter ? letterCard(c.letter) : ''}<p class="cm">${esc(c.m)}</p><button class="btn" data-act="dclose">¡Sigamos!</button></div>`, c.t);
+  }
+  if (d.letter) {
+    const k = d.letter;
+    return box(`<p class="lst">${esc(TRAIL.STATIONS[k])} · paso ${k} de ${TRAIL.TOTAL}</p>${letterCard(k)}<div class="drow"><button class="btn" data-act="dclose">Cerrar</button></div>`, `Mensaje de ${TRAIL.STATIONS[k]}`);
+  }
+  if (d.remind) {
+    const ios = isIOS(), g = '<button class="btn" data-act="remind-g">Agregar a Google Calendar</button>', i = '<button class="btn" data-act="remind-i">Agregar al calendario</button>';
+    return box(`<h2>Recordatorio diario</h2><p class="note">Elige a qué hora quieres que tu celular te recuerde practicar. Te avisará todos los días a esa hora hasta el 15 de febrero.</p><label class="tlab" for="rti">Hora del recordatorio</label><input id="rti" class="nmi" type="time" value="${esc(st.rtime || '19:00')}"><div class="drow">${ios ? i : g}</div><p class="note small">${ios ? 'Se descargará un archivo: ábrelo y toca «Agregar todo». ' : 'Se abrirá Google Calendar con el evento listo: solo toca «Guardar». '}<button class="lnk" data-act="${ios ? 'remind-g' : 'remind-i'}">${ios ? 'Prefiero Google Calendar' : 'Prefiero descargar el archivo de calendario (.ics)'}</button></p><div class="drow"><button class="btn ghost" data-act="dclose">Cerrar</button></div>`, 'Recordatorio diario');
   }
   if (d.rename) {
     return box(`<h2>¿Para quién es la app?</h2><p class="note">Este nombre aparece en el saludo, en el camino y en las celebraciones.</p><input id="nmi" class="nmi" maxlength="18" enterkeyhint="done" autocomplete="off" value="${esc(nm())}"><div class="drow"><button class="btn ghost" data-act="dclose">Cancelar</button><button class="btn" data-act="savename">Guardar</button></div>`, 'Cambiar nombre');
@@ -1231,6 +1330,14 @@ app.addEventListener('click', e => {
       if (!o) { toast('Ese código no es válido. Cópialo completo, desde MASCERCA1:'); return; }
       st = Object.assign(blank(), o); save(); S.dlg = null; S.quick = null; render(); toast('¡Progreso importado!'); SND.win(); return;
     }
+    case 'letter': return openLetter(+b.dataset.s);
+    case 'remind': S.dlg = { remind: true }; render(); return;
+    case 'remind-g': case 'remind-i': {
+      const t = ($('#rti')?.value || st.rtime || '19:00'); st.rtime = t; save();
+      if (act === 'remind-g') window.open(gcalUrl(t), '_blank', 'noopener'); else downloadIcs(t);
+      SND.tap(); return;
+    }
+    case 'share': window.open('https://wa.me/?text=' + encodeURIComponent(shareText()), '_blank', 'noopener'); SND.tap(); return;
     case 'rename': S.dlg = { rename: true }; render(); setTimeout(() => $('#nmi')?.select(), 30); return;
     case 'savename': { const v = ($('#nmi')?.value || '').trim().slice(0, 18); if (!v) { toast('Escribe un nombre.'); return; } st.name = v; save(); S.dlg = null; render(); toast(`¡Listo, ${v}! Vamos por la ESFM.`); return; }
     case 'reset': S.dlg = { t: '¿Reiniciar tu progreso?', m: 'Se borrarán tus puntos, racha, estadísticas, errores e historial de simulacros en este dispositivo.', yes: 'Reiniciar', act: 'doreset' }; break;
@@ -1243,6 +1350,7 @@ app.addEventListener('click', e => {
 D.addEventListener('keydown', e => {
   if (S.dlg && S.dlg.rename && e.key === 'Enter' && e.target.id === 'nmi') { e.preventDefault(); $('[data-act="savename"]')?.click(); return; }
   if (e.altKey || e.ctrlKey || e.metaKey || e.target.closest?.('input,textarea,select')) return;
+  if ((e.key === 'Enter' || e.key === ' ') && e.target.classList?.contains('env')) { e.preventDefault(); openLetter(+e.target.dataset.s); return; }
   if (S.dlg) { if (e.key === 'Escape') { S.dlg = null; render(); } return; }
   const k = e.key.length === 1 ? Math.max('1234'.indexOf(e.key), 'abcd'.indexOf(e.key.toLowerCase())) : -1;
   if (S.view === 'home' && S.quick && S.quick.a === null && k >= 0) { answerQuick(k); return; }
