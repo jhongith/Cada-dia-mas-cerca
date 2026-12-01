@@ -64,6 +64,72 @@ a{color:inherit;text-underline-offset:3px}
 .dt.big{stroke-width:3}
 .tnote{margin:8px 0 0}
 .prizew{margin-bottom:22px}
+.famw{margin-bottom:22px}
+.famcta{border:1.5px solid var(--line);border-radius:14px;padding:14px 16px;background:var(--card)}
+.famcta p{display:flex;gap:10px;margin:0;font-size:16px}
+.famcta p svg{width:24px;height:24px;flex:none;color:var(--acc)}
+.drow.left{justify-content:flex-start}.drow.center{justify-content:center}
+.fban{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px;padding:12px 14px;margin-bottom:10px;border-radius:14px;background:#fff1c2;color:#3a2a0a;border:1.5px solid #e2b94b}
+.fban p{margin:0;font-size:15px}
+.badge{display:inline-grid;place-items:center;min-width:20px;height:20px;padding:0 6px;margin-left:6px;border-radius:999px;background:#d9573f;color:#fff;font-size:12px;font-weight:800}
+.off{color:#c0392b;font-weight:700}
+.famv{padding-bottom:30px}
+.ftabs{display:flex;gap:5px;overflow-x:auto;margin:6px 0 4px;padding-bottom:2px}
+.ftabs button{flex:1 0 auto;justify-content:center;display:inline-flex;align-items:center;min-height:42px;padding:0 11px;font-size:15px !important;border-radius:999px;border:1.5px solid var(--line);background:var(--card);color:var(--ink);font:inherit;font-weight:700;cursor:pointer}
+.ftabs button.on{background:var(--acc);border-color:var(--acc);color:var(--bg)}
+.fstat{margin:6px 0 12px;font-size:14px;color:var(--mut)}
+.fcard{border:1.5px solid var(--line);border-radius:16px;padding:14px 16px;background:var(--card);margin-bottom:12px}
+.fcard h2,.fcard h3{margin:0 0 6px}
+.fcard p{margin:6px 0}
+.fmsgs{display:flex;flex-direction:column;gap:8px;height:min(58vh,520px);overflow-y:auto;padding:12px;border:1.5px solid var(--line);border-radius:16px;background:var(--card)}
+.cmsg{max-width:82%;align-self:flex-start;padding:8px 12px;border-radius:14px 14px 14px 4px;background:var(--bg);border:1px solid var(--line)}
+.cmsg.mine{align-self:flex-end;border-radius:14px 14px 4px 14px;background:#dff3e6;border-color:#b9dcc5;color:#10231a}
+.cmsg b{display:block;font-size:13px;color:var(--acc)}
+.cmsg p{margin:2px 0;white-space:pre-wrap;overflow-wrap:anywhere}
+.cmsg time{display:block;text-align:right;font-size:11px;opacity:.65}
+.msys{align-self:center;margin:2px 0;padding:4px 10px;border-radius:999px;background:rgba(243,203,78,.18);font-size:13px;text-align:center;color:var(--ink)}
+.fcomp{display:flex;gap:8px;margin-top:10px;position:sticky;bottom:0;padding:8px 0 calc(8px + env(safe-area-inset-bottom,0px));background:var(--bg)}
+.fcomp .nmi{margin:0;font-size:16px;font-weight:500}
+.finv{text-align:center}
+.finv .vq{width:200px;max-width:70%;margin:8px auto;background:#fff;border-radius:10px;padding:6px}
+.finv .vq svg{display:block;width:100%;height:auto}
+.fcode{font:800 26px/1.2 ui-monospace,monospace;letter-spacing:.12em;margin:6px 0}
+.fmem{list-style:none;margin:8px 0 0;padding:0;display:grid;gap:8px}
+.fmem li{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:8px 0;border-bottom:1px solid var(--line)}
+.fmem small{display:block;font-size:13px;color:var(--mut)}
+.drank{margin:6px 0 0;padding-left:22px}.drank li{display:flex;justify-content:space-between;gap:10px}
+.duel{padding-bottom:30px}
+.dslots{list-style:none;padding:0;margin:12px 0;display:grid;grid-template-columns:repeat(2,1fr);gap:8px}
+.dslots li{padding:14px 10px;border-radius:12px;border:1.5px dashed var(--line);text-align:center;color:var(--mut);font-weight:700}
+.dslots li.on{border-style:solid;border-color:var(--acc);color:var(--ink);background:rgba(243,203,78,.15)}
+.dslots small{display:block;font-size:12px;font-weight:500;color:var(--mut)}
+.dcount{text-align:center;padding:30px 0}
+.dcount p{margin:0;font-size:20px;font-weight:700}
+.dcount b{display:block;font:800 96px/1 Kalam,"Segoe Print",cursive;color:var(--acc)}
+.dq{border:1.5px solid var(--line);border-radius:16px;padding:14px 16px;background:var(--card);margin-bottom:12px}
+.dtop{display:flex;justify-content:space-between;align-items:center}
+.pill{display:inline-block;padding:4px 10px;border-radius:999px;background:var(--bg);border:1px solid var(--line);font-size:13px;font-weight:700}
+.dtime{font:800 22px/1 ui-monospace,monospace;font-variant-numeric:tabular-nums}
+.dbar{height:8px;border-radius:6px;background:var(--line);overflow:hidden;margin:10px 0}
+.dbar i{display:block;height:100%;background:linear-gradient(90deg,#f0a23a,#f3cb4e);transition:width .2s linear}
+.dsub{margin:4px 0;font-size:13px;color:var(--mut)}
+.dqt{font-size:clamp(19px,2.4vw,24px);margin:6px 0 12px;line-height:1.3}
+.dopts{display:grid;gap:8px}
+.dopt{display:flex;align-items:flex-start;gap:10px;text-align:left;padding:12px 14px;border-radius:12px;border:1.5px solid var(--line);background:var(--bg);color:var(--ink);font:inherit;font-size:16px;cursor:pointer;min-height:48px}
+.dopt b{flex:none;display:inline-grid;place-items:center;width:28px;height:28px;border-radius:50%;border:1.5px solid currentColor;font-size:14px}
+.dopt:disabled{cursor:default}
+.dopt.sel{border-color:var(--acc);background:rgba(243,203,78,.18)}
+.dopt.ok{border-color:#1f7a4a;background:rgba(95,216,164,.22)}
+.dopt.bad{border-color:#c0392b;background:rgba(255,129,115,.2)}
+.dfb{margin:10px 0 0;font-weight:700}.dfb.ok{color:#1f7a4a}.dfb.bad{color:#c0392b}
+.dboard{list-style:none;padding:0;margin:0 0 12px;display:grid;gap:6px}
+.dboard li{display:grid;grid-template-columns:1fr auto auto;align-items:center;gap:10px;padding:8px 12px;border-radius:12px;border:1.5px solid var(--line);background:var(--card)}
+.dboard li.me{border-color:var(--acc)}
+.dboard b{font-size:20px}.dboard small{color:var(--mut);font-size:13px}
+.dres .cv{margin:8px 0}
+.drev{margin:10px 0}.drev summary{cursor:pointer;font-weight:700;padding:8px 0}
+.drev ol{padding-left:20px}.drev li{margin-bottom:10px}.drev li p{margin:2px 0}
+.drev .ok{color:#1f7a4a}.drev .bad{color:#c0392b}
 .pnext{border:1.5px solid var(--line);border-radius:14px;padding:12px 14px;background:var(--card)}
 .pnext p:first-child{display:flex;align-items:flex-start;gap:10px;margin:0;font-size:16px}
 .pnext p:first-child svg{width:22px;height:22px;flex:none;color:var(--acc);margin-top:1px}
@@ -357,8 +423,9 @@ a{color:inherit;text-underline-offset:3px}
 <p class="note">Tu progreso se guarda en cada dispositivo por separado. Para llevarlo a la app, usa «Copiar mi progreso» al pie de la pantalla de inicio y luego «Pegar un progreso» en la app.</p>
 </div>
 <div class="install" style="grid-column:1/-1">
-<h2>Premios y música</h2>
-<p>Cada nivel nuevo trae un premio: la app entrega un vale con código QR. Quien da el premio puede escanear el código con su celular para comprobar que el vale es auténtico, y al entregarlo toca «Canjear» en el celular de Nícol y escribe su PIN (la primera vez lo crea). Para cambiar los premios: «Ver todos los premios» › «Configurar premios».</p>
+<h2>Premios, familia y música</h2>
+<p>Nícol gana un vale con código QR con cada nivel nuevo, con sus mejores simulacros completos (70 o más, y 85 o más) y al llegar a la ESFM. Para cambiar los premios: «Ver todos los premios» › «Configurar premios» (se protege con un PIN).</p>
+<p>En «Familia», Nícol crea su grupo y comparte el código o el QR. Quien se une puede chatear, ver su camino, jugar desafíos en vivo de hasta 4 personas (el ganador recibe un vale) y canjear los vales con solo escanear su código: el vale queda canjeado en el celular de Nícol.</p>
 <p class="note">La música de fondo se prende con el primer toque en la pantalla y se apaga o prende con el botón de la nota musical, arriba a la derecha. Se pausa sola al salir de la app.</p>
 </div>
 <div>
@@ -798,6 +865,9 @@ const I = {
   heart: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.5s-7.5-4.6-7.5-10.4A4.2 4.2 0 0 1 12 7.4a4.2 4.2 0 0 1 7.5 2.7c0 5.8-7.5 10.4-7.5 10.4z" fill="currentColor"/></svg>',
   redo: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19.5 12.5a7.5 7.5 0 1 1-2.2-5.4M19.5 4v4.6h-4.6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>',
   book: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 5.5c3-1.2 5.6-1 8.5 1 2.9-2 5.5-2.2 8.5-1v13c-3-1.2-5.6-1-8.5 1-2.9-2-5.5-2.2-8.5-1z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M12 6.5v13" stroke="currentColor" stroke-width="2"/></svg>',
+  users: '<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3.4" fill="none" stroke="currentColor" stroke-width="2"/><path d="M2.8 19.5c.7-3.4 3.2-5.3 6.2-5.3s5.5 1.9 6.2 5.3" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><circle cx="17" cy="9" r="2.7" fill="none" stroke="currentColor" stroke-width="2"/><path d="M17.3 14.2c2.2.3 3.6 1.9 4 4.3" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>',
+  chat: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5.5h16v10.5H9.5L5 20v-4H4z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M8 9.5h8M8 12.5h5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>',
+  swords: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4l9.5 9.5M20 4l-9.5 9.5M4 4h3.5M4 4v3.5M20 4h-3.5M20 4v3.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><path d="M8.5 15.5l-3 3M15.5 15.5l3 3M6.5 13.5l4 4M17.5 13.5l-4 4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>',
   check: '<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10" fill="currentColor"/><path d="M7 12.5l3.2 3.2L17 9" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>',
   gift: '<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="9.5" width="17" height="11" rx="1.6" fill="none" stroke="currentColor" stroke-width="2"/><path d="M2.5 9.5h19M12 9.5v11" stroke="currentColor" stroke-width="2"/><path d="M12 9.3C10.6 5.6 6.2 4.6 6.2 7.3 6.2 9.2 12 9.3 12 9.3zm0 0c1.4-3.7 5.8-4.7 5.8-2C17.8 9.2 12 9.3 12 9.3z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>',
   music: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 17.8V5.6l11-2.3v12.2" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><circle cx="6.4" cy="17.8" r="2.7" fill="currentColor"/><circle cx="17.4" cy="15.5" r="2.7" fill="currentColor"/></svg>',
@@ -845,6 +915,7 @@ function lvOf(p) {
 }
 function daysLeft() { const t = new Date(); t.setHours(0, 0, 0, 0); return Math.round((EXAM - t) / 864e5); }
 const nm = () => (st.name || 'Nícol').trim() || 'Nícol';
+const hola = () => famAdult() ? (st.fam.nombre || 'familia') : nm();
 const goalDays = () => Object.values(st.days || {}).filter(n => n >= GOAL).length;
 const steps = () => Math.min(TRAIL.TOTAL, goalDays());
 const STATION_MSG = { 1: '¡Su primer paso! Así empiezan los grandes caminos.', 10: '¡Cruzó el Puente del Parapetí!', 20: '¡Llegó a la mitad del camino!', 30: 'Llegó al Mirador de la serranía: ya se ve la ESFM.', 40: '¡Llegó a la ESFM Camiri! Ahora a mantener el ritmo hasta el examen.' };
@@ -1038,8 +1109,9 @@ const mark = () => ({ lv: lvOf(st.pts).n, g: today() >= GOAL });
 function cele(c) { S.dlg = { cele: c }; render(); SND.win(); buzz([25, 60, 25]); FX.rain(); }
 function milestone(b) {
   const L = lvOf(st.pts), sk = streak(), n = nm(), up = L.n > b.lv, goal = !b.g && today() >= GOAL;
-  if (!up && !goal) return;
-  const nv = grant(), pz = nv.length ? { vale: nv[nv.length - 1].id, cv: nv.length === 1 ? `¡Ganaste un vale: ${nv[0].p}!` : `¡Ganaste ${nv.length} vales: ${nv.map(v => v.p).join(' y ')}!` } : {};
+  const nv = grant();
+  if (!up && !goal && !nv.length) return;
+  const pz = nv.length ? { vale: nv[nv.length - 1].id, cv: nv.length === 1 ? `¡Ganaste un vale: ${nv[0].p}!` : `¡Ganaste ${nv.length} vales: ${nv.map(v => v.p).join(' y ')}!` } : {};
   if (goal) {
     const raw = goalDays(), p = Math.min(TRAIL.TOTAL, raw), extra = up ? `Además subiste al nivel ${L.n}: ${L.name}. ` : '';
     if (raw > TRAIL.TOTAL) return cele({ t: `¡Meta del día cumplida, ${n}!`, big: '¡Ya en la ESFM!', sub: 'Hoy sumaste otro día de preparación para el examen.', m: `${extra}${pl(sk, 'día')} de racha. Cada día más cerca.`, ...pz });
@@ -1047,6 +1119,7 @@ function milestone(b) {
     if (letter) { st.read = st.read || {}; st.read[letter] = true; save(); }
     return cele({ t: `¡Meta del día cumplida, ${n}!`, big: `Paso ${p} de ${TRAIL.TOTAL}`, sub: STATION_MSG[p] || `${n} avanzó un paso en su camino a la ESFM.`, m: `${extra}${pl(sk, 'día')} de racha. Cada día más cerca.`, letter, ...pz });
   }
+  if (!up) return cele({ t: `¡Ganaste un premio, ${n}!`, big: nv[0].p, sub: prizeGoal(nv[0].k), m: 'Así se prepara una futura maestra. Sigue así.', ...pz });
   if (up) return cele({ t: `¡Subiste de nivel, ${n}!`, big: `Nivel ${L.n}`, sub: L.name, m: 'Cada respuesta te acerca a la Normal. Sigue así.', ...pz });
 }
 function fxAnswer(ok, pts, root) {
@@ -1214,14 +1287,16 @@ function areaBars() {
   }).join('')}</div>`;
 }
 function trailBand() {
+  if (famAdult()) return famTrailBand();
   const n = nm(), p = steps(), td = today(), dl = daysLeft();
   const hoy = td >= GOAL ? 'hoy ya avanzó' : `hoy: ${Math.min(td, GOAL)}/${GOAL} para avanzar`;
-  return `<section class="in trailw"><div class="thead"><h2>El camino de ${esc(n)} a la ESFM</h2><p class="tmeta"><b>Paso ${p} de ${TRAIL.TOTAL}</b> · ${hoy}${dl > 0 ? ` · ${dl} días para el examen (fecha estimada: 19 de enero)` : ''}</p></div><div class="trail" id="trail">${TRAIL.svg(p, esc(n), undefined, st.read || {})}</div><p class="note tnote">Cada día que cumples la meta de ${GOAL} preguntas, ${esc(n)} avanza un paso. Son ${TRAIL.TOTAL} pasos hasta la ESFM, y en cada parada te espera un mensaje.</p><div class="tacts"><button class="chipb tact" data-act="remind">${I.bell}Recordatorio diario</button><button class="chipb tact" data-act="share">${I.share}Compartir mi avance</button></div></section>`;
+  return `<section class="in trailw" id="trailband"><div class="thead"><h2>El camino de ${esc(n)} a la ESFM</h2><p class="tmeta"><b>Paso ${p} de ${TRAIL.TOTAL}</b> · ${hoy}${dl > 0 ? ` · ${dl} días para el examen (fecha estimada: 19 de enero)` : ''}</p></div><div class="trail" id="trail">${TRAIL.svg(p, esc(n), undefined, st.read || {})}</div><p class="note tnote">Cada día que cumples la meta de ${GOAL} preguntas, ${esc(n)} avanza un paso. Son ${TRAIL.TOTAL} pasos hasta la ESFM, y en cada parada te espera un mensaje.</p><div class="tacts"><button class="chipb tact" data-act="remind">${I.bell}Recordatorio diario</button><button class="chipb tact" data-act="share">${I.share}Compartir mi avance</button></div></section>`;
 }
 const letterCard = k => `<div class="letter"><p class="lh">Un mensaje para ti</p><p class="lt">${esc(LETTERS[k](nm()))}</p><p class="lf">— ${esc(LETTER_FROM)}</p></div>`;
 function openLetter(k) {
   const p = steps();
   if (!LETTERS[k]) return;
+  if (famAdult()) { toast(`Este mensaje es para ${famKidName()}: lo abre al llegar a ${TRAIL.STATIONS[k]}.`); return; }
   if (k > p) { SND.tap(); toast(`Este mensaje se abre en ${TRAIL.STATIONS[k]}: te ${k - p === 1 ? 'falta' : 'faltan'} ${pl(k - p, 'paso')}.`); return; }
   st.read = st.read || {}; st.read[k] = true; save();
   S.dlg = { letter: k }; SND.tap(); render();
@@ -1271,30 +1346,34 @@ function shareText() {
   return out.join('\n');
 }
 // ── Premios: un vale con QR por cada nivel nuevo y al llegar a la ESFM (quien entrega los premios puede cambiarlos)
-const PRIZE_KEYS = ['L2', 'L3', 'L4', 'L5', 'L6', 'L7', 'L8', 'L9', 'L10', 'L11', 'E40'];
-const PRIZE_DEFAULT = { L2: 'Un helado', L3: '10 Bs', L4: 'Un helado', L5: '20 Bs', L6: 'Un antojo a elección', L7: '30 Bs', L8: 'Un helado', L9: '40 Bs', L10: 'Un helado doble', L11: '50 Bs', E40: 'Un premio sorpresa' };
+const PRIZE_KEYS = ['L2', 'L3', 'L4', 'L5', 'L6', 'L7', 'L8', 'L9', 'L10', 'L11', 'S70', 'S85', 'E40'];
+const PRIZE_DEFAULT = { L2: 'Un helado', L3: '10 Bs', L4: 'Recarga de 10 Bs para el celular', L5: '20 Bs', L6: 'Elegir la comida del domingo', L7: '30 Bs', L8: 'Un día libre de quehaceres', L9: '40 Bs', L10: 'Una salida especial a elección', L11: '50 Bs', S70: '20 Bs', S85: '50 Bs', E40: 'Un premio sorpresa' };
 const prizes = () => Object.assign({}, PRIZE_DEFAULT, st.prz || {});
-const prizeGoal = k => k === 'E40' ? 'Llegar a la ESFM (paso 40)' : `Nivel ${k.slice(1)} · ${LVN[Math.min(+k.slice(1), LVN.length) - 1]}`;
-const prizeWhy = k => k === 'E40' ? 'por llegar a la ESFM Camiri en su camino' : `por alcanzar el nivel ${k.slice(1)} (${LVN[Math.min(+k.slice(1), LVN.length) - 1]})`;
-const reached = k => k === 'E40' ? steps() >= TRAIL.TOTAL : lvOf(st.pts).n >= +k.slice(1);
+const lvName = k => LVN[Math.min(+k.slice(1), LVN.length) - 1];
+const prizeGoal = k => k === 'E40' ? 'Llegar a la ESFM (paso 40)' : k === 'R' ? 'Desafío ganado' : k[0] === 'S' ? `Simulacro completo con ${k.slice(1)} o más` : `Nivel ${k.slice(1)} · ${lvName(k)}`;
+const prizeWhy = k => k === 'E40' ? 'por llegar a la ESFM Camiri en su camino' : k === 'R' ? 'por ganar un desafío' : k[0] === 'S' ? `por sacar ${k.slice(1)} o más en un simulacro completo` : `por alcanzar el nivel ${k.slice(1)} (${lvName(k)})`;
+const valeWhy = v => v.k === 'R' && v.r ? v.r : prizeWhy(v.k);
+const bestSim = () => (st.hist || []).filter(h => h.m === 'sim').reduce((m, h) => Math.max(m, pct(h.ok, h.n)), -1);
+const reached = k => k === 'E40' ? steps() >= TRAIL.TOTAL : k[0] === 'S' ? bestSim() >= +k.slice(1) : lvOf(st.pts).n >= +k.slice(1);
 const cyrb = (str, seed = 0) => { let h1 = 0xdeadbeef ^ seed, h2 = 0x41c6ce57 ^ seed; for (let i = 0, ch; i < str.length; i++) { ch = str.charCodeAt(i); h1 = Math.imul(h1 ^ ch, 2654435761); h2 = Math.imul(h2 ^ ch, 1597334677); } h1 = Math.imul(h1 ^ (h1 >>> 16), 2246822507) ^ Math.imul(h2 ^ (h2 >>> 13), 3266489909); h2 = Math.imul(h2 ^ (h2 >>> 16), 2246822507) ^ Math.imul(h1 ^ (h1 >>> 13), 3266489909); return 4294967296 * (2097151 & h2) + (h1 >>> 0); };
 const valeCode = v => { const x = cyrb(`mas-cerca|${v.n}|${v.p}|${v.d}|${v.k}`, 2027).toString(36).toUpperCase().padStart(8, '0').slice(-8); return `${x.slice(0, 4)}-${x.slice(4)}`; };
 const pinHash = pin => cyrb(`nicol-pin|${pin}`, 7).toString(36);
 const b64u = t => { let b = ''; new TextEncoder().encode(t).forEach(x => { b += String.fromCharCode(x); }); return btoa(b).replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, ''); };
 const unb64u = t => { const b = atob(t.replace(/-/g, '+').replace(/_/g, '/') + '='.repeat((4 - t.length % 4) % 4)); return new TextDecoder().decode(Uint8Array.from(b, ch => ch.charCodeAt(0))); };
-const valeUrl = v => `${APP_URL}#vale=${b64u(JSON.stringify({ n: v.n, p: v.p, d: v.d, k: v.k, c: v.c }))}`;
+const valeUrl = v => `${APP_URL}#vale=${b64u(JSON.stringify({ n: v.n, p: v.p, d: v.d, k: v.k, c: v.c, i: v.id }))}`;
 const fday = ymd => { const [y, m, d] = String(ymd).split('-').map(Number); try { return new Date(y, m - 1, d).toLocaleDateString('es-BO', { day: 'numeric', month: 'long', year: 'numeric' }); } catch (e) { return ymd; } };
 function qrSvg(text) { try { const q = qrcode(0, 'M'); q.addData(text); q.make(); return q.createSvgTag({ cellSize: 4, margin: 2, scalable: true }); } catch (e) { return ''; } }
 function grant() {
   st.vales = st.vales || [];
+  if (famAdult()) return [];
   const P = prizes(), have = new Set(st.vales.map(v => v.k)), out = [];
   for (const k of PRIZE_KEYS) {
     const p = (P[k] || '').trim();
     if (!p || have.has(k) || !reached(k)) continue;
-    const v = { id: `${k}-${Date.now().toString(36)}`, k, n: nm(), p, d: dk(), x: null };
+    const v = { id: `${k}-${Date.now().toString(36)}${Math.random().toString(36).slice(2, 6)}`, k, n: nm(), p, d: dk(), x: null };
     v.c = valeCode(v); st.vales.push(v); out.push(v);
   }
-  if (out.length) save();
+  if (out.length) { save(); if (famOn()) famSchedule(400); }
   return out;
 }
 function nextPrize() {
@@ -1302,23 +1381,27 @@ function nextPrize() {
   return PRIZE_KEYS.find(k => (P[k] || '').trim() && !have.has(k) && !reached(k)) || null;
 }
 function prizeLeft(k) {
+  if (k[0] === 'S') { const b = bestSim(), g = +k.slice(1); return { pct: Math.max(0, b) / g, txt: b >= 0 ? `tu mejor simulacro completo: ${b} de 100` : 'aún no haces un simulacro completo', short: b >= 0 ? `Mejor: ${b}/100` : 'Sin simulacro' }; }
   if (k === 'E40') { const p = steps(), r = TRAIL.TOTAL - p; return { pct: p / TRAIL.TOTAL, txt: `te ${r === 1 ? 'falta' : 'faltan'} ${pl(r, 'paso')}`, short: `Faltan ${pl(r, 'paso')}` }; }
   const n = +k.slice(1), need = 50 * n * (n - 1), lo = lvOf(st.pts).lo, falta = Math.max(0, need - st.pts);
   return { pct: Math.max(0, Math.min(1, (st.pts - lo) / Math.max(1, need - lo))), txt: `te ${falta === 1 ? 'falta' : 'faltan'} ${falta} puntos (${Math.ceil(falta / 10) === 1 ? 'una respuesta correcta' : `unas ${Math.ceil(falta / 10)} respuestas correctas`})`, short: `Faltan ${falta} pts` };
 }
 function prizeBand() {
+  if (famAdult()) return '';
   const V = st.vales || [], pend = V.filter(v => !v.x), k = nextPrize(), P = prizes();
   let nx = '';
   if (k) { const L = prizeLeft(k); nx = `<div class="pnext"><p>${I.gift}<span>Próximo premio: <b>${esc(P[k])}</b> · ${esc(prizeGoal(k))}</span></p><div class="pbar" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="${Math.round(L.pct * 100)}" aria-label="Avance hacia el próximo premio"><i style="width:${Math.round(L.pct * 100)}%"></i></div><p class="note">${esc(L.txt)}</p></div>`; }
-  const chips = pend.length ? `<div class="vchips">${pend.map(v => `<button class="vchip" data-act="vale" data-id="${esc(v.id)}">${I.gift}<span><b>${esc(v.p)}</b><small>Vale por canjear · ${esc(prizeGoal(v.k))}</small></span></button>`).join('')}</div>` : '';
-  return `<section class="in prizew"><div class="thead"><h2>Mis premios</h2><p class="tmeta">${pend.length ? `<b>${pl(pend.length, 'vale')} por canjear</b>` : 'Cada nivel nuevo trae un premio'}</p></div>${chips}${nx}<p class="plinks"><button class="lnk" data-act="prizes">Ver todos los premios</button></p></section>`;
+  const chips = pend.length ? `<div class="vchips">${pend.map(v => `<button class="vchip" data-act="vale" data-id="${esc(v.id)}">${I.gift}<span><b>${esc(v.p)}</b><small>Vale por canjear · ${esc(v.k === 'R' ? 'Desafío ganado' : prizeGoal(v.k))}</small></span></button>`).join('')}</div>` : '';
+  return `<section class="in prizew" id="prizeband"><div class="thead"><h2>Mis premios</h2><p class="tmeta">${pend.length ? `<b>${pl(pend.length, 'vale')} por canjear</b>` : 'Cada nivel nuevo trae un premio'}</p></div>${chips}${nx}<p class="plinks"><button class="lnk" data-act="prizes">Ver todos los premios</button></p></section>`;
 }
 function checkHashVale() {
   const m = /^#vale=([A-Za-z0-9_-]+)$/.exec(location.hash || ''); if (!m) return;
   let d = null; try { d = JSON.parse(unb64u(m[1])); } catch (e) { }
+  try { history.replaceState(null, '', location.pathname + location.search); } catch (e) { }
+  if (d && d.i && d.c && famOn()) { S.dlg = { scan: d, st: 'cargando' }; famRedeem(d); return; }
+  if (d && d.k === 'R') { S.dlg = { verify: d, ok: false, join: true }; return; }
   const ok = !!(d && typeof d.c === 'string' && PRIZE_KEYS.includes(d.k) && valeCode(d) === d.c);
   S.dlg = { verify: ok ? d : {}, ok };
-  try { history.replaceState(null, '', location.pathname + location.search); } catch (e) { }
 }
 let waved = false;
 function wave(w, delay) {
@@ -1326,6 +1409,7 @@ function wave(w, delay) {
 }
 function walk() {
   const tr = $('#trail'); if (!tr) return;
+  if (famAdult()) { const R = famKidData(), [rx] = TRAIL.P((R ? R.pasos : 0) / TRAIL.TOTAL); tr.scrollLeft = Math.max(0, rx * tr.scrollWidth / TRAIL.W - tr.clientWidth / 2); return; }
   const w = tr.querySelector('.walker'), p = steps();
   const sc = tr.scrollWidth / TRAIL.W, [nx] = TRAIL.P(p / TRAIL.TOTAL);
   tr.scrollLeft = Math.max(0, nx * sc - tr.clientWidth / 2);
@@ -1365,7 +1449,7 @@ function vHome() {
   const wn = Object.keys(st.wrong).length;
   const weak = Object.entries(st.sub).filter(([, v]) => v.n >= 3).map(([k, v]) => [k, pct(v.ok, v.n)]).filter(x => x[1] < 80).sort((a, b) => a[1] - b[1]).slice(0, 3);
   const inst = S.canInstall && !standalone() ? '<div class="in inst"><p><span><b>Instala «Nícol avanza» en tu celular:</b> abre a pantalla completa y funciona sin internet.</span><button class="btn sm" data-act="install">' + I.down + 'Instalar</button></p></div>' : '';
-  return `<header class="top in"><div class="tools">${musBtn()}${sndBtn()}</div><div class="ttl"><p class="hola">¡Hola, ${esc(nm())}!</p><h1>Cada día más cerca</h1><p class="lead">Tu entrenamiento para entrar a la Normal de Camiri</p><p class="daily">${esc(frase())}</p></div>${hud()}</header>${inst}${trailBand()}${prizeBand()}
+  return `<header class="top in"><div class="tools">${musBtn()}${sndBtn()}</div><div class="ttl"><p class="hola">¡Hola, ${esc(hola())}!</p><h1>Cada día más cerca</h1><p class="lead">Tu entrenamiento para entrar a la Normal de Camiri</p><p class="daily">${esc(frase())}</p></div>${hud()}</header>${inst}${trailBand()}${prizeBand()}${famBand()}
 <section class="in hero"><div class="board" id="quick">${quickCard()}</div><div class="modes"><h2>Elige cómo practicar</h2><div class="mgrid">${tiles(wn)}</div></div></section>
 <section class="in prog"><div class="sheet">${sheet(est())}</div><div class="stats">${areaBars()}${weak.length ? `<p class="weak">Para reforzar: ${weak.map(([k, p]) => `<b>${esc(k)}</b> ${p} %`).join(' · ')}</p>` : ''}${week()}${hist()}</div></section>
 <footer class="in foot"><p>Preguntas de práctica elaboradas con la estructura del repositorio oficial 2026 del Ministerio de Educación; no son las preguntas oficiales. Los textos de lectura y sus cifras son ilustrativos. Tu progreso se guarda en este dispositivo: usa «Copiar mi progreso» para llevarlo a otro.</p><div class="flinks"><button class="lnk" data-act="rename">Cambiar nombre</button><button class="lnk" data-act="export">Copiar mi progreso</button><button class="lnk" data-act="import">Pegar un progreso</button><button class="lnk" data-act="reset">Reiniciar progreso</button></div></footer>`;
@@ -1424,6 +1508,7 @@ function vResult() {
 const vGuide = () => `${qbar('Guía y plan de estudio')}<div id="gslot"></div>`;
 function vDlg() {
   const d = S.dlg, box = (inner, label) => `<div class="dback" data-act="dclose"><div class="dlg" role="dialog" aria-modal="true" aria-label="${esc(label)}" data-act="noop">${inner}</div></div>`;
+  const fd = famDlg(d, box); if (fd != null) return fd;
   if (d.map) {
     const z = S.quiz;
     return box(`<h2>Mapa de preguntas</h2><p class="note">Toca un número para ir a esa pregunta. Las rellenas ya tienen respuesta.</p><div class="mapg">${z.items.map((x, i) => `<button class="mb ${AREAS[x.q.a].v}${x.a !== null ? ' on' : ''}${i === z.i ? ' cur' : ''}" data-act="jump" data-i="${i}">${i + 1}</button>`).join('')}</div><div class="drow"><button class="btn" data-act="dclose">Volver</button></div>`, 'Mapa de preguntas');
@@ -1434,7 +1519,7 @@ function vDlg() {
   }
   if (d.vale) {
     const V = st.vales || [], v = V.find(x => x.id === d.vale); if (!v) { S.dlg = null; return ''; }
-    return box(`<div class="vale${v.x ? ' used' : ''}"><div class="vh"><span>VALE</span><span>Nº ${V.indexOf(v) + 1}</span></div><p class="vp">${esc(v.p)}</p><p class="vr">para <b>${esc(v.n)}</b>, ${esc(prizeWhy(v.k))}</p><div class="vq">${qrSvg(valeUrl(v))}</div><p class="vc">Código ${esc(v.c)} · ${esc(fday(v.d))}</p>${v.x ? `<p class="vstamp">CANJEADO<small>${esc(fday(v.x))}</small></p>` : ''}<p class="vn">${v.x ? 'Este vale ya fue canjeado.' : 'Muéstraselo a quien te entrega el premio. Puede escanear el código con su celular para verificarlo.'}</p></div><div class="drow"><button class="btn ghost" data-act="${S.back === 'prizes' ? 'prizes' : 'dclose'}">${S.back === 'prizes' ? 'Volver' : 'Cerrar'}</button>${v.x ? '' : `<button class="btn" data-act="canje" data-id="${esc(v.id)}">Canjear</button>`}</div>`, `Vale: ${v.p}`);
+    return box(`<div class="vale${v.x ? ' used' : ''}"><div class="vh"><span>VALE</span><span>Nº ${V.indexOf(v) + 1}</span></div><p class="vp">${esc(v.p)}</p><p class="vr">para <b>${esc(v.n)}</b>, ${esc(valeWhy(v))}</p><div class="vq">${qrSvg(valeUrl(v))}</div><p class="vc">Código ${esc(v.c)} · ${esc(fday(v.d))}</p>${v.x ? `<p class="vstamp">CANJEADO<small>${esc(fday(v.x))}</small></p>` : ''}<p class="vn">${v.x ? `Este vale ya fue canjeado${v.por ? ` por ${esc(v.por)}` : ''}.` : famOn() ? 'Muéstraselo a quien te entrega el premio: al escanear el código con su celular, tu vale queda canjeado.' : 'Muéstraselo a quien te entrega el premio. Puede escanear el código con su celular para verificarlo.'}</p></div><div class="drow"><button class="btn ghost" data-act="${S.back === 'prizes' ? 'prizes' : 'dclose'}">${S.back === 'prizes' ? 'Volver' : 'Cerrar'}</button>${v.x ? '' : famOn() ? `<button class="btn ghost" data-act="canje" data-id="${esc(v.id)}">Canjear con PIN</button>` : `<button class="btn" data-act="canje" data-id="${esc(v.id)}">Canjear</button>`}</div>`, `Vale: ${v.p}`);
   }
   if (d.prizes) {
     const P = prizes(), V = st.vales || [];
@@ -1443,7 +1528,8 @@ function vDlg() {
       const right = v ? (v.x ? `<span class="pst done">Canjeado</span>` : `<button class="btn sm" data-act="vale" data-id="${esc(v.id)}">Ver vale</button>`) : `<span class="pst">${reached(k) ? 'Ganado' : esc(prizeLeft(k).short)}</span>`;
       return `<li class="${v ? (v.x ? 'used' : 'got') : 'lock'}"><span class="pg">${esc(prizeGoal(k))}</span><b class="pp">${esc(v ? v.p : P[k])}</b>${right}</li>`;
     }).join('');
-    return box(`<h2>Premios de ${esc(nm())}</h2><p class="note">Cada nivel nuevo trae un premio. Al ganarlo recibes un vale con código QR para canjearlo.</p><ul class="plist">${rows}</ul><div class="drow"><button class="btn ghost" data-act="przcfg">Configurar premios</button><button class="btn" data-act="dclose">Cerrar</button></div>`, 'Premios');
+    const won = V.filter(v => v.k === 'R').map(v => `<li class="${v.x ? 'used' : 'got'}"><span class="pg">Desafío ganado · ${esc(fday(v.d))}</span><b class="pp">${esc(v.p)}</b>${v.x ? '<span class="pst done">Canjeado</span>' : `<button class="btn sm" data-act="vale" data-id="${esc(v.id)}">Ver vale</button>`}</li>`).join('');
+    return box(`<h2>Premios de ${esc(nm())}</h2><p class="note">Ganas un premio con cada nivel nuevo, con tus mejores simulacros completos y al llegar a la ESFM. Al ganarlo recibes un vale con código QR.</p><ul class="plist">${rows}${won}</ul><div class="drow"><button class="btn ghost" data-act="przcfg">Configurar premios</button><button class="btn" data-act="dclose">Cerrar</button></div>`, 'Premios');
   }
   if (d.pin) {
     const make = !st.pin, why = d.pin === 'cfg' ? 'cambiar los premios' : 'confirmar que entregaste el premio';
@@ -1458,7 +1544,8 @@ function vDlg() {
   }
   if (d.verify) {
     const v = d.verify;
-    return box(d.ok ? `<p class="vok">${I.check || ''}Vale verificado</p><div class="vale"><div class="vh"><span>VALE</span><span>${esc(v.c)}</span></div><p class="vp">${esc(v.p)}</p><p class="vr">para <b>${esc(v.n)}</b>, ${esc(prizeWhy(v.k))}</p><p class="vc">Ganado el ${esc(fday(v.d))}</p></div><p class="note">Es un vale auténtico de la app de ${esc(v.n)}. Cuando le entregues el premio, toca «Canjear» en su celular y escribe tu PIN.</p><div class="drow"><button class="btn" data-act="dclose">Listo</button></div>`
+    return box(d.ok ? `<p class="vok">${I.check || ''}Vale verificado</p><div class="vale"><div class="vh"><span>VALE</span><span>${esc(v.c)}</span></div><p class="vp">${esc(v.p)}</p><p class="vr">para <b>${esc(v.n)}</b>, ${esc(prizeWhy(v.k))}</p><p class="vc">Ganado el ${esc(fday(v.d))}</p></div><p class="note">Es un vale auténtico de la app de ${esc(v.n)}. Para canjearlo al escanear, únete a su familia desde su app (sección «Familia»). Sin conexión, también puedes tocar «Canjear con PIN» en su celular.</p><div class="drow"><button class="btn" data-act="dclose">Listo</button></div>`
+      : d.join ? `<h2>Vale de un desafío</h2><p class="note">Para verificar y canjear este vale, únete primero a la familia desde la app de quien lo ganó (sección «Familia»).</p><div class="drow"><button class="btn" data-act="dclose">Entendido</button></div>`
       : `<h2>Vale no válido</h2><p class="note">El código no coincide: este vale fue modificado o está incompleto. Pide a quien lo ganó que te muestre el vale desde su app.</p><div class="drow"><button class="btn" data-act="dclose">Cerrar</button></div>`, d.ok ? 'Vale verificado' : 'Vale no válido');
   }
   if (d.letter) {
@@ -1480,10 +1567,11 @@ function vDlg() {
 }
 function render() {
   const v = S.view;
-  app.innerHTML = v === 'quiz' && S.quiz ? vQuiz() : v === 'result' && S.res ? vResult() : v === 'pick' ? vPick() : v === 'guide' ? vGuide() : vHome();
+  app.innerHTML = v === 'quiz' && S.quiz ? vQuiz() : v === 'result' && S.res ? vResult() : v === 'pick' ? vPick() : v === 'guide' ? vGuide() : v === 'fam' ? vFam() : v === 'duel' ? vDuel() : vHome();
   if (v === 'guide') $('#gslot').append($('#tpl-guide').content.cloneNode(true));
   if (S.dlg) app.insertAdjacentHTML('beforeend', vDlg());
   if (v === 'home') requestAnimationFrame(walk);
+  famAfterRender();
 }
 
 // ── Exportar e importar progreso
@@ -1568,13 +1656,14 @@ app.addEventListener('click', e => {
     case 'rename': S.dlg = { rename: true }; render(); setTimeout(() => $('#nmi')?.select(), 30); return;
     case 'savename': { const v = ($('#nmi')?.value || '').trim().slice(0, 18); if (!v) { toast('Escribe un nombre.'); return; } st.name = v; save(); S.dlg = null; render(); toast(`¡Listo, ${v}! Vamos por la ESFM.`); return; }
     case 'reset': S.dlg = { t: '¿Reiniciar tu progreso?', m: 'Se borrarán tus puntos, racha, estadísticas, errores e historial de simulacros en este dispositivo.', yes: 'Reiniciar', act: 'doreset' }; break;
-    case 'doreset': { const keep = { snd: st.snd, name: st.name, mus: st.mus, prz: st.prz, pin: st.pin, vales: st.vales, rtime: st.rtime }; st = blank(); Object.keys(keep).forEach(k => { if (keep[k] !== undefined) st[k] = keep[k]; }); save(); S.dlg = null; S.quick = null; S.qs = 0; break; }
+    case 'doreset': { const keep = { snd: st.snd, name: st.name, mus: st.mus, prz: st.prz, pin: st.pin, vales: st.vales, rtime: st.rtime, fam: st.fam, famc: st.famc }; st = blank(); Object.keys(keep).forEach(k => { if (keep[k] !== undefined) st[k] = keep[k]; }); save(); S.dlg = null; S.quick = null; S.qs = 0; break; }
     case 'reload': location.reload(); return;
-    default: return;
+    default: famAct(act, b); return;
   }
   render();
 });
 D.addEventListener('keydown', e => {
+  if (famKey(e)) return;
   if (e.key === 'Enter' && S.dlg && S.dlg.pin && /^pin[12]$/.test(e.target.id || '')) { e.preventDefault(); $('[data-act="pinok"]')?.click(); return; }
   if (S.dlg && S.dlg.rename && e.key === 'Enter' && e.target.id === 'nmi') { e.preventDefault(); $('[data-act="savename"]')?.click(); return; }
   if (e.altKey || e.ctrlKey || e.metaKey || e.target.closest?.('input,textarea,select')) return;
@@ -1594,17 +1683,20 @@ addEventListener('appinstalled', () => { installEv = null; S.canInstall = false;
 window.claude?.hot?.snapshot?.(() => ({ view: S.view === 'result' ? 'home' : S.view, quiz: S.quiz, quick: S.quick }));
 function boot(d) {
   if (d && d.view) { S.view = d.view; S.quiz = d.quiz || null; S.quick = d.quick || null; if (S.view === 'quiz' && !S.quiz) S.view = 'home'; }
+  S.booted = true;
+  famInit();
   checkHashVale();
   const nv = S.dlg ? [] : grant();
-  if (nv.length) S.dlg = { cele: { t: nv.length === 1 ? '¡Tienes un premio nuevo!' : '¡Tienes premios nuevos!', big: nv.length === 1 ? nv[0].p : pl(nv.length, 'vale'), sub: nv.map(v => prizeGoal(v.k)).join(' · '), m: 'Cada nivel nuevo trae un premio. Sigue así.', vale: nv[nv.length - 1].id } };
+  if (nv.length) S.dlg = { cele: { t: nv.length === 1 ? '¡Tienes un premio nuevo!' : '¡Tienes premios nuevos!', big: nv.length === 1 ? nv[0].p : pl(nv.length, 'vale'), sub: nv.map(v => prizeGoal(v.k)).join(' · '), m: 'Tu esfuerzo tiene premio. Sigue así.', vale: nv[nv.length - 1].id } };
   render(); if (S.quiz) tick(); if (nv.length) FX.rain();
 }
 // Acceso para las pruebas automáticas (solo en el servidor local)
 if (location.hostname === 'localhost') window.__app = { S, MUS, valeUrl, state: () => st };
+window.addEventListener('hashchange', () => { if (!S.booted) return; const before = S.dlg; checkHashVale(); famHash(); if (S.dlg !== before) { render(); if (S.dlg && S.dlg.famjoin) setTimeout(() => $('#fjn')?.focus(), 30); } });
 let musHid = false;
 const kick = () => { if (musOn() && !MUS.on && !D.hidden) MUS.start(); };
 ['click', 'touchend', 'keydown'].forEach(ev => D.addEventListener(ev, kick, { capture: true, passive: true }));
-D.addEventListener('visibilitychange', () => { if (D.hidden) { if (MUS.on) { MUS.stop(); musHid = true; } } else if (musHid) { musHid = false; if (musOn()) MUS.start(); } });
+D.addEventListener('visibilitychange', () => { if (!D.hidden) famSync(); else famSchedule(); if (D.hidden) { if (MUS.on) { MUS.stop(); musHid = true; } } else if (musHid) { musHid = false; if (musOn()) MUS.start(); } });
 if (!inFrame) { try { if ('serviceWorker' in navigator && (location.protocol === 'https:' || location.hostname === 'localhost')) navigator.serviceWorker.register('sw.js').catch(() => { }); } catch (e) { } }
 Promise.all(['textos.json', 'preguntas.json'].map(f => fetch(f).then(r => { if (!r.ok) throw new Error(f); return r.json(); })))
   .then(([tx, qs]) => {
@@ -1614,6 +1706,489 @@ Promise.all(['textos.json', 'preguntas.json'].map(f => fetch(f).then(r => { if (
     if (h?.ready) h.ready(boot); else boot(h?.data ?? {});
   })
   .catch(() => { app.innerHTML = '<div class="in errbox"><h1>Cada día más cerca</h1><p>No se pudo cargar el banco de preguntas. Revisa tu conexión y vuelve a intentarlo.</p><button class="btn" data-act="reload">Reintentar</button></div>'; });
+
+// ── Familia en línea (Supabase): chat, desafíos en vivo, avance compartido y canje de vales al escanear.
+// Cada celular tiene un token secreto; el servidor solo responde a funciones que validan ese token.
+const SB = { url: 'https://zaqztvbxlxylmrcvtwff.supabase.co', key: 'sb_publishable_acutCaFIhNtIZ5qQbXC_nA_a4vl0kWm' };
+try { if (location.hostname === 'localhost' && localStorage.getItem('sb_url')) SB.url = localStorage.getItem('sb_url'); } catch (e) { }
+
+async function rpc(fn, args) {
+  let r;
+  try {
+    r = await fetch(`${SB.url}/rest/v1/rpc/${fn}`, { method: 'POST', headers: { 'Content-Type': 'application/json', apikey: SB.key }, body: JSON.stringify(args || {}), cache: 'no-store' });
+  } catch (e) { const er = new Error('Sin conexión a internet. Inténtalo de nuevo.'); er.net = true; throw er; }
+  let j = null; try { j = await r.json(); } catch (e) { }
+  if (!r.ok) { const er = new Error((j && j.message) || `El servidor no respondió (${r.status}).`); er.hint = j && j.hint; throw er; }
+  return j;
+}
+const newTok = () => { const b = new Uint8Array(24); crypto.getRandomValues(b); let s = ''; b.forEach(x => { s += String.fromCharCode(x); }); return btoa(s).replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, ''); };
+
+S.fam = { d: null, msgs: [], last: 0, online: null, off: 0, err: '', tab: 'chat', ready: false };
+S.duel = null;
+const famOn = () => !!(st.fam && st.fam.tok && st.fam.codigo);
+const famKid = () => famOn() && st.fam.rol === 'estudiante';
+const famAdult = () => famOn() && st.fam.rol === 'familia';
+const famCode = c => { const x = String(c || '').toUpperCase(); return x.length === 8 ? `${x.slice(0, 4)}-${x.slice(4)}` : x; };
+const famKidData = () => { const p = S.fam.d && S.fam.d.progreso; return p && p.datos && typeof p.datos === 'object' ? p.datos : null; };
+const famKidName = () => { const d = famKidData(); if (d && d.nombre) return d.nombre; const k = S.fam.d && (S.fam.d.miembros || []).find(m => m.rol === 'estudiante'); return k ? k.nombre : 'Nícol'; };
+const famRetos = () => (S.fam.d && S.fam.d.retos) || [];
+const famReto = () => famRetos().find(r => r.estado === 'sala' || r.estado === 'jugando') || null;
+const famRetoById = id => famRetos().find(r => r.id === id) || null;
+const famUnread = () => S.fam.msgs.filter(m => m.id > ((st.fam && st.fam.leido) || 0) && !m.mio && m.tipo !== 'sistema').length;
+const hhmm = t => { try { return new Date(t).toLocaleTimeString('es-BO', { hour: '2-digit', minute: '2-digit' }); } catch (e) { return ''; } };
+const hace = (t, vivo) => { const m = Math.round((Date.now() + S.fam.off - Date.parse(t)) / 60000); return m < 2 ? (vivo ? 'en línea' : 'hace un momento') : m < 60 ? `hace ${m} min` : m < 1440 ? `hace ${Math.round(m / 60)} h` : `hace ${Math.round(m / 1440)} d`; };
+function famStatus() {
+  if (!famOn()) return '';
+  if (S.fam.online === false) return '<span class="off">Sin conexión: se actualizará al volver el internet</span>';
+  const n = S.fam.d ? (S.fam.d.miembros || []).length : 0;
+  return `${n ? pl(n, 'persona') + ' · ' : ''}código <b>${esc(famCode(st.fam.codigo))}</b>`;
+}
+
+// ── sincronización
+let famT = null, famBusy = false;
+function famSchedule(ms) {
+  clearTimeout(famT); famT = null;
+  if (!famOn() || D.hidden) return;
+  const live = S.view === 'fam' || S.view === 'duel' || !!famReto();
+  famT = setTimeout(famSync, ms != null ? ms : live ? 1500 : 20000);
+}
+async function famSync() {
+  if (!famOn()) return;
+  if (famBusy) { famSchedule(700); return; }
+  famBusy = true;
+  const t0 = Date.now();
+  try {
+    const d = await rpc('estado', { p_token: st.fam.tok, p_desde: S.fam.last || 0 });
+    S.fam.off = Date.parse(d.ahora) - (t0 + Date.now()) / 2;
+    S.fam.online = true; S.fam.err = '';
+    famMerge(d);
+    if (famKid()) await famKidSync(d);
+    S.fam.ready = true;
+  } catch (e) {
+    if (e.hint === 'SIN_FAMILIA') { famBusy = false; famForget('Este celular ya no está en la familia.'); return; }
+    if (e.net) S.fam.online = false;
+    S.fam.err = e.message;
+    famPaint();
+  } finally { famBusy = false; famSchedule(); }
+}
+function famMerge(d) {
+  const prev = S.fam.d, nuevos = (d.mensajes || []).filter(m => m.id > (S.fam.last || 0));
+  if (nuevos.length) { S.fam.msgs = S.fam.msgs.concat(nuevos).slice(-150); S.fam.last = S.fam.msgs[S.fam.msgs.length - 1].id; }
+  S.fam.d = d;
+  Object.assign(st.fam, { rol: d.yo.rol, nombre: d.yo.nombre, miembro: d.yo.id, codigo: d.codigo });
+  if (S.view === 'fam' && S.fam.tab === 'chat' && !D.hidden) st.fam.leido = S.fam.last;
+  st.famc = { d: Object.assign({}, d, { mensajes: [], retos: [] }), msgs: S.fam.msgs.slice(-40), last: S.fam.last };
+  save();
+  if (S.fam.ready && prev) {
+    const otros = nuevos.filter(m => !m.mio);
+    const reading = S.view === 'fam' && S.fam.tab === 'chat';
+    if (otros.length && !reading) {
+      const m = otros[otros.length - 1];
+      toast(m.tipo === 'sistema' ? m.texto : `${m.nombre}: ${m.texto.length > 60 ? m.texto.slice(0, 60) + '…' : m.texto}`);
+      SND.tap();
+    }
+    const abierto = famReto();
+    if (abierto && abierto.estado === 'sala' && abierto.creador !== st.fam.miembro && !(prev.retos || []).some(r => r.id === abierto.id)) SND.combo();
+  }
+  famPaint();
+}
+async function famKidSync(d) {
+  const mine = (d.vales || []).filter(v => v.miembro === d.yo.id), byId = {};
+  mine.forEach(v => { byId[v.id] = v; });
+  st.vales = st.vales || [];
+  let changed = false;
+  mine.forEach(r => {
+    let v = st.vales.find(x => x.id === r.id);
+    if (!v) { v = { id: r.id, k: r.clave, n: r.dueno, p: r.premio, r: r.motivo, d: r.fecha, c: r.codigo, x: null }; st.vales.push(v); changed = true; }
+    if (r.canjeado && !v.x) {
+      v.x = String(r.canjeado).slice(0, 10); v.por = r.por || ''; changed = true;
+      if (S.fam.ready) { toast(`${r.por || 'Tu familia'} canjeó tu vale: ${v.p}. ¡Disfrútalo!`); SND.win(); }
+    }
+  });
+  const up = st.vales.filter(v => !byId[v.id] || (v.x && !byId[v.id].canjeado))
+    .map(v => ({ id: v.id, k: v.k, p: v.p, r: valeWhy(v), d: v.d, c: v.c, x: v.x || null }));
+  if (up.length) { try { await rpc('subir_vales', { p_token: st.fam.tok, p_vales: up.slice(0, 60) }); } catch (e) { } }
+  const L = lvOf(st.pts);
+  const datos = { nombre: nm(), pasos: steps(), total: TRAIL.TOTAL, nivel: L.n, nivelNombre: L.name, racha: streak(), hoy: Math.min(today(), GOAL), meta: GOAL, puntos: st.pts, mejorSim: bestSim(), dia: dk() };
+  const sig = JSON.stringify(datos);
+  if (sig !== st.fam.pub) { try { await rpc('publicar_progreso', { p_token: st.fam.tok, p_datos: datos }); st.fam.pub = sig; } catch (e) { } }
+  if (changed) { save(); famPaint(true); }
+}
+function famForget(msg) {
+  st.fam = null; delete st.famc; save();
+  S.fam = { d: null, msgs: [], last: 0, online: null, off: 0, err: '', tab: 'chat', ready: false }; S.duel = null;
+  if (S.view === 'fam' || S.view === 'duel') S.view = 'home';
+  S.dlg = null; render(); if (msg) toast(msg);
+}
+function famInit() {
+  if (famOn() && st.famc) { S.fam.d = st.famc.d || null; S.fam.msgs = st.famc.msgs || []; S.fam.last = st.famc.last || 0; }
+  famHash();
+  if (famOn()) setTimeout(famSync, 50);
+}
+function famHash() {
+  const m = /^#familia=([A-Za-z0-9-]{6,12})$/.exec(location.hash || '');
+  if (!m) return false;
+  try { history.replaceState(null, '', location.pathname + location.search); } catch (e) { }
+  if (famOn()) toast('Este celular ya está en la familia.'); else S.dlg = { famjoin: true, code: m[1] };
+  return true;
+}
+let famPrevView = null;
+function famAfterRender() {
+  if (S.view === 'fam' && S.fam.tab === 'chat') {
+    const box = $('#fmsgs'); if (box) box.scrollTop = box.scrollHeight;
+    if (st.fam && st.fam.leido !== S.fam.last) { st.fam.leido = S.fam.last; save(); }
+  }
+  if (S.view === 'duel') duelTicker(); else if (duelT) { clearInterval(duelT); duelT = null; }
+  if (S.view !== famPrevView) { famPrevView = S.view; if (famOn()) famSchedule(S.view === 'fam' || S.view === 'duel' ? 300 : undefined); }
+}
+function famPaint(force) {
+  if (S.view === 'home') {
+    const fb = $('#famband'); if (fb) fb.outerHTML = famBand();
+    if (famAdult()) { const tb = $('#trailband'); if (tb) { tb.outerHTML = famTrailBand(); requestAnimationFrame(walk); } }
+    if (force && !S.dlg) { const pb = $('#prizeband'); if (pb) pb.outerHTML = prizeBand(); }
+    if (force && S.dlg && S.dlg.vale) render();
+  } else if (S.view === 'fam') famPanelPaint();
+  else if (S.view === 'duel') duelPaint();
+}
+
+// ── tarjetas de la pantalla de inicio
+function famBand() {
+  if (!famOn()) {
+    return `<section class="in famw" id="famband"><div class="thead"><h2>Familia</h2></div><div class="famcta"><p>${I.users}<span>Conecta a tu familia para jugar desafíos en vivo, chatear y canjear los vales con solo escanear el código.</span></p><div class="drow left"><button class="btn" data-act="famnew">Soy ${esc(nm())}: crear la familia</button><button class="btn ghost" data-act="famjoin">Tengo un código</button></div></div></section>`;
+  }
+  const r = famReto(), me = st.fam.miembro, unread = famUnread();
+  let live = '';
+  if (r) {
+    const dentro = r.jugadores.some(j => j.id === me);
+    if (r.estado === 'sala') live = `<div class="fban"><p>⚔️ <b>${esc(r.creador_nombre)}</b> abrió un desafío${r.premio ? ` · premio: <b>${esc(r.premio)}</b>` : ''} · ${r.jugadores.length} de 4 en la sala</p><button class="btn sm" data-act="duelgo" data-id="${esc(r.id)}">${dentro ? 'Ir a la sala' : 'Entrar'}</button></div>`;
+    else if (dentro) live = `<div class="fban"><p>⚔️ Tu desafío está en juego</p><button class="btn sm" data-act="duelgo" data-id="${esc(r.id)}">Volver al desafío</button></div>`;
+  }
+  let kid = '';
+  if (famAdult()) {
+    const pend = ((S.fam.d && S.fam.d.vales) || []).filter(v => !v.canjeado && v.miembro !== me);
+    kid = pend.length ? `<div class="vchips">${pend.slice(0, 4).map(v => `<button class="vchip" data-act="famcanje" data-id="${esc(v.id)}">${I.gift}<span><b>${esc(v.premio)}</b><small>Vale de ${esc(v.dueno)} por canjear · tócalo cuando se lo entregues</small></span></button>`).join('')}</div>` : '';
+  }
+  return `<section class="in famw" id="famband"><div class="thead"><h2>Familia</h2><p class="tmeta">${famStatus()}</p></div>${live}${kid}<div class="tacts"><button class="chipb tact" data-act="famopen" data-tab="chat">${I.chat}Chat${unread ? `<span class="badge">${unread}</span>` : ''}</button><button class="chipb tact" data-act="famopen" data-tab="duel">${I.swords}Desafíos</button><button class="chipb tact" data-act="famopen" data-tab="vales">${I.gift}Vales</button><button class="chipb tact" data-act="famopen" data-tab="gente">${I.users}Personas</button></div></section>`;
+}
+function famTrailBand() {
+  const R = famKidData(), n = famKidName();
+  if (!R) return `<section class="in trailw" id="trailband"><div class="thead"><h2>El camino de ${esc(n)} a la ESFM</h2></div><p class="note">Cuando ${esc(n)} abra su app con internet, aquí verás en qué paso de su camino va.</p></section>`;
+  const p = Math.max(0, Math.min(TRAIL.TOTAL, +R.pasos || 0)), act = S.fam.d && S.fam.d.progreso ? S.fam.d.progreso.actualizado : null;
+  const hoy = (R.dia === dk() ? +R.hoy || 0 : 0), hecho = hoy >= (R.meta || GOAL);
+  return `<section class="in trailw" id="trailband"><div class="thead"><h2>El camino de ${esc(n)} a la ESFM</h2><p class="tmeta"><b>Paso ${p} de ${TRAIL.TOTAL}</b> · ${hecho ? 'hoy ya avanzó' : `hoy: ${hoy}/${R.meta || GOAL}`} · nivel ${esc(R.nivel)} (${esc(R.nivelNombre || '')}) · racha de ${pl(+R.racha || 0, 'día')}</p></div><div class="trail" id="trail">${TRAIL.svg(p, esc(n), undefined, {})}</div><p class="note tnote">Cada día que ${esc(n)} responde ${GOAL} preguntas avanza un paso.${act ? ` Actualizado ${esc(hace(act))}.` : ''}${R.mejorSim >= 0 ? ` Mejor simulacro completo: ${esc(R.mejorSim)} de 100.` : ''}</p></section>`;
+}
+
+// ── pantalla Familia
+function vFam() {
+  if (!famOn()) { S.view = 'home'; return vHome(); }
+  const tab = S.fam.tab || 'chat', u = famUnread();
+  const tabs = [['chat', 'Chat'], ['duel', 'Desafíos'], ['vales', 'Vales'], ['gente', 'Personas']];
+  return `${qbar('Familia')}<main class="in famv"><nav class="ftabs" role="tablist" aria-label="Secciones de la familia">${tabs.map(([k, l]) => `<button role="tab" aria-selected="${tab === k}" class="${tab === k ? 'on' : ''}" data-act="famtab" data-tab="${k}">${l}${k === 'chat' && u && tab !== 'chat' ? `<span class="badge">${u}</span>` : ''}</button>`).join('')}</nav><p class="fstat" id="fstat">${famStatus()}</p><div id="fpanel">${famPanel(tab)}</div>${tab === 'chat' ? '<div class="fcomp"><input id="fmsg" class="nmi" maxlength="500" placeholder="Escribe un mensaje…" autocomplete="off" enterkeyhint="send" aria-label="Mensaje"><button class="btn" data-act="famsend">Enviar</button></div>' : ''}</main>`;
+}
+const msgHtml = m => m.tipo === 'sistema'
+  ? `<p class="msys">${esc(m.texto)}</p>`
+  : `<div class="cmsg${m.mio ? ' mine' : ''}">${m.mio ? '' : `<b>${esc(m.nombre)}</b>`}<p>${esc(m.texto)}</p><time>${esc(hhmm(m.creado))}</time></div>`;
+function famPanel(tab) {
+  const d = S.fam.d, me = st.fam.miembro;
+  if (tab === 'chat') {
+    return `<div class="fmsgs" id="fmsgs" aria-live="polite">${S.fam.msgs.length ? S.fam.msgs.map(msgHtml).join('') : '<p class="msys">Todavía no hay mensajes. ¡Escribe el primero!</p>'}</div>`;
+  }
+  if (tab === 'duel') {
+    const r = famReto(), fin = famRetos().filter(x => x.estado === 'fin');
+    let out = '';
+    if (r) {
+      const dentro = r.jugadores.some(j => j.id === me);
+      out += `<div class="fcard"><h3>${r.estado === 'sala' ? 'Sala abierta' : 'Desafío en juego'}</h3><p>Creado por <b>${esc(r.creador_nombre)}</b>${r.premio ? ` · premio para el ganador: <b>${esc(r.premio)}</b>` : ''}</p><p class="note">Jugadores: ${r.jugadores.map(j => esc(j.nombre)).join(', ')} (${r.jugadores.length} de 4)</p>${r.estado === 'sala' || dentro ? `<div class="drow left"><button class="btn" data-act="duelgo" data-id="${esc(r.id)}">${dentro ? 'Ir a la sala' : 'Entrar a la sala'}</button></div>` : '<p class="note">Ya empezó: espera al siguiente.</p>'}</div>`;
+    } else {
+      out += `<div class="fcard"><h3>Nuevo desafío en vivo</h3><p class="note">Hasta 4 personas responden las mismas ${10} preguntas al mismo tiempo, con 20 segundos cada una. Gana quien acierte más; si empatan, quien respondió más rápido.</p><label class="tlab" for="dpremio">Premio para el ganador</label><input id="dpremio" class="nmi sm" maxlength="60" value="${esc(st.fam.premio != null ? st.fam.premio : '30 Bs')}" placeholder="Por ejemplo: 30 Bs"><div class="drow left"><button class="btn" data-act="duelnew">${I.swords}Crear desafío</button></div></div>`;
+    }
+    if (fin.length) {
+      const f = fin[0];
+      out += `<div class="fcard"><h3>Último desafío</h3><p>${f.ganador_nombre ? `🏆 Ganó <b>${esc(f.ganador_nombre)}</b>${f.premio ? ` y se lleva <b>${esc(f.premio)}</b>` : ''}.` : 'Nadie acertó esta vez.'}</p><ol class="drank">${f.jugadores.map(j => `<li><span>${esc(j.nombre)}</span><b>${j.aciertos} de ${f.n}</b></li>`).join('')}</ol>${f.jugadores.some(j => j.id === me) ? `<div class="drow left"><button class="btn ghost" data-act="duelgo" data-id="${esc(f.id)}">Ver resultados</button></div>` : ''}</div>`;
+    }
+    return out;
+  }
+  if (tab === 'vales') {
+    const V = (d && d.vales) || [];
+    if (famKid()) {
+      const loc = st.vales || [];
+      return `<div class="fcard"><h3>Tus vales</h3><p class="note">Cuando alguien de tu familia escanea el QR de tu vale con su celular, queda canjeado aquí y en su app.</p>${loc.length ? `<ul class="plist">${loc.slice().reverse().map(v => `<li class="${v.x ? 'used' : 'got'}"><span class="pg">${esc(v.k === 'R' ? 'Desafío ganado' : prizeGoal(v.k))}</span><b class="pp">${esc(v.p)}</b>${v.x ? `<span class="pst done">Canjeado${v.por ? ` por ${esc(v.por)}` : ''}</span>` : `<button class="btn sm" data-act="vale" data-id="${esc(v.id)}">Ver vale</button>`}</li>`).join('')}</ul>` : '<p class="note">Todavía no ganaste vales. ¡Sube de nivel para ganar el primero!</p>'}</div>`;
+    }
+    const deKid = V.filter(v => v.miembro !== me), mios = V.filter(v => v.miembro === me);
+    return `<div class="fcard"><h3>Vales de ${esc(famKidName())}</h3><p class="note">Para canjear, escanea el código QR del vale con la cámara de tu celular, o toca «Canjear» aquí cuando le entregues el premio.</p>${deKid.length ? `<ul class="plist">${deKid.map(v => `<li class="${v.canjeado ? 'used' : 'got'}"><span class="pg">${esc(v.dueno)} · ${esc(v.clave === 'R' ? 'Desafío ganado' : prizeGoal(v.clave))}</span><b class="pp">${esc(v.premio)}</b>${v.canjeado ? `<span class="pst done">Canjeado${v.por ? ` por ${esc(v.por)}` : ''}</span>` : `<button class="btn sm" data-act="famcanje" data-id="${esc(v.id)}">Canjear</button>`}</li>`).join('')}</ul>` : `<p class="note">${esc(famKidName())} todavía no ganó vales.</p>`}</div>${mios.length ? `<div class="fcard"><h3>Tus vales</h3><ul class="plist">${mios.map(v => `<li class="${v.canjeado ? 'used' : 'got'}"><span class="pg">${esc(v.motivo || 'Desafío ganado')}</span><b class="pp">${esc(v.premio)}</b>${v.canjeado ? '<span class="pst done">Canjeado</span>' : `<button class="btn sm" data-act="svale" data-id="${esc(v.id)}">Ver vale</button>`}</li>`).join('')}</ul></div>` : ''}`;
+  }
+  // personas
+  const M = (d && d.miembros) || [], url = `${APP_URL}#familia=${st.fam.codigo}`;
+  return `<div class="fcard finv"><h3>Invita a tu familia</h3><p class="note">Que escaneen este código con la cámara de su celular, o que abran la app y escriban el código en «Tengo un código».</p><div class="vq">${qrSvg(url)}</div><p class="fcode">${esc(famCode(st.fam.codigo))}</p><div class="drow center"><button class="btn" data-act="famshare">Compartir por WhatsApp</button></div></div><div class="fcard"><h3>Personas</h3><ul class="fmem">${M.map(m => `<li><span><b>${esc(m.nombre)}</b>${m.id === me ? ' (tú)' : ''}<small>${m.rol === 'estudiante' ? 'Estudiante' : 'Familia'} · ${esc(hace(m.visto, true))}</small></span>${famKid() && m.id !== me ? `<button class="btn ghost sm" data-act="famquitar" data-id="${esc(m.id)}" data-n="${esc(m.nombre)}">Quitar</button>` : ''}</li>`).join('')}</ul>${famAdult() ? '<div class="drow left"><button class="btn ghost" data-act="famsalir">Salir de la familia</button></div>' : ''}</div>`;
+}
+function famPanelPaint() {
+  const fs = $('#fstat'); if (fs) fs.innerHTML = famStatus();
+  const tab = S.fam.tab || 'chat';
+  if (tab === 'chat') {
+    const box = $('#fmsgs'); if (!box) return;
+    const abajo = box.scrollHeight - box.scrollTop - box.clientHeight < 60;
+    box.innerHTML = S.fam.msgs.length ? S.fam.msgs.map(msgHtml).join('') : '<p class="msys">Todavía no hay mensajes. ¡Escribe el primero!</p>';
+    if (abajo) box.scrollTop = box.scrollHeight;
+    if (st.fam && st.fam.leido !== S.fam.last) { st.fam.leido = S.fam.last; save(); }
+    return;
+  }
+  if (D.activeElement && D.activeElement.closest && D.activeElement.closest('#fpanel input')) return;
+  const p = $('#fpanel'), html = famPanel(tab);
+  if (p && p.dataset.sig !== html) { p.innerHTML = html; p.dataset.sig = html; }
+  const tb = $('.ftabs'); if (tb) { const u = famUnread(), b = tb.querySelector('[data-tab="chat"]'); if (b) b.innerHTML = `Chat${u ? `<span class="badge">${u}</span>` : ''}`; }
+}
+
+// ── desafío en vivo
+function duelQuestions() {
+  const ok = q => q.q && q.q.length >= 3 && q.q.length <= 600 && q.o.length === 4 && q.o.every(o => o.length >= 1 && o.length <= 300);
+  const pick = (a, k) => shuf(BANK.filter(q => q.a === a && ok(q))).slice(0, k);
+  return shuf([...pick('RL', 3), ...pick('CG', 4), ...pick('HSE', 3)]).map(q => {
+    const ord = shuf(q.o.map((_, i) => i));
+    return { a: q.a, s: q.s || '', t: q.q, o: ord.map(i => q.o[i]), c: ord.indexOf(q.c), e: q.e || '' };
+  });
+}
+function famPutReto(r) {
+  if (!S.fam.d) return;
+  const L = S.fam.d.retos || [], i = L.findIndex(x => x.id === r.id);
+  if (i >= 0) L[i] = r; else L.unshift(r);
+  S.fam.d.retos = L;
+}
+const duelNow = () => Date.now() + (S.fam.off || 0);
+function duelPhase(r) {
+  if (r.estado !== 'jugando') return { k: r.estado };
+  const el = duelNow() - Date.parse(r.inicio);
+  if (el < 0) return { k: 'cd', left: -el };
+  const idx = Math.floor(el / (r.seg * 1000));
+  if (idx >= r.n) return { k: 'espera' };
+  return { k: 'q', idx, left: r.seg * 1000 - (el - idx * r.seg * 1000) };
+}
+function duelKey(r) {
+  const ph = duelPhase(r), me = st.fam.miembro;
+  if (ph.k === 'q') { const a = S.duel.ans[ph.idx]; return `q${ph.idx}${a ? (a.pending ? 'p' : 'a') : ''}${r.jugadores.some(j => j.id === me) ? '' : 'x'}`; }
+  return `${ph.k}|${r.jugadores.map(j => j.id).join(',')}|${r.ganador || ''}`;
+}
+function duelBoard(r) {
+  const me = st.fam.miembro;
+  return `<ol class="dboard" id="dboard">${r.jugadores.map((j, i) => `<li class="${j.id === me ? 'me' : ''}"><span>${i === 0 && r.estado === 'fin' && r.ganador === j.id ? '🏆 ' : ''}${esc(j.nombre)}</span><b>${j.aciertos}</b><small>${j.respondidas} de ${r.n}</small></li>`).join('')}</ol>`;
+}
+function duelBody(r) {
+  const me = st.fam.miembro, dentro = r.jugadores.some(j => j.id === me), ph = duelPhase(r);
+  if (r.estado === 'cancelado') return '<div class="fcard"><h3>Desafío cancelado</h3><p class="note">Pueden crear otro desde la pestaña Desafíos.</p><div class="drow left"><button class="btn" data-act="famback">Volver a Familia</button></div></div>';
+  if (r.estado === 'sala') {
+    const mio = r.creador === me, slots = [0, 1, 2, 3].map(i => r.jugadores[i] ? `<li class="on">${esc(r.jugadores[i].nombre)}${r.jugadores[i].id === r.creador ? '<small>creó la sala</small>' : ''}</li>` : '<li>Esperando…</li>').join('');
+    return `<div class="fcard dlobby"><h2>Sala del desafío</h2><p>${r.premio ? `El ganador se lleva <b>${esc(r.premio)}</b>.` : 'Desafío amistoso, sin premio.'} Son ${r.n} preguntas iguales para todos, con ${r.seg} segundos cada una.</p><ul class="dslots">${slots}</ul>${!dentro ? '<div class="drow left"><button class="btn" data-act="duelin">Entrar a la sala</button></div>' : mio ? `<div class="drow left"><button class="btn ghost" data-act="duelleave">Cancelar desafío</button><button class="btn" data-act="duelstart"${r.jugadores.length < 2 ? ' disabled' : ''}>¡Empezar!</button></div>${r.jugadores.length < 2 ? '<p class="note">Espera a que entre al menos otra persona.</p>' : ''}` : `<p class="note">Esperando a que ${esc(r.creador_nombre)} empiece…</p><div class="drow left"><button class="btn ghost" data-act="duelleave">Salir de la sala</button></div>`}</div>`;
+  }
+  if (r.estado === 'jugando') {
+    if (!dentro) return `<div class="fcard"><h3>El desafío ya empezó</h3><p class="note">Puedes ver el marcador en vivo.</p></div>${duelBoard(r)}`;
+    if (ph.k === 'cd') return `<div class="dcount"><p>¡Prepárate!</p><b id="dcount">${Math.ceil(ph.left / 1000)}</b></div>${duelBoard(r)}`;
+    if (ph.k === 'espera') return `<div class="fcard"><h3>¡Terminaste!</h3><p class="note">Calculando los resultados…</p></div>${duelBoard(r)}`;
+    const it = (r.preguntas || [])[ph.idx]; if (!it) return `<div class="fcard"><p class="note">Cargando la pregunta…</p></div>${duelBoard(r)}`;
+    const q = it.q, a = S.duel.ans[ph.idx];
+    const cls = i => !a || a.pending ? (a && a.opcion === i ? ' sel' : '') : i === a.c ? ' ok' : i === a.opcion ? ' bad' : '';
+    return `<div class="dq"><div class="dtop"><span class="pill">Pregunta ${ph.idx + 1} de ${r.n}</span><span class="dtime" id="dtime">${Math.ceil(ph.left / 1000)} s</span></div><div class="dbar"><i id="dbar" style="width:${Math.max(0, ph.left / (r.seg * 10))}%"></i></div><p class="dsub">${esc((AREAS[q.a] || {}).n || '')}${q.s ? ` · ${esc(q.s)}` : ''}</p><h2 class="dqt">${esc(q.t)}</h2><div class="dopts">${q.o.map((o, i) => `<button class="dopt${cls(i)}" data-act="duelans" data-i="${i}"${a ? ' disabled' : ''}><b>${'ABCD'[i]}</b><span>${esc(o)}</span></button>`).join('')}</div>${a && !a.pending ? `<p class="dfb ${a.ok ? 'ok' : 'bad'}">${a.ok ? '¡Correcto!' : a.c != null ? `No era esa: la correcta es la ${'ABCD'[a.c]}.` : 'Respuesta registrada.'} Espera la siguiente pregunta.</p>` : ''}</div>${duelBoard(r)}`;
+  }
+  // fin
+  const ganaste = r.ganador && r.ganador === me, sol = r.soluciones || [], mias = {};
+  (r.mias || []).forEach(x => { mias[x.idx] = x; });
+  const mivale = ganaste && r.premio ? ((S.fam.d && S.fam.d.vales) || []).find(v => v.id === 'R-' + r.id.replace(/-/g, '')) : null;
+  return `<div class="fcard dres"><h2>${ganaste ? '¡Ganaste el desafío!' : r.ganador_nombre ? `Ganó ${esc(r.ganador_nombre)}` : 'Nadie acertó esta vez'}</h2>${ganaste && r.premio ? `<p class="cv">${I.gift}<span>Tu vale: ${esc(r.premio)}</span></p>${mivale ? `<div class="drow center"><button class="btn" data-act="${famKid() ? 'vale' : 'svale'}" data-id="${esc(mivale.id)}">Ver mi vale</button></div>` : '<p class="note">Tu vale aparecerá en unos segundos en «Vales».</p>'}` : r.premio && r.ganador_nombre ? `<p class="note">${esc(r.ganador_nombre)} se lleva ${esc(r.premio)}.</p>` : ''}${duelBoard(r)}<details class="drev"><summary>Ver respuestas</summary><ol>${(r.preguntas || []).map(it => { const s = sol.find(x => x.idx === it.idx) || {}, m = mias[it.idx]; return `<li><p>${esc(it.q.t)}</p><p class="${m && m.ok ? 'ok' : 'bad'}">${m ? (m.ok ? '✓ Acertaste' : `✗ Elegiste: ${esc(it.q.o[m.opcion] || 'sin respuesta')}`) : '✗ Sin respuesta'}</p><p>Correcta: <b>${esc(it.q.o[s.c] || '')}</b>${s.e ? ` · ${esc(s.e)}` : ''}</p></li>`; }).join('')}</ol></details><div class="drow left"><button class="btn ghost" data-act="famback">Volver a Familia</button><button class="btn" data-act="duelagain">Otro desafío</button></div></div>`;
+}
+function vDuel() {
+  const r = S.duel && famRetoById(S.duel.id);
+  if (!r) return `${qbar('Desafío', '', 'famback', '‹ Familia')}<main class="in duel"><div class="fcard"><p class="note">${S.fam.ready ? 'Este desafío ya no está disponible.' : 'Cargando el desafío…'}</p><div class="drow left"><button class="btn ghost" data-act="famback">Volver a Familia</button></div></div></main>`;
+  (r.mias || []).forEach(x => { if (!S.duel.ans[x.idx]) S.duel.ans[x.idx] = { opcion: x.opcion, ok: x.ok }; });
+  S.duel.key = duelKey(r);
+  return `${qbar(r.estado === 'sala' ? 'Sala del desafío' : r.estado === 'fin' ? 'Resultados del desafío' : 'Desafío en vivo', '', 'famback', '‹ Familia')}<main class="in duel" id="duel">${duelBody(r)}</main>`;
+}
+let duelT = null;
+function duelTicker() { if (!duelT) duelT = setInterval(duelStep, 200); }
+function duelStep() {
+  if (S.view !== 'duel' || !S.duel) { clearInterval(duelT); duelT = null; return; }
+  const r = famRetoById(S.duel.id); if (!r) return;
+  const key = duelKey(r);
+  if (key !== S.duel.key) {
+    const prev = S.duel.key; S.duel.key = key;
+    const el = $('#duel'); if (el) el.innerHTML = duelBody(r);
+    const qt = $('.qbar .qt'); if (qt) qt.textContent = r.estado === 'sala' ? 'Sala del desafío' : r.estado === 'fin' ? 'Resultados del desafío' : 'Desafío en vivo';
+    if (key.startsWith('q') && !key.includes('a') && !key.includes('p') && prev !== key) SND.tap();
+    if (r.estado === 'fin' && !S.duel.fiesta) { S.duel.fiesta = true; if (r.ganador === st.fam.miembro) { SND.win(); FX.rain(); buzz([30, 60, 30]); } else SND.ok(); famSync(); }
+    return;
+  }
+  const ph = duelPhase(r);
+  if (ph.k === 'cd') { const c = $('#dcount'); if (c) c.textContent = Math.ceil(ph.left / 1000); }
+  else if (ph.k === 'q') {
+    const tm = $('#dtime'), br = $('#dbar');
+    if (tm) tm.textContent = `${Math.ceil(ph.left / 1000)} s`;
+    if (br) br.style.width = `${Math.max(0, ph.left / (r.seg * 10))}%`;
+  }
+}
+function duelPaint() {
+  const r = S.duel && famRetoById(S.duel.id);
+  if (!r) { if (S.fam.ready) render(); return; }
+  const b = $('#dboard'); if (b) b.outerHTML = duelBoard(r);
+  duelStep();
+}
+async function duelAnswer(i) {
+  const r = famRetoById(S.duel.id); if (!r) return;
+  const ph = duelPhase(r); if (ph.k !== 'q' || S.duel.ans[ph.idx]) return;
+  S.duel.ans[ph.idx] = { pending: true, opcion: i };
+  duelStep();
+  try {
+    const x = await rpc('responder_reto', { p_token: st.fam.tok, p_reto: r.id, p_idx: ph.idx, p_opcion: i });
+    S.duel.ans[ph.idx] = { opcion: i, ok: x.ok, c: x.c, e: x.e };
+    if (x.ok) { SND.ok(); buzz(20); } else { SND.bad(); buzz([40, 40, 40]); }
+  } catch (e) { S.duel.ans[ph.idx] = { opcion: i, ok: false, c: null }; toast(e.message); }
+  duelStep(); famSchedule(400);
+}
+
+// ── canje de vales al escanear
+async function famRedeem(d) {
+  try {
+    const r = await rpc('canjear_vale', { p_token: st.fam.tok, p_id: d.i, p_codigo: d.c });
+    S.dlg = { scan: d, st: r.estado, r };
+    if (r.estado === 'ok') { SND.win(); FX.rain(); buzz([30, 60, 30]); }
+    famSync();
+  } catch (e) {
+    if (e.hint === 'SIN_FAMILIA') { famForget(); S.dlg = { verify: {}, ok: false }; }
+    else S.dlg = { scan: d, st: 'error', msg: e.message };
+  }
+  render();
+}
+
+// ── diálogos de la familia
+function famDlg(d, box) {
+  if (d.famjoin) {
+    return box(`<h2>Unirme a la familia</h2><p class="note">Escribe el código que aparece en la app de Nícol (en «Familia» › «Personas») y tu nombre, como quieres que te vean en el chat.</p><label class="tlab" for="fjc">Código de la familia</label><input id="fjc" class="nmi" maxlength="12" value="${esc(famCode(d.code || ''))}" autocomplete="off" autocapitalize="characters" placeholder="ABCD-EF23"><label class="tlab" for="fjn">Tu nombre</label><input id="fjn" class="nmi" maxlength="24" autocomplete="off" placeholder="Por ejemplo: Papá"><div class="drow"><button class="btn ghost" data-act="dclose">Cancelar</button><button class="btn" data-act="famjoinok">Unirme</button></div>`, 'Unirme a la familia');
+  }
+  if (d.scan) {
+    const v = d.scan, r = d.r || {}, quien = r.dueno || v.n || 'la estudiante';
+    const body = {
+      cargando: `<p class="vok">Canjeando el vale…</p><p class="note">${esc(v.p)} para ${esc(quien)}</p>`,
+      ok: `<p class="vok">${I.check}¡Vale canjeado!</p><div class="vale"><div class="vh"><span>VALE</span><span>${esc(v.c)}</span></div><p class="vp">${esc(r.premio || v.p)}</p><p class="vr">para <b>${esc(quien)}</b></p><p class="vstamp">CANJEADO<small>${esc(fday(dk()))}</small></p></div><p class="note">Ya aparece como canjeado en su app. ¡Gracias por premiar su esfuerzo!</p>`,
+      ya: `<h2>Este vale ya fue canjeado</h2><p class="note">${esc(r.premio || v.p)} de ${esc(quien)}: lo canjeó ${esc(r.por || 'alguien de la familia')} el ${esc(fday(String(r.canjeado || '').slice(0, 10)))}.</p>`,
+      propio: '<h2>Este vale es tuyo</h2><p class="note">Pídele a quien te entrega el premio que escanee el código con su celular.</p>',
+      codigo: '<h2>El código no coincide</h2><p class="note">Pide que te muestren el vale desde su app y vuelve a escanearlo.</p>',
+      no_existe: `<h2>El vale aún no llegó</h2><p class="note">Ese vale todavía no está en el servidor, o es de otra familia. Pide a ${esc(quien)} que abra su app con internet y vuelve a escanear.</p>`,
+      error: `<h2>No se pudo canjear</h2><p class="note">${esc(d.msg || 'Revisa tu conexión.')}</p>`
+    }[d.st] || '';
+    const again = d.st === 'no_existe' || d.st === 'error' ? '<button class="btn ghost" data-act="famretry">Reintentar</button>' : '';
+    return box(`${body}<div class="drow">${again}<button class="btn" data-act="dclose">${d.st === 'ok' ? 'Listo' : 'Cerrar'}</button></div>`, 'Canje de vale');
+  }
+  if (d.famcanje) {
+    const v = ((S.fam.d && S.fam.d.vales) || []).find(x => x.id === d.famcanje);
+    if (!v) { S.dlg = null; return ''; }
+    return box(`<h2>¿Canjear este vale?</h2><div class="vale"><div class="vh"><span>VALE</span><span>${esc(v.codigo)}</span></div><p class="vp">${esc(v.premio)}</p><p class="vr">para <b>${esc(v.dueno)}</b>, ${esc(v.motivo || prizeWhy(v.clave))}</p></div><p class="note">Confírmalo cuando le entregues el premio: quedará como canjeado en su app.</p><div class="drow"><button class="btn ghost" data-act="dclose">Todavía no</button><button class="btn" data-act="famcanjeok" data-id="${esc(v.id)}">Sí, ya se lo di</button></div>`, 'Canjear vale');
+  }
+  if (d.svale) {
+    const v = ((S.fam.d && S.fam.d.vales) || []).find(x => x.id === d.svale);
+    if (!v) { S.dlg = null; return ''; }
+    const vv = { n: v.dueno, p: v.premio, d: v.fecha, k: v.clave, c: v.codigo, id: v.id };
+    return box(`<div class="vale${v.canjeado ? ' used' : ''}"><div class="vh"><span>VALE</span><span>${esc(v.codigo)}</span></div><p class="vp">${esc(v.premio)}</p><p class="vr">para <b>${esc(v.dueno)}</b>, ${esc(v.motivo || 'por ganar un desafío')}</p><div class="vq">${qrSvg(valeUrl(vv))}</div><p class="vc">${esc(fday(v.fecha))}</p>${v.canjeado ? `<p class="vstamp">CANJEADO<small>${esc(fday(String(v.canjeado).slice(0, 10)))}</small></p>` : ''}<p class="vn">${v.canjeado ? 'Este vale ya fue canjeado.' : 'Muéstraselo a quien te entrega el premio: al escanearlo queda canjeado.'}</p></div><div class="drow"><button class="btn" data-act="dclose">Cerrar</button></div>`, `Vale: ${v.premio}`);
+  }
+  if (d.famquitar) {
+    return box(`<h2>¿Quitar a ${esc(d.n)}?</h2><p class="note">Ya no verá el chat ni podrá canjear vales ni jugar desafíos. Puede volver a unirse con el código.</p><div class="drow"><button class="btn ghost" data-act="dclose">Cancelar</button><button class="btn" data-act="famquitarok" data-id="${esc(d.famquitar)}">Quitar</button></div>`, 'Quitar persona');
+  }
+  if (d.famsalir) {
+    return box('<h2>¿Salir de la familia?</h2><p class="note">Dejarás de ver el chat, los desafíos y los vales. Puedes volver a unirte con el código.</p><div class="drow"><button class="btn ghost" data-act="dclose">Cancelar</button><button class="btn" data-act="famsalirok">Salir</button></div>', 'Salir de la familia');
+  }
+  return null;
+}
+
+// ── acciones
+function famAct(act, b) {
+  const tok = st.fam && st.fam.tok;
+  const go = (fn, done) => fn().then(done).catch(e => { if (e.hint === 'SIN_FAMILIA') return famForget('Este celular ya no está en la familia.'); toast(e.message); });
+  switch (act) {
+    case 'famnew': {
+      if (famOn()) { S.view = 'fam'; render(); return true; }
+      const t = newTok();
+      b.disabled = true;
+      go(() => rpc('crear_familia', { p_token: t, p_nombre: nm() }), r => {
+        st.fam = { tok: t, rol: r.rol, codigo: r.codigo, nombre: r.nombre, miembro: r.miembro, leido: 0 }; save();
+        S.fam.tab = 'gente'; S.view = 'fam'; render(); scrollTo(0, 0); SND.win(); toast('¡Familia creada! Comparte el código para que se unan.'); famSync();
+      }).finally(() => { b.disabled = false; });
+      return true;
+    }
+    case 'famjoin': S.dlg = { famjoin: true, code: '' }; render(); setTimeout(() => $('#fjc')?.focus(), 30); return true;
+    case 'famjoinok': {
+      const code = ($('#fjc')?.value || '').trim(), name = ($('#fjn')?.value || '').trim();
+      if (code.replace(/[^A-Za-z0-9]/g, '').length < 6) { toast('Escribe el código de la familia.'); return true; }
+      if (!name) { toast('Escribe tu nombre.'); $('#fjn')?.focus(); return true; }
+      const t = (st.fam && st.fam.tok) || newTok();
+      b.disabled = true;
+      go(() => rpc('unirse_familia', { p_token: t, p_codigo: code, p_nombre: name }), r => {
+        st.fam = { tok: t, rol: r.rol, codigo: r.codigo, nombre: r.nombre, miembro: r.miembro, leido: 0 }; save();
+        S.dlg = null; S.fam.tab = 'chat'; S.view = 'fam'; render(); scrollTo(0, 0); SND.win();
+        toast(r.rol === 'estudiante' ? 'Este celular es el de la estudiante.' : `¡Listo, ${r.nombre}! Ya eres parte de la familia.`); famSync();
+      }).finally(() => { b.disabled = false; });
+      return true;
+    }
+    case 'famopen': S.fam.tab = b.dataset.tab || 'chat'; S.view = 'fam'; render(); scrollTo(0, 0); SND.tap(); return true;
+    case 'famtab': S.fam.tab = b.dataset.tab || 'chat'; render(); SND.tap(); return true;
+    case 'famback': S.duel = null; S.view = 'fam'; S.fam.tab = 'duel'; render(); scrollTo(0, 0); return true;
+    case 'famsend': {
+      const inp = $('#fmsg'), tx = (inp?.value || '').trim(); if (!tx || !tok) return true;
+      inp.value = ''; inp.focus();
+      go(() => rpc('enviar_mensaje', { p_token: tok, p_texto: tx }), () => { SND.tap(); famSync(); });
+      return true;
+    }
+    case 'famshare': {
+      const url = `${APP_URL}#familia=${st.fam.codigo}`;
+      window.open('https://wa.me/?text=' + encodeURIComponent(`Únete a la familia de ${famKid() ? nm() : famKidName()} en la app «Nícol avanza» para chatear, jugar desafíos y canjear sus vales: ${url}\nCódigo: ${famCode(st.fam.codigo)}`), '_blank', 'noopener');
+      return true;
+    }
+    case 'famcanje': S.dlg = { famcanje: b.dataset.id }; render(); return true;
+    case 'famcanjeok': {
+      const v = ((S.fam.d && S.fam.d.vales) || []).find(x => x.id === b.dataset.id); if (!v) return true;
+      b.disabled = true;
+      go(() => rpc('canjear_vale', { p_token: tok, p_id: v.id, p_codigo: v.codigo }), r => {
+        S.dlg = { scan: { n: v.dueno, p: v.premio, c: v.codigo, i: v.id }, st: r.estado, r };
+        if (r.estado === 'ok') { SND.win(); FX.rain(); }
+        render(); famSync();
+      });
+      return true;
+    }
+    case 'famretry': if (S.dlg && S.dlg.scan) { const sc = S.dlg.scan; S.dlg = { scan: sc, st: 'cargando' }; render(); famRedeem(sc); } return true;
+    case 'svale': S.dlg = { svale: b.dataset.id }; render(); return true;
+    case 'famquitar': S.dlg = { famquitar: b.dataset.id, n: b.dataset.n }; render(); return true;
+    case 'famquitarok': go(() => rpc('quitar_miembro', { p_token: tok, p_miembro: b.dataset.id }), () => { S.dlg = null; render(); toast('Listo.'); famSync(); }); return true;
+    case 'famsalir': S.dlg = { famsalir: true }; render(); return true;
+    case 'famsalirok': go(() => rpc('salir_familia', { p_token: tok }), () => famForget('Saliste de la familia.')); return true;
+    case 'duelnew': case 'duelagain': {
+      if (act === 'duelagain') { S.duel = null; S.view = 'fam'; S.fam.tab = 'duel'; render(); return true; }
+      const premio = ($('#dpremio')?.value || '').trim().slice(0, 60);
+      st.fam.premio = premio; save(); b.disabled = true;
+      go(() => rpc('crear_reto', { p_token: tok, p_premio: premio, p_preguntas: duelQuestions() }), r => {
+        famPutReto(r); S.duel = { id: r.id, ans: {} }; S.view = 'duel'; render(); scrollTo(0, 0); SND.combo(); famSync();
+      }).finally(() => { b.disabled = false; });
+      return true;
+    }
+    case 'duelgo': {
+      const id = b.dataset.id, r = famRetoById(id); if (!r) return true;
+      S.duel = { id, ans: {} };
+      if (r.estado === 'sala' && !r.jugadores.some(j => j.id === st.fam.miembro)) { famAct('duelin', b); return true; }
+      S.view = 'duel'; render(); scrollTo(0, 0); return true;
+    }
+    case 'duelin': {
+      const id = (S.duel && S.duel.id) || b.dataset.id; if (!id) return true;
+      S.duel = S.duel && S.duel.id === id ? S.duel : { id, ans: {} };
+      go(() => rpc('unirse_reto', { p_token: tok, p_reto: id }), r => { famPutReto(r); S.view = 'duel'; render(); scrollTo(0, 0); SND.tap(); famSync(); });
+      return true;
+    }
+    case 'duelstart': b.disabled = true; go(() => rpc('iniciar_reto', { p_token: tok, p_reto: S.duel.id }), r => { famPutReto(r); render(); famSync(); }).finally(() => { b.disabled = false; }); return true;
+    case 'duelleave': go(() => rpc('salir_reto', { p_token: tok, p_reto: S.duel.id }), () => { S.duel = null; S.view = 'fam'; S.fam.tab = 'duel'; render(); famSync(); }); return true;
+    case 'duelans': duelAnswer(+b.dataset.i); return true;
+  }
+  return false;
+}
+function famKey(e) {
+  if (e.key !== 'Enter') return false;
+  const id = e.target && e.target.id;
+  if (id === 'fmsg') { e.preventDefault(); $('[data-act="famsend"]')?.click(); return true; }
+  if (id === 'fjc' || id === 'fjn') { e.preventDefault(); if (id === 'fjc') $('#fjn')?.focus(); else $('[data-act="famjoinok"]')?.click(); return true; }
+  if (id === 'dpremio') { e.preventDefault(); $('[data-act="duelnew"]')?.click(); return true; }
+  return false;
+}
 
 }
 </script>
