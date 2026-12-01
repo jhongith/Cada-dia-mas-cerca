@@ -1,4 +1,4 @@
-const V = 'mas-cerca-v9';
+const V = 'mas-cerca-v10';
 const CORE = ['./', 'index.html', 'preguntas.json', 'textos.json', 'manifest.json', 'icon-192.png', 'icon-512.png', 'apple-touch-icon.png'];
 self.addEventListener('install', e => { e.waitUntil(caches.open(V).then(c => c.addAll(CORE)).then(() => self.skipWaiting())); });
 self.addEventListener('activate', e => {

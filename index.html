@@ -4,14 +4,14 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <link rel="icon" type="image/png" href="icon-192.png">
-<title>Nícol, cada día más cerca</title>
-<meta name="description" content="La app de Nícol para prepararse al examen de ingreso a la Normal de Camiri (ESFM 2027): cada día de práctica la acerca a su meta.">
+<title>Nicol, cada día más cerca</title>
+<meta name="description" content="La app de Nicol para prepararse al examen de ingreso a la Normal de Camiri (ESFM 2027): cada día de práctica la acerca a su meta.">
 <meta name="theme-color" content="#1d4b37">
 <link rel="manifest" href="manifest.json">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
-<meta name="apple-mobile-web-app-title" content="Nícol avanza">
+<meta name="apple-mobile-web-app-title" content="Nicol avanza">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -65,6 +65,19 @@ a{color:inherit;text-underline-offset:3px}
 .tnote{margin:8px 0 0}
 .prizew{margin-bottom:22px}
 .famw{margin-bottom:22px}
+.av{display:inline-grid;place-items:center;width:40px;height:40px;border-radius:50%;object-fit:cover;flex:none;color:#fff;font-weight:800;font-size:15px;line-height:1;border:2px solid var(--card);box-shadow:0 0 0 1px var(--line);background:#999}
+.av.sm{width:30px;height:30px;font-size:12px}
+.av.lg{width:76px;height:76px;font-size:26px}
+.avstack{display:flex;margin:0 0 10px 6px}.avstack .av{margin-left:-6px}
+.crow{display:flex;gap:8px;align-items:flex-end;align-self:flex-start;max-width:90%}
+.crow .cmsg{max-width:100%}
+.fprof{display:flex;align-items:center;gap:14px;margin:6px 0 4px}
+.fprof b.fpn{display:block;font-size:20px}.fprof small{color:var(--mut)}
+.fmem li .fmn{flex:1;min-width:0}
+.fmem li .av{margin-right:4px}
+.fchk{display:flex;align-items:center;gap:10px;margin:14px 0 2px;padding:10px 12px;border-radius:12px;border:1.5px dashed var(--line);font-weight:700;cursor:pointer}
+.fchk input{width:22px;height:22px;flex:none;accent-color:#1d4b37}
+.dslots li .av{display:grid;margin:0 auto 6px}
 .famcta{border:1.5px solid var(--line);border-radius:14px;padding:14px 16px;background:var(--card)}
 .famcta p{display:flex;gap:10px;margin:0;font-size:16px}
 .famcta p svg{width:24px;height:24px;flex:none;color:var(--acc)}
@@ -123,7 +136,7 @@ a{color:inherit;text-underline-offset:3px}
 .dopt.bad{border-color:#c0392b;background:rgba(255,129,115,.2)}
 .dfb{margin:10px 0 0;font-weight:700}.dfb.ok{color:#1f7a4a}.dfb.bad{color:#c0392b}
 .dboard{list-style:none;padding:0;margin:0 0 12px;display:grid;gap:6px}
-.dboard li{display:grid;grid-template-columns:1fr auto auto;align-items:center;gap:10px;padding:8px 12px;border-radius:12px;border:1.5px solid var(--line);background:var(--card)}
+.dboard li{display:grid;grid-template-columns:auto 1fr auto auto;align-items:center;gap:10px;padding:8px 12px;border-radius:12px;border:1.5px solid var(--line);background:var(--card)}
 .dboard li.me{border-color:var(--acc)}
 .dboard b{font-size:20px}.dboard small{color:var(--mut);font-size:13px}
 .dres .cv{margin:8px 0}
@@ -414,18 +427,18 @@ a{color:inherit;text-underline-offset:3px}
 <template id="tpl-guide">
 <section class="in guide">
 <div class="install" style="grid-column:1/-1">
-<h2>Instala «Nícol avanza» en tu celular</h2>
+<h2>Instala «Nicol avanza» en tu celular</h2>
 <p>La app instalada abre a pantalla completa, con su propio ícono, y funciona sin internet después de abrirla una vez. Ábrela desde <a href="https://jhongith.github.io/Cada-dia-mas-cerca/" target="_blank" rel="noopener">jhongith.github.io/Cada-dia-mas-cerca</a>.</p>
 <div class="steps">
-<div><h3>Android (Chrome)</h3><ol><li>Abre el enlace en Chrome.</li><li>Toca el botón «Instalar app» de la pantalla de inicio, o el menú ⋮ y luego «Instalar app» o «Agregar a la pantalla principal».</li><li>Confirma: aparecerá el ícono «Nícol avanza».</li></ol></div>
+<div><h3>Android (Chrome)</h3><ol><li>Abre el enlace en Chrome.</li><li>Toca el botón «Instalar app» de la pantalla de inicio, o el menú ⋮ y luego «Instalar app» o «Agregar a la pantalla principal».</li><li>Confirma: aparecerá el ícono «Nicol avanza».</li></ol></div>
 <div><h3>iPhone (Safari)</h3><ol><li>Abre el enlace en Safari.</li><li>Toca el botón Compartir (el cuadrado con la flecha hacia arriba).</li><li>Elige «Agregar a inicio» y luego «Agregar».</li></ol></div>
 </div>
 <p class="note">Tu progreso se guarda en cada dispositivo por separado. Para llevarlo a la app, usa «Copiar mi progreso» al pie de la pantalla de inicio y luego «Pegar un progreso» en la app.</p>
 </div>
 <div class="install" style="grid-column:1/-1">
 <h2>Premios, familia y música</h2>
-<p>Nícol gana un vale con código QR con cada nivel nuevo, con sus mejores simulacros completos (70 o más, y 85 o más) y al llegar a la ESFM. Para cambiar los premios: «Ver todos los premios» › «Configurar premios» (se protege con un PIN).</p>
-<p>En «Familia», Nícol crea su grupo y comparte el código o el QR. Quien se une puede chatear, ver su camino, jugar desafíos en vivo de hasta 4 personas (el ganador recibe un vale) y canjear los vales con solo escanear su código: el vale queda canjeado en el celular de Nícol.</p>
+<p>Nicol gana un vale con código QR con cada nivel nuevo, con sus mejores simulacros completos (70 o más, y 85 o más) y al llegar a la ESFM. Para cambiar los premios: «Ver todos los premios» › «Configurar premios» (se protege con un PIN).</p>
+<p>En «Familia», Nicol crea su grupo y comparte el código o el QR (si otra persona ya creó la familia, Nicol se une con el código marcando «Soy Nicol: este es mi celular»). Quien se une puede chatear, ver su camino, jugar desafíos en vivo de hasta 4 personas (el ganador recibe un vale) y canjear los vales con solo escanear su código: el vale queda canjeado en el celular de Nicol.</p>
 <p class="note">La música de fondo se prende con el primer toque en la pantalla y se apaga o prende con el botón de la nota musical, arriba a la derecha. Se pausa sola al salir de la app.</p>
 </div>
 <div>
@@ -878,9 +891,10 @@ const I = {
 };
 let BANK = [], TX = {}, TXL = [], HSES = [];
 const KEY = 'prepa-esfm-camiri-v1';
-const blank = () => ({ v: 1, area: {}, sub: {}, seen: {}, wrong: {}, hist: [], best: 0, pts: 0, days: {}, snd: true, name: 'Nícol' });
+const blank = () => ({ v: 1, area: {}, sub: {}, seen: {}, wrong: {}, hist: [], best: 0, pts: 0, days: {}, snd: true, name: 'Nicol' });
 let st = blank();
 try { const s = JSON.parse(localStorage.getItem(KEY) || 'null'); if (s && s.v === 1) st = Object.assign(blank(), s); } catch (e) { }
+if (st.name === 'Nícol') st.name = 'Nicol';
 const save = () => { try { localStorage.setItem(KEY, JSON.stringify(st)); } catch (e) { } };
 const S = { view: 'home', quick: null, quiz: null, res: null, dlg: null, qs: 0, canInstall: false };
 const app = $('#app');
@@ -914,7 +928,7 @@ function lvOf(p) {
   return { n, name: LVN[Math.min(n, LVN.length) - 1], lo: 50 * n * (n - 1), hi: 50 * (n + 1) * n };
 }
 function daysLeft() { const t = new Date(); t.setHours(0, 0, 0, 0); return Math.round((EXAM - t) / 864e5); }
-const nm = () => (st.name || 'Nícol').trim() || 'Nícol';
+const nm = () => (st.name || 'Nicol').trim() || 'Nicol';
 const hola = () => famAdult() ? (st.fam.nombre || 'familia') : nm();
 const goalDays = () => Object.values(st.days || {}).filter(n => n >= GOAL).length;
 const steps = () => Math.min(TRAIL.TOTAL, goalDays());
@@ -1448,7 +1462,7 @@ function hist() {
 function vHome() {
   const wn = Object.keys(st.wrong).length;
   const weak = Object.entries(st.sub).filter(([, v]) => v.n >= 3).map(([k, v]) => [k, pct(v.ok, v.n)]).filter(x => x[1] < 80).sort((a, b) => a[1] - b[1]).slice(0, 3);
-  const inst = S.canInstall && !standalone() ? '<div class="in inst"><p><span><b>Instala «Nícol avanza» en tu celular:</b> abre a pantalla completa y funciona sin internet.</span><button class="btn sm" data-act="install">' + I.down + 'Instalar</button></p></div>' : '';
+  const inst = S.canInstall && !standalone() ? '<div class="in inst"><p><span><b>Instala «Nicol avanza» en tu celular:</b> abre a pantalla completa y funciona sin internet.</span><button class="btn sm" data-act="install">' + I.down + 'Instalar</button></p></div>' : '';
   return `<header class="top in"><div class="tools">${musBtn()}${sndBtn()}</div><div class="ttl"><p class="hola">¡Hola, ${esc(hola())}!</p><h1>Cada día más cerca</h1><p class="lead">Tu entrenamiento para entrar a la Normal de Camiri</p><p class="daily">${esc(frase())}</p></div>${hud()}</header>${inst}${trailBand()}${prizeBand()}${famBand()}
 <section class="in hero"><div class="board" id="quick">${quickCard()}</div><div class="modes"><h2>Elige cómo practicar</h2><div class="mgrid">${tiles(wn)}</div></div></section>
 <section class="in prog"><div class="sheet">${sheet(est())}</div><div class="stats">${areaBars()}${weak.length ? `<p class="weak">Para reforzar: ${weak.map(([k, p]) => `<b>${esc(k)}</b> ${p} %`).join(' · ')}</p>` : ''}${week()}${hist()}</div></section>
@@ -1620,7 +1634,7 @@ app.addEventListener('click', e => {
     case 'doimport': {
       const o = dec($('#code')?.value || '');
       if (!o) { toast('Ese código no es válido. Cópialo completo, desde MASCERCA1:'); return; }
-      st = Object.assign(blank(), o); save(); S.dlg = null; S.quick = null; render(); toast('¡Progreso importado!'); SND.win(); return;
+      st = Object.assign(blank(), o); if (st.name === 'Nícol') st.name = 'Nicol'; save(); S.dlg = null; S.quick = null; render(); toast('¡Progreso importado!'); SND.win(); return;
     }
     case 'letter': return openLetter(+b.dataset.s);
     case 'mus': st.mus = !musOn(); save(); if (musOn()) MUS.start(); else MUS.stop(); break;
@@ -1654,7 +1668,7 @@ app.addEventListener('click', e => {
     }
     case 'share': window.open('https://wa.me/?text=' + encodeURIComponent(shareText()), '_blank', 'noopener'); SND.tap(); return;
     case 'rename': S.dlg = { rename: true }; render(); setTimeout(() => $('#nmi')?.select(), 30); return;
-    case 'savename': { const v = ($('#nmi')?.value || '').trim().slice(0, 18); if (!v) { toast('Escribe un nombre.'); return; } st.name = v; save(); S.dlg = null; render(); toast(`¡Listo, ${v}! Vamos por la ESFM.`); return; }
+    case 'savename': { const v = ($('#nmi')?.value || '').trim().slice(0, 18); if (!v) { toast('Escribe un nombre.'); return; } st.name = v; save(); S.dlg = null; render(); toast(`¡Listo, ${v}! Vamos por la ESFM.`); if (famOn()) famSync(); return; }
     case 'reset': S.dlg = { t: '¿Reiniciar tu progreso?', m: 'Se borrarán tus puntos, racha, estadísticas, errores e historial de simulacros en este dispositivo.', yes: 'Reiniciar', act: 'doreset' }; break;
     case 'doreset': { const keep = { snd: st.snd, name: st.name, mus: st.mus, prz: st.prz, pin: st.pin, vales: st.vales, rtime: st.rtime, fam: st.fam, famc: st.famc }; st = blank(); Object.keys(keep).forEach(k => { if (keep[k] !== undefined) st[k] = keep[k]; }); save(); S.dlg = null; S.quick = null; S.qs = 0; break; }
     case 'reload': location.reload(); return;
@@ -1677,7 +1691,7 @@ D.addEventListener('keydown', e => {
   if (e.key === 'ArrowLeft' && MODES[S.quiz.mode].exam && S.quiz.i > 0) { S.quiz.i--; render(); }
 });
 addEventListener('beforeinstallprompt', e => { e.preventDefault(); installEv = e; S.canInstall = true; if (S.view === 'home' && !S.dlg && BANK.length) render(); });
-addEventListener('appinstalled', () => { installEv = null; S.canInstall = false; toast(`¡Listo! Ya tienes «Nícol avanza» en tu celular.`); if (S.view === 'home' && BANK.length) render(); });
+addEventListener('appinstalled', () => { installEv = null; S.canInstall = false; toast(`¡Listo! Ya tienes «Nicol avanza» en tu celular.`); if (S.view === 'home' && BANK.length) render(); });
 
 // ── Arranque
 window.claude?.hot?.snapshot?.(() => ({ view: S.view === 'result' ? 'home' : S.view, quiz: S.quiz, quick: S.quick }));
@@ -1723,14 +1737,14 @@ async function rpc(fn, args) {
 }
 const newTok = () => { const b = new Uint8Array(24); crypto.getRandomValues(b); let s = ''; b.forEach(x => { s += String.fromCharCode(x); }); return btoa(s).replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, ''); };
 
-S.fam = { d: null, msgs: [], last: 0, online: null, off: 0, err: '', tab: 'chat', ready: false };
+S.fam = { d: null, msgs: [], last: 0, online: null, off: 0, err: '', tab: 'chat', ready: false, fotos: {} };
 S.duel = null;
 const famOn = () => !!(st.fam && st.fam.tok && st.fam.codigo);
 const famKid = () => famOn() && st.fam.rol === 'estudiante';
 const famAdult = () => famOn() && st.fam.rol === 'familia';
 const famCode = c => { const x = String(c || '').toUpperCase(); return x.length === 8 ? `${x.slice(0, 4)}-${x.slice(4)}` : x; };
 const famKidData = () => { const p = S.fam.d && S.fam.d.progreso; return p && p.datos && typeof p.datos === 'object' ? p.datos : null; };
-const famKidName = () => { const d = famKidData(); if (d && d.nombre) return d.nombre; const k = S.fam.d && (S.fam.d.miembros || []).find(m => m.rol === 'estudiante'); return k ? k.nombre : 'Nícol'; };
+const famKidName = () => { const d = famKidData(); if (d && d.nombre) return d.nombre; const k = S.fam.d && (S.fam.d.miembros || []).find(m => m.rol === 'estudiante'); return k ? k.nombre : 'Nicol'; };
 const famRetos = () => (S.fam.d && S.fam.d.retos) || [];
 const famReto = () => famRetos().find(r => r.estado === 'sala' || r.estado === 'jugando') || null;
 const famRetoById = id => famRetos().find(r => r.id === id) || null;
@@ -1742,6 +1756,65 @@ function famStatus() {
   if (S.fam.online === false) return '<span class="off">Sin conexión: se actualizará al volver el internet</span>';
   const n = S.fam.d ? (S.fam.d.miembros || []).length : 0;
   return `${n ? pl(n, 'persona') + ' · ' : ''}código <b>${esc(famCode(st.fam.codigo))}</b>`;
+}
+
+// ── fotos de perfil
+const AVC = ['#d1603d', '#3d7cc9', '#5c9c7a', '#d9902b', '#8d5fc7', '#23877c', '#c7465f', '#5f7f2a'];
+const avColor = k => { let h = 0; for (const ch of String(k || '')) h = (h * 31 + ch.charCodeAt(0)) >>> 0; return AVC[h % AVC.length]; };
+const iniciales = n => String(n || '?').trim().split(/\s+/).filter(Boolean).slice(0, 2).map(w => w[0]).join('').toUpperCase() || '?';
+const FOTO_OK = /^data:image\/(jpeg|webp);base64,[A-Za-z0-9+/=]+$/;
+function avatar(id, nombre, cls) {
+  const f = id && S.fam.fotos && S.fam.fotos[id];
+  return f && f.url && FOTO_OK.test(f.url)
+    ? `<img class="av${cls ? ' ' + cls : ''}" src="${f.url}" alt="">`
+    : `<span class="av ini${cls ? ' ' + cls : ''}" style="background:${avColor(id || nombre)}" aria-hidden="true">${esc(iniciales(nombre))}</span>`;
+}
+async function famFotosSync(d) {
+  const need = (d.miembros || []).some(m => (m.foto_v || 0) !== ((S.fam.fotos[m.id] || {}).v || 0));
+  if (!need || S.fam.fotoBusy) return;
+  S.fam.fotoBusy = true;
+  try {
+    const L = await rpc('fotos', { p_token: st.fam.tok }), F = {};
+    (L || []).forEach(x => { F[x.id] = { v: x.v || 0, url: x.foto && FOTO_OK.test(x.foto) ? x.foto : '' }; });
+    S.fam.fotos = F; st.famc = Object.assign(st.famc || {}, { fotos: F }); save(); famPaint();
+  } catch (e) { } finally { S.fam.fotoBusy = false; }
+}
+function photoData(file) {
+  return new Promise((ok, no) => {
+    const u = URL.createObjectURL(file), img = new Image();
+    img.onload = () => {
+      try {
+        const w = img.naturalWidth, h = img.naturalHeight, s = Math.min(w, h);
+        if (!s) throw new Error('No se pudo leer esa foto.');
+        const c = D.createElement('canvas'); c.width = c.height = 192;
+        c.getContext('2d').drawImage(img, (w - s) / 2, (h - s) / 2, s, s, 0, 0, 192, 192);
+        let q = 0.85, url = c.toDataURL('image/jpeg', q);
+        while (url.length > 45000 && q > 0.35) { q -= 0.1; url = c.toDataURL('image/jpeg', q); }
+        URL.revokeObjectURL(u);
+        if (!FOTO_OK.test(url)) throw new Error('Tu celular no pudo convertir esa foto.');
+        ok(url);
+      } catch (e) { URL.revokeObjectURL(u); no(e); }
+    };
+    img.onerror = () => { URL.revokeObjectURL(u); no(new Error('No se pudo abrir esa imagen. Prueba con otra foto.')); };
+    img.src = u;
+  });
+}
+function famPickPhoto() {
+  let inp = $('#ffoto');
+  if (!inp) {
+    inp = D.createElement('input'); inp.type = 'file'; inp.accept = 'image/*'; inp.id = 'ffoto'; inp.hidden = true;
+    D.body.appendChild(inp);
+    inp.addEventListener('change', async () => {
+      const file = inp.files && inp.files[0]; if (!file || !famOn()) return;
+      toast('Preparando tu foto…');
+      try {
+        const url = await photoData(file);
+        await rpc('poner_foto', { p_token: st.fam.tok, p_foto: url });
+        S.fam.fotos[st.fam.miembro] = { v: -1, url }; famPaint(); SND.ok(); toast('¡Foto lista! Tu familia ya la ve en el chat.'); famSync();
+      } catch (e) { toast(e.message || 'No se pudo usar esa foto.'); }
+    });
+  }
+  inp.value = ''; inp.click();
 }
 
 // ── sincronización
@@ -1762,6 +1835,7 @@ async function famSync() {
     S.fam.off = Date.parse(d.ahora) - (t0 + Date.now()) / 2;
     S.fam.online = true; S.fam.err = '';
     famMerge(d);
+    famFotosSync(d);
     if (famKid()) await famKidSync(d);
     S.fam.ready = true;
   } catch (e) {
@@ -1777,7 +1851,7 @@ function famMerge(d) {
   S.fam.d = d;
   Object.assign(st.fam, { rol: d.yo.rol, nombre: d.yo.nombre, miembro: d.yo.id, codigo: d.codigo });
   if (S.view === 'fam' && S.fam.tab === 'chat' && !D.hidden) st.fam.leido = S.fam.last;
-  st.famc = { d: Object.assign({}, d, { mensajes: [], retos: [] }), msgs: S.fam.msgs.slice(-40), last: S.fam.last };
+  st.famc = { d: Object.assign({}, d, { mensajes: [], retos: [] }), msgs: S.fam.msgs.slice(-40), last: S.fam.last, fotos: S.fam.fotos };
   save();
   if (S.fam.ready && prev) {
     const otros = nuevos.filter(m => !m.mio);
@@ -1793,6 +1867,7 @@ function famMerge(d) {
   famPaint();
 }
 async function famKidSync(d) {
+  if (d.yo.nombre !== nm()) { try { await rpc('renombrar', { p_token: st.fam.tok, p_nombre: nm() }); st.fam.nombre = nm(); } catch (e) { } }
   const mine = (d.vales || []).filter(v => v.miembro === d.yo.id), byId = {};
   mine.forEach(v => { byId[v.id] = v; });
   st.vales = st.vales || [];
@@ -1816,12 +1891,12 @@ async function famKidSync(d) {
 }
 function famForget(msg) {
   st.fam = null; delete st.famc; save();
-  S.fam = { d: null, msgs: [], last: 0, online: null, off: 0, err: '', tab: 'chat', ready: false }; S.duel = null;
+  S.fam = { d: null, msgs: [], last: 0, online: null, off: 0, err: '', tab: 'chat', ready: false, fotos: {} }; S.duel = null;
   if (S.view === 'fam' || S.view === 'duel') S.view = 'home';
   S.dlg = null; render(); if (msg) toast(msg);
 }
 function famInit() {
-  if (famOn() && st.famc) { S.fam.d = st.famc.d || null; S.fam.msgs = st.famc.msgs || []; S.fam.last = st.famc.last || 0; }
+  if (famOn() && st.famc) { S.fam.d = st.famc.d || null; S.fam.msgs = st.famc.msgs || []; S.fam.last = st.famc.last || 0; S.fam.fotos = st.famc.fotos || {}; }
   famHash();
   if (famOn()) setTimeout(famSync, 50);
 }
@@ -1854,7 +1929,7 @@ function famPaint(force) {
 // ── tarjetas de la pantalla de inicio
 function famBand() {
   if (!famOn()) {
-    return `<section class="in famw" id="famband"><div class="thead"><h2>Familia</h2></div><div class="famcta"><p>${I.users}<span>Conecta a tu familia para jugar desafíos en vivo, chatear y canjear los vales con solo escanear el código.</span></p><div class="drow left"><button class="btn" data-act="famnew">Soy ${esc(nm())}: crear la familia</button><button class="btn ghost" data-act="famjoin">Tengo un código</button></div></div></section>`;
+    return `<section class="in famw" id="famband"><div class="thead"><h2>Familia</h2></div><div class="famcta"><p>${I.users}<span>Conecta a tu familia para jugar desafíos en vivo, chatear y canjear los vales con solo escanear el código.</span></p><div class="drow left"><button class="btn" data-act="famnew">Soy ${esc(nm())}: crear la familia</button><button class="btn ghost" data-act="famjoin">Tengo un código</button></div><p class="note small">Si alguien de tu familia ya la creó, toca «Tengo un código».</p></div></section>`;
   }
   const r = famReto(), me = st.fam.miembro, unread = famUnread();
   let live = '';
@@ -1868,7 +1943,8 @@ function famBand() {
     const pend = ((S.fam.d && S.fam.d.vales) || []).filter(v => !v.canjeado && v.miembro !== me);
     kid = pend.length ? `<div class="vchips">${pend.slice(0, 4).map(v => `<button class="vchip" data-act="famcanje" data-id="${esc(v.id)}">${I.gift}<span><b>${esc(v.premio)}</b><small>Vale de ${esc(v.dueno)} por canjear · tócalo cuando se lo entregues</small></span></button>`).join('')}</div>` : '';
   }
-  return `<section class="in famw" id="famband"><div class="thead"><h2>Familia</h2><p class="tmeta">${famStatus()}</p></div>${live}${kid}<div class="tacts"><button class="chipb tact" data-act="famopen" data-tab="chat">${I.chat}Chat${unread ? `<span class="badge">${unread}</span>` : ''}</button><button class="chipb tact" data-act="famopen" data-tab="duel">${I.swords}Desafíos</button><button class="chipb tact" data-act="famopen" data-tab="vales">${I.gift}Vales</button><button class="chipb tact" data-act="famopen" data-tab="gente">${I.users}Personas</button></div></section>`;
+  const caras = ((S.fam.d && S.fam.d.miembros) || []).map(m => avatar(m.id, m.nombre, 'sm')).join('');
+  return `<section class="in famw" id="famband"><div class="thead"><h2>Familia</h2><p class="tmeta">${famStatus()}</p></div>${caras ? `<div class="avstack">${caras}</div>` : ''}${live}${kid}<div class="tacts"><button class="chipb tact" data-act="famopen" data-tab="chat">${I.chat}Chat${unread ? `<span class="badge">${unread}</span>` : ''}</button><button class="chipb tact" data-act="famopen" data-tab="duel">${I.swords}Desafíos</button><button class="chipb tact" data-act="famopen" data-tab="vales">${I.gift}Vales</button><button class="chipb tact" data-act="famopen" data-tab="gente">${I.users}Personas</button></div></section>`;
 }
 function famTrailBand() {
   const R = famKidData(), n = famKidName();
@@ -1887,7 +1963,9 @@ function vFam() {
 }
 const msgHtml = m => m.tipo === 'sistema'
   ? `<p class="msys">${esc(m.texto)}</p>`
-  : `<div class="cmsg${m.mio ? ' mine' : ''}">${m.mio ? '' : `<b>${esc(m.nombre)}</b>`}<p>${esc(m.texto)}</p><time>${esc(hhmm(m.creado))}</time></div>`;
+  : m.mio
+    ? `<div class="cmsg mine"><p>${esc(m.texto)}</p><time>${esc(hhmm(m.creado))}</time></div>`
+    : `<div class="crow">${avatar(m.miembro, m.nombre, 'sm')}<div class="cmsg"><b>${esc(m.nombre)}</b><p>${esc(m.texto)}</p><time>${esc(hhmm(m.creado))}</time></div></div>`;
 function famPanel(tab) {
   const d = S.fam.d, me = st.fam.miembro;
   if (tab === 'chat') {
@@ -1918,8 +1996,9 @@ function famPanel(tab) {
     return `<div class="fcard"><h3>Vales de ${esc(famKidName())}</h3><p class="note">Para canjear, escanea el código QR del vale con la cámara de tu celular, o toca «Canjear» aquí cuando le entregues el premio.</p>${deKid.length ? `<ul class="plist">${deKid.map(v => `<li class="${v.canjeado ? 'used' : 'got'}"><span class="pg">${esc(v.dueno)} · ${esc(v.clave === 'R' ? 'Desafío ganado' : prizeGoal(v.clave))}</span><b class="pp">${esc(v.premio)}</b>${v.canjeado ? `<span class="pst done">Canjeado${v.por ? ` por ${esc(v.por)}` : ''}</span>` : `<button class="btn sm" data-act="famcanje" data-id="${esc(v.id)}">Canjear</button>`}</li>`).join('')}</ul>` : `<p class="note">${esc(famKidName())} todavía no ganó vales.</p>`}</div>${mios.length ? `<div class="fcard"><h3>Tus vales</h3><ul class="plist">${mios.map(v => `<li class="${v.canjeado ? 'used' : 'got'}"><span class="pg">${esc(v.motivo || 'Desafío ganado')}</span><b class="pp">${esc(v.premio)}</b>${v.canjeado ? '<span class="pst done">Canjeado</span>' : `<button class="btn sm" data-act="svale" data-id="${esc(v.id)}">Ver vale</button>`}</li>`).join('')}</ul></div>` : ''}`;
   }
   // personas
-  const M = (d && d.miembros) || [], url = `${APP_URL}#familia=${st.fam.codigo}`;
-  return `<div class="fcard finv"><h3>Invita a tu familia</h3><p class="note">Que escaneen este código con la cámara de su celular, o que abran la app y escriban el código en «Tengo un código».</p><div class="vq">${qrSvg(url)}</div><p class="fcode">${esc(famCode(st.fam.codigo))}</p><div class="drow center"><button class="btn" data-act="famshare">Compartir por WhatsApp</button></div></div><div class="fcard"><h3>Personas</h3><ul class="fmem">${M.map(m => `<li><span><b>${esc(m.nombre)}</b>${m.id === me ? ' (tú)' : ''}<small>${m.rol === 'estudiante' ? 'Estudiante' : 'Familia'} · ${esc(hace(m.visto, true))}</small></span>${famKid() && m.id !== me ? `<button class="btn ghost sm" data-act="famquitar" data-id="${esc(m.id)}" data-n="${esc(m.nombre)}">Quitar</button>` : ''}</li>`).join('')}</ul>${famAdult() ? '<div class="drow left"><button class="btn ghost" data-act="famsalir">Salir de la familia</button></div>' : ''}</div>`;
+  const M = (d && d.miembros) || [], url = `${APP_URL}#familia=${st.fam.codigo}`, yo = M.find(m => m.id === me) || { id: me, nombre: st.fam.nombre }, tieneFoto = !!(S.fam.fotos[me] && S.fam.fotos[me].url);
+  const perfil = `<div class="fcard"><h3>Tu perfil</h3><div class="fprof">${avatar(yo.id, yo.nombre, 'lg')}<div><b class="fpn">${esc(yo.nombre)}</b><small>${famKid() ? 'Celular de la estudiante' : 'Familia'}</small></div></div><div class="drow left"><button class="btn sm" data-act="famfoto">${tieneFoto ? 'Cambiar foto' : 'Poner mi foto'}</button>${tieneFoto ? '<button class="btn ghost sm" data-act="famsinfoto">Quitar foto</button>' : ''}<button class="btn ghost sm" data-act="${famKid() ? 'rename' : 'famnombre'}">Cambiar nombre</button></div>${famKid() ? `<p class="note small"><button class="lnk" data-act="famnoes">¿Este no es el celular de ${esc(nm())}?</button></p>` : ''}</div>`;
+  return `${perfil}<div class="fcard finv"><h3>Invita a tu familia</h3><p class="note">Que escaneen este código con la cámara de su celular, o que abran la app y escriban el código en «Tengo un código».</p><div class="vq">${qrSvg(url)}</div><p class="fcode">${esc(famCode(st.fam.codigo))}</p><div class="drow center"><button class="btn" data-act="famshare">Compartir por WhatsApp</button></div></div><div class="fcard"><h3>Personas</h3><ul class="fmem">${M.map(m => `<li>${avatar(m.id, m.nombre)}<span class="fmn"><b>${esc(m.nombre)}</b>${m.id === me ? ' (tú)' : ''}<small>${m.rol === 'estudiante' ? 'Estudiante' : 'Familia'} · ${esc(hace(m.visto, true))}</small></span>${famKid() && m.id !== me ? `<button class="btn ghost sm" data-act="famquitar" data-id="${esc(m.id)}" data-n="${esc(m.nombre)}">Quitar</button>` : ''}</li>`).join('')}</ul>${famAdult() ? '<div class="drow left"><button class="btn ghost" data-act="famsalir">Salir de la familia</button></div>' : ''}</div>`;
 }
 function famPanelPaint() {
   const fs = $('#fstat'); if (fs) fs.innerHTML = famStatus();
@@ -1969,13 +2048,13 @@ function duelKey(r) {
 }
 function duelBoard(r) {
   const me = st.fam.miembro;
-  return `<ol class="dboard" id="dboard">${r.jugadores.map((j, i) => `<li class="${j.id === me ? 'me' : ''}"><span>${i === 0 && r.estado === 'fin' && r.ganador === j.id ? '🏆 ' : ''}${esc(j.nombre)}</span><b>${j.aciertos}</b><small>${j.respondidas} de ${r.n}</small></li>`).join('')}</ol>`;
+  return `<ol class="dboard" id="dboard">${r.jugadores.map((j, i) => `<li class="${j.id === me ? 'me' : ''}">${avatar(j.id, j.nombre, 'sm')}<span>${i === 0 && r.estado === 'fin' && r.ganador === j.id ? '🏆 ' : ''}${esc(j.nombre)}</span><b>${j.aciertos}</b><small>${j.respondidas} de ${r.n}</small></li>`).join('')}</ol>`;
 }
 function duelBody(r) {
   const me = st.fam.miembro, dentro = r.jugadores.some(j => j.id === me), ph = duelPhase(r);
   if (r.estado === 'cancelado') return '<div class="fcard"><h3>Desafío cancelado</h3><p class="note">Pueden crear otro desde la pestaña Desafíos.</p><div class="drow left"><button class="btn" data-act="famback">Volver a Familia</button></div></div>';
   if (r.estado === 'sala') {
-    const mio = r.creador === me, slots = [0, 1, 2, 3].map(i => r.jugadores[i] ? `<li class="on">${esc(r.jugadores[i].nombre)}${r.jugadores[i].id === r.creador ? '<small>creó la sala</small>' : ''}</li>` : '<li>Esperando…</li>').join('');
+    const mio = r.creador === me, slots = [0, 1, 2, 3].map(i => r.jugadores[i] ? `<li class="on">${avatar(r.jugadores[i].id, r.jugadores[i].nombre)}${esc(r.jugadores[i].nombre)}${r.jugadores[i].id === r.creador ? '<small>creó la sala</small>' : ''}</li>` : '<li>Esperando…</li>').join('');
     return `<div class="fcard dlobby"><h2>Sala del desafío</h2><p>${r.premio ? `El ganador se lleva <b>${esc(r.premio)}</b>.` : 'Desafío amistoso, sin premio.'} Son ${r.n} preguntas iguales para todos, con ${r.seg} segundos cada una.</p><ul class="dslots">${slots}</ul>${!dentro ? '<div class="drow left"><button class="btn" data-act="duelin">Entrar a la sala</button></div>' : mio ? `<div class="drow left"><button class="btn ghost" data-act="duelleave">Cancelar desafío</button><button class="btn" data-act="duelstart"${r.jugadores.length < 2 ? ' disabled' : ''}>¡Empezar!</button></div>${r.jugadores.length < 2 ? '<p class="note">Espera a que entre al menos otra persona.</p>' : ''}` : `<p class="note">Esperando a que ${esc(r.creador_nombre)} empiece…</p><div class="drow left"><button class="btn ghost" data-act="duelleave">Salir de la sala</button></div>`}</div>`;
   }
   if (r.estado === 'jugando') {
@@ -2058,7 +2137,7 @@ async function famRedeem(d) {
 // ── diálogos de la familia
 function famDlg(d, box) {
   if (d.famjoin) {
-    return box(`<h2>Unirme a la familia</h2><p class="note">Escribe el código que aparece en la app de Nícol (en «Familia» › «Personas») y tu nombre tal como te llama Nícol, por ejemplo «Mamá», «Tío Jhon» o «Tía Margoth».</p><label class="tlab" for="fjc">Código de la familia</label><input id="fjc" class="nmi" maxlength="12" value="${esc(famCode(d.code || ''))}" autocomplete="off" autocapitalize="characters" placeholder="ABCD-EF23"><label class="tlab" for="fjn">Tu nombre</label><input id="fjn" class="nmi" maxlength="24" autocomplete="off" placeholder="Por ejemplo: Tío Jhon"><div class="drow"><button class="btn ghost" data-act="dclose">Cancelar</button><button class="btn" data-act="famjoinok">Unirme</button></div>`, 'Unirme a la familia');
+    return box(`<h2>Unirme a la familia</h2><p class="note">Escribe el código que aparece en la app de Nicol (en «Familia» › «Personas») y tu nombre tal como te llama Nicol, por ejemplo «Mamá», «Tío Jhon» o «Tía Margoth».</p><label class="tlab" for="fjc">Código de la familia</label><input id="fjc" class="nmi" maxlength="12" value="${esc(famCode(d.code || ''))}" autocomplete="off" autocapitalize="characters" placeholder="ABCD-EF23"><label class="fchk"><input type="checkbox" id="fjk" data-act="famsoy"><span>Soy ${esc(nm())}: este es mi celular</span></label><label class="tlab" for="fjn">Tu nombre</label><input id="fjn" class="nmi" maxlength="24" autocomplete="off" placeholder="Por ejemplo: Tío Jhon"><div class="drow"><button class="btn ghost" data-act="dclose">Cancelar</button><button class="btn" data-act="famjoinok">Unirme</button></div>`, 'Unirme a la familia');
   }
   if (d.scan) {
     const v = d.scan, r = d.r || {}, quien = r.dueno || v.n || 'la estudiante';
@@ -2088,6 +2167,12 @@ function famDlg(d, box) {
   if (d.famquitar) {
     return box(`<h2>¿Quitar a ${esc(d.n)}?</h2><p class="note">Ya no verá el chat ni podrá canjear vales ni jugar desafíos. Puede volver a unirse con el código.</p><div class="drow"><button class="btn ghost" data-act="dclose">Cancelar</button><button class="btn" data-act="famquitarok" data-id="${esc(d.famquitar)}">Quitar</button></div>`, 'Quitar persona');
   }
+  if (d.famnombre) {
+    return box(`<h2>Cambiar tu nombre</h2><p class="note">Así te verán en el chat, en los desafíos y en los vales.</p><input id="fnn" class="nmi" maxlength="24" autocomplete="off" value="${esc(st.fam.nombre || '')}"><div class="drow"><button class="btn ghost" data-act="dclose">Cancelar</button><button class="btn" data-act="famnombreok">Guardar</button></div>`, 'Cambiar nombre');
+  }
+  if (d.famnoes) {
+    return box(`<h2>¿Este no es el celular de ${esc(nm())}?</h2><p class="note">Si este celular es de alguien de la familia, cámbialo a tu perfil. Después, ${esc(nm())} se une desde su propio celular con el código, marcando «Soy ${esc(nm())}».</p><label class="tlab" for="fne">Tu nombre (como te llama ${esc(nm())})</label><input id="fne" class="nmi" maxlength="24" autocomplete="off" placeholder="Por ejemplo: Tío Jhon"><div class="drow"><button class="btn ghost" data-act="dclose">Cancelar</button><button class="btn" data-act="famnoesok">Cambiar a mi perfil</button></div>`, 'Este no es el celular de la estudiante');
+  }
   if (d.famsalir) {
     return box('<h2>¿Salir de la familia?</h2><p class="note">Dejarás de ver el chat, los desafíos y los vales. Puedes volver a unirte con el código.</p><div class="drow"><button class="btn ghost" data-act="dclose">Cancelar</button><button class="btn" data-act="famsalirok">Salir</button></div>', 'Salir de la familia');
   }
@@ -2110,16 +2195,36 @@ function famAct(act, b) {
       return true;
     }
     case 'famjoin': S.dlg = { famjoin: true, code: '' }; render(); setTimeout(() => $('#fjc')?.focus(), 30); return true;
+    case 'famsoy': { const n = $('#fjn'); if (n) { if (b.checked) { n.dataset.prev = n.value; n.value = nm(); n.disabled = true; } else { n.value = n.dataset.prev || ''; n.disabled = false; } } return true; }
+    case 'famfoto': famPickPhoto(); return true;
+    case 'famsinfoto': go(() => rpc('poner_foto', { p_token: tok, p_foto: null }), () => { delete S.fam.fotos[st.fam.miembro]; famPaint(); toast('Foto quitada.'); famSync(); }); return true;
+    case 'famnombre': S.dlg = { famnombre: true }; render(); setTimeout(() => $('#fnn')?.select(), 30); return true;
+    case 'famnombreok': {
+      const v = ($('#fnn')?.value || '').trim().slice(0, 24); if (!v) { toast('Escribe tu nombre.'); return true; }
+      go(() => rpc('renombrar', { p_token: tok, p_nombre: v }), () => { st.fam.nombre = v; save(); S.dlg = null; render(); toast(`¡Listo, ${v}!`); famSync(); });
+      return true;
+    }
+    case 'famnoes': S.dlg = { famnoes: true }; render(); setTimeout(() => $('#fne')?.focus(), 30); return true;
+    case 'famnoesok': {
+      const v = ($('#fne')?.value || '').trim().slice(0, 24); if (!v) { toast('Escribe tu nombre.'); return true; }
+      go(() => rpc('ser_familia', { p_token: tok, p_nombre: v }), r => {
+        Object.assign(st.fam, { rol: 'familia', nombre: r.nombre, pub: '' }); save();
+        S.dlg = null; S.fam.tab = 'gente'; S.view = 'fam'; render(); scrollTo(0, 0);
+        toast(`Listo, ${r.nombre}. Ahora ${nm()} puede unirse desde su celular con este código.`); famSync();
+      });
+      return true;
+    }
     case 'famjoinok': {
-      const code = ($('#fjc')?.value || '').trim(), name = ($('#fjn')?.value || '').trim();
+      const soy = !!$('#fjk')?.checked, code = ($('#fjc')?.value || '').trim(), name = soy ? nm() : ($('#fjn')?.value || '').trim();
       if (code.replace(/[^A-Za-z0-9]/g, '').length < 6) { toast('Escribe el código de la familia.'); return true; }
       if (!name) { toast('Escribe tu nombre.'); $('#fjn')?.focus(); return true; }
       const t = (st.fam && st.fam.tok) || newTok();
       b.disabled = true;
-      go(() => rpc('unirse_familia', { p_token: t, p_codigo: code, p_nombre: name }), r => {
+      go(() => rpc('unirse_familia', { p_token: t, p_codigo: code, p_nombre: name, p_estudiante: soy }), r => {
         st.fam = { tok: t, rol: r.rol, codigo: r.codigo, nombre: r.nombre, miembro: r.miembro, leido: 0 }; save();
         S.dlg = null; S.fam.tab = 'chat'; S.view = 'fam'; render(); scrollTo(0, 0); SND.win();
-        toast(r.rol === 'estudiante' ? 'Este celular es el de la estudiante.' : `¡Listo, ${r.nombre}! Ya eres parte de la familia.`); famSync();
+        if (r.rol === 'estudiante') S.fam.tab = 'chat';
+        toast(r.rol === 'estudiante' ? `¡Bienvenida, ${r.nombre}! Tu familia ya puede ver tu camino.` : `¡Listo, ${r.nombre}! Ya eres parte de la familia.`); famSync();
       }).finally(() => { b.disabled = false; });
       return true;
     }
@@ -2134,7 +2239,7 @@ function famAct(act, b) {
     }
     case 'famshare': {
       const url = `${APP_URL}#familia=${st.fam.codigo}`;
-      window.open('https://wa.me/?text=' + encodeURIComponent(`Únete a la familia de ${famKid() ? nm() : famKidName()} en la app «Nícol avanza» para chatear, jugar desafíos y canjear sus vales: ${url}\nCódigo: ${famCode(st.fam.codigo)}`), '_blank', 'noopener');
+      window.open('https://wa.me/?text=' + encodeURIComponent(`Únete a la familia de ${famKid() ? nm() : famKidName()} en la app «Nicol avanza» para chatear, jugar desafíos y canjear sus vales: ${url}\nCódigo: ${famCode(st.fam.codigo)}`), '_blank', 'noopener');
       return true;
     }
     case 'famcanje': S.dlg = { famcanje: b.dataset.id }; render(); return true;
@@ -2187,6 +2292,8 @@ function famKey(e) {
   if (id === 'fmsg') { e.preventDefault(); $('[data-act="famsend"]')?.click(); return true; }
   if (id === 'fjc' || id === 'fjn') { e.preventDefault(); if (id === 'fjc') $('#fjn')?.focus(); else $('[data-act="famjoinok"]')?.click(); return true; }
   if (id === 'dpremio') { e.preventDefault(); $('[data-act="duelnew"]')?.click(); return true; }
+  if (id === 'fnn') { e.preventDefault(); $('[data-act="famnombreok"]')?.click(); return true; }
+  if (id === 'fne') { e.preventDefault(); $('[data-act="famnoesok"]')?.click(); return true; }
   return false;
 }
 
