@@ -387,22 +387,37 @@ const TRAIL = (() => {
   }
   function avatar(name) {
     const pw = Math.max(54, Math.round(String(name).replace(/&[#a-z0-9]+;/gi, 'x').length * 7.8 + 20));
+    const skin = '#d39a6e', skin2 = '#c98d63', hair = '#1d1411', jk = '#264a7a', jk2 = '#1b355b', pants = '#1d2c48';
+    let braid = '';
+    for (let k = 0; k < 8; k++) {
+      const x = (-8.3 + k * 0.22 + (k % 2 ? 0.75 : -0.75)).toFixed(2), y = (-48.6 + k * 2.95).toFixed(2);
+      braid += `<ellipse cx="${x}" cy="${y}" rx="2.9" ry="1.95" transform="rotate(${k % 2 ? 30 : -30} ${x} ${y})" fill="${hair}" stroke="#6b4e3d" stroke-width=".7"/>`;
+    }
+    const leg = (dx, sx) => `<g transform="translate(${dx} -24)"><g class="lg"><rect x="-2.4" y="-1" width="4.8" height="21.5" rx="2.4" fill="${pants}"/><ellipse cx="${sx}" cy="21.6" rx="4.3" ry="2.5" fill="#f7f7f4" stroke="#bfc4cc" stroke-width=".9"/></g></g>`;
     return `<g class="nicol">
-<ellipse cx="0" cy="1" rx="15" ry="4" fill="rgba(0,0,0,.25)"/>
-<rect x="-8" y="-20" width="6.5" height="19" rx="3" fill="#2f3b63"/><rect x="1.5" y="-20" width="6.5" height="19" rx="3" fill="#2f3b63"/>
-<ellipse cx="-5" cy="-1" rx="5.5" ry="3" fill="#1b2140"/><ellipse cx="5" cy="-1" rx="5.5" ry="3" fill="#1b2140"/>
-<rect x="-15" y="-43" width="30" height="21" rx="7" fill="#f3cb4e" stroke="#c99a1e" stroke-width="1.5"/>
-<path d="M-13 -58 Q-16.5 -42 -12.5 -31 L12.5 -31 Q16.5 -42 13 -58 Z" fill="#2b1a12"/>
-<path d="M-11.5 -21 L-12.5 -38 Q0 -46 12.5 -38 L11.5 -21 Z" fill="#ff8a6e"/>
-<path d="M-7.5 -40 L-7 -24 M7.5 -40 L7 -24" stroke="#c99a1e" stroke-width="2.5" stroke-linecap="round"/>
-<path d="M-12.5 -36 Q-18 -28 -15 -21" stroke="#c98d63" stroke-width="5" stroke-linecap="round" fill="none"/>
-<path d="M12.5 -36 Q18 -28 15 -21" stroke="#c98d63" stroke-width="5" stroke-linecap="round" fill="none"/>
-<rect x="-3" y="-47" width="6" height="7" rx="2" fill="#c98d63"/>
-<circle cx="0" cy="-56" r="11.5" fill="#d39a6e"/>
-<path d="M-12 -56 Q-12.5 -71 0 -70 Q12.5 -71 12 -56 Q8 -64 1 -63 Q-7 -64 -12 -56 Z" fill="#2b1a12"/>
-<circle cx="-4.2" cy="-55.5" r="1.5" fill="#2b1a12"/><circle cx="4.2" cy="-55.5" r="1.5" fill="#2b1a12"/>
-<path d="M-3.6 -50.8 Q0 -48 3.6 -50.8" stroke="#7a3b26" stroke-width="1.5" fill="none" stroke-linecap="round"/>
-<circle cx="-7" cy="-52" r="2" fill="#ff8a6e" opacity=".45"/><circle cx="7" cy="-52" r="2" fill="#ff8a6e" opacity=".45"/>
+<ellipse cx="0" cy="1" rx="14" ry="3.6" fill="rgba(0,0,0,.25)"/>
+<g class="bob" filter="url(#avo)">
+${leg(-3.1, -1)}${leg(3.1, 1)}
+<path d="M-11.8 -54 Q-13.2 -70.6 0 -70.3 Q13.2 -70.6 11.8 -54 Q11.6 -50.6 10 -49.6 L-10 -49.6 Q-11.6 -50.6 -11.8 -54 Z" fill="${hair}"/>
+<path d="M-7.6 -45.2 Q-9.2 -50.2 -5.4 -50.6 L5.4 -50.6 Q9.2 -50.2 7.6 -45.2 Z" fill="${jk2}"/>
+<path d="M-9.4 -44.2 Q-10.6 -33 -8.7 -23.4 L8.7 -23.4 Q10.6 -33 9.4 -44.2 Q5 -46.6 0 -46.6 Q-5 -46.6 -9.4 -44.2 Z" fill="${jk}"/>
+<rect x="-8.9" y="-26" width="17.8" height="3" rx="1.4" fill="${jk2}"/>
+<path d="M-3.3 -46 L-1.7 -23.6 L1.7 -23.6 L3.3 -46 Q0 -43.6 -3.3 -46 Z" fill="#17171c"/>
+<path d="M-1.9 -41 L-1.75 -23.8 M1.9 -41 L1.75 -23.8" stroke="#7d9cc9" stroke-width=".8" fill="none"/>
+<path d="M-8.7 -42.6 Q-13.1 -34 -12.3 -25.6" stroke="${jk}" stroke-width="4.4" stroke-linecap="round" fill="none"/>
+<circle cx="-12.2" cy="-23.4" r="2.3" fill="${skin2}"/>
+<rect x="-2.4" y="-48.6" width="4.8" height="5.6" rx="2" fill="${skin2}"/>
+${braid}
+<rect x="-8.6" y="-25.9" width="4.6" height="1.9" rx=".9" fill="#f3cb4e"/>
+<path d="M-8.2 -24.4 Q-9.5 -20.6 -7.5 -19.4 Q-6.4 -21 -5.1 -19.5 Q-4.8 -22.2 -5.7 -24.4 Z" fill="${hair}"/>
+<circle cx="0" cy="-57" r="11" fill="${skin}"/>
+<path d="M-11.3 -54.6 Q-12.1 -69.3 0 -68.9 Q12.1 -69.3 11.3 -54.6 Q9.6 -62.4 2.7 -63.7 L0 -61.4 L-2.7 -63.7 Q-9.6 -62.4 -11.3 -54.6 Z" fill="${hair}"/>
+<ellipse cx="-4" cy="-56.4" rx="1.35" ry="1.7" fill="#2b1a12"/><ellipse cx="4" cy="-56.4" rx="1.35" ry="1.7" fill="#2b1a12"/>
+<path d="M-6.3 -60.1 Q-4.3 -61.4 -2.3 -60.4 M2.3 -60.4 Q4.3 -61.4 6.3 -60.1" stroke="${hair}" stroke-width="1.1" stroke-linecap="round" fill="none"/>
+<path d="M-3.3 -51.6 Q0 -48.9 3.3 -51.6" stroke="#7a3b26" stroke-width="1.4" fill="none" stroke-linecap="round"/>
+<circle cx="-7" cy="-53" r="1.9" fill="#ff8a6e" opacity=".4"/><circle cx="7" cy="-53" r="1.9" fill="#ff8a6e" opacity=".4"/>
+<g transform="translate(8.7 -42.6)"><g class="arm"><path d="M0 0 Q7.2 -4.6 10.9 -14.2" stroke="${jk}" stroke-width="4.4" stroke-linecap="round" fill="none"/><circle cx="11.7" cy="-16.6" r="2.5" fill="${skin2}"/></g></g>
+</g>
 <g transform="translate(0 -84)"><rect x="${-pw / 2}" y="-11" width="${pw}" height="20" rx="10" fill="#1d4b37" stroke="#f3cb4e" stroke-width="1.5"/><text x="0" y="4" text-anchor="middle" font-size="12.5" font-weight="700" fill="#f4f7f2" style="paint-order:normal;stroke:none">${name}</text></g>
 </g>`;
   }
@@ -420,7 +435,7 @@ const TRAIL = (() => {
     const ang = Math.atan2(P(0.27)[1] - P(0.23)[1], P(0.27)[0] - P(0.23)[0]) * 180 / Math.PI;
     const stars = [[60, 30], [140, 60], [230, 24], [330, 48], [420, 20], [520, 52], [610, 28], [700, 58], [790, 22], [880, 44]].map(([x, y]) => `<circle cx="${x}" cy="${y}" r="1.6"/>`).join('');
     return `<svg class="tsvg" viewBox="0 0 ${W} ${H}" role="img" aria-label="Camino de ${name} a la ESFM: paso ${at} de ${TOTAL}">
-<defs><linearGradient id="tsk" x1="0" y1="0" x2="0" y2="1"><stop offset="0" style="stop-color:var(--sk1)"/><stop offset="1" style="stop-color:var(--sk2)"/></linearGradient></defs>
+<defs><filter id="avo" x="-30%" y="-15%" width="160%" height="130%" color-interpolation-filters="sRGB"><feMorphology in="SourceAlpha" operator="dilate" radius="1.15" result="d"/><feFlood flood-color="#ffffff" flood-opacity=".9"/><feComposite in2="d" operator="in" result="o"/><feMerge><feMergeNode in="o"/><feMergeNode in="SourceGraphic"/></feMerge></filter><linearGradient id="tsk" x1="0" y1="0" x2="0" y2="1"><stop offset="0" style="stop-color:var(--sk1)"/><stop offset="1" style="stop-color:var(--sk2)"/></linearGradient></defs>
 <rect width="${W}" height="${H}" fill="url(#tsk)"/>
 <g style="fill:var(--star)">${stars}</g>
 <circle cx="96" cy="58" r="26" style="fill:var(--sun)"/>
@@ -1039,6 +1054,10 @@ function trailBand() {
   const hoy = td >= GOAL ? 'hoy ya avanzó' : `hoy: ${Math.min(td, GOAL)}/${GOAL} para avanzar`;
   return `<section class="in trailw"><div class="thead"><h2>El camino de ${esc(n)} a la ESFM</h2><p class="tmeta"><b>Paso ${p} de ${TRAIL.TOTAL}</b> · ${hoy}${dl > 0 ? ` · ${dl} días para el examen (fecha estimada: 19 de enero)` : ''}</p></div><div class="trail" id="trail">${TRAIL.svg(p, esc(n))}</div><p class="note tnote">Cada día que cumples la meta de ${GOAL} preguntas, ${esc(n)} avanza un paso. Son ${TRAIL.TOTAL} pasos hasta la ESFM.</p></section>`;
 }
+let waved = false;
+function wave(w, delay) {
+  try { w.querySelector('.arm')?.animate([{ transform: 'rotate(0deg)' }, { transform: 'rotate(-24deg)' }, { transform: 'rotate(5deg)' }, { transform: 'rotate(-24deg)' }, { transform: 'rotate(0deg)' }], { duration: 1200, delay, easing: 'ease-in-out' }); } catch (e) { }
+}
 function walk() {
   const tr = $('#trail'); if (!tr) return;
   const w = tr.querySelector('.walker'), p = steps();
@@ -1050,9 +1069,17 @@ function walk() {
   if (w && from < p && !calm && w.animate) {
     const r = tr.getBoundingClientRect(), away = r.top < 0 || r.bottom > innerHeight, delay = away ? 500 : 150;
     if (away) tr.scrollIntoView({ behavior: 'smooth', block: 'center' });
+    const dur = Math.min(4000, 700 + (p - from) * 450), n = Math.max(2, Math.round(dur / 340)), half = Math.max(1, Math.round(n / 2));
     const fr = []; for (let i = from; i <= p; i++) { const [x, y] = TRAIL.P(i / TRAIL.TOTAL); fr.push({ transform: `translate(${x}px, ${y - 2}px)` }); }
-    try { w.animate(fr, { duration: Math.min(4000, 700 + (p - from) * 450), delay, easing: 'ease-in-out', fill: 'backwards' }); setTimeout(() => SND.combo(), delay); } catch (e) { }
-  }
+    try {
+      w.animate(fr, { duration: dur, delay, easing: 'ease-in-out', fill: 'backwards' });
+      w.querySelector('.bob')?.animate([{ transform: 'translateY(0px)' }, { transform: 'translateY(-2.4px)' }, { transform: 'translateY(0px)' }], { duration: dur / n, delay, iterations: n });
+      w.querySelectorAll('.lg').forEach((l, i) => l.animate([{ transform: 'rotate(0deg)' }, { transform: `rotate(${i ? -16 : 16}deg)` }, { transform: 'rotate(0deg)' }, { transform: `rotate(${i ? 16 : -16}deg)` }, { transform: 'rotate(0deg)' }], { duration: dur / half, delay, iterations: half }));
+      wave(w, delay + dur + 80);
+      setTimeout(() => SND.combo(), delay);
+    } catch (e) { }
+  } else if (w && !waved && !calm && w.animate) wave(w, 700);
+  waved = true;
   if (st.walked !== p) { st.walked = p; save(); }
 }
 function week() {
