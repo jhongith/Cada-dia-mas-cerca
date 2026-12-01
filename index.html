@@ -1129,6 +1129,7 @@ function icsText(hhmm) {
     'BEGIN:VALARM', 'ACTION:DISPLAY', `DESCRIPTION:${e(REMIND_TXT())}`, 'TRIGGER:PT0M', 'END:VALARM', 'END:VEVENT', 'END:VCALENDAR'].map(fold).join('\r\n') + '\r\n';
 }
 function downloadIcs(hhmm) {
+  if (inFrame) { toast('Abre la app desde su enlace para descargar el archivo de calendario.'); return; }
   try {
     const u = URL.createObjectURL(new Blob([icsText(hhmm)], { type: 'text/calendar;charset=utf-8' }));
     const a = D.createElement('a'); a.href = u; a.download = 'recordatorio-nicol.ics'; D.body.appendChild(a); a.click(); a.remove();
@@ -1262,8 +1263,8 @@ function vDlg() {
     return box(`<p class="lst">${esc(TRAIL.STATIONS[k])} · paso ${k} de ${TRAIL.TOTAL}</p>${letterCard(k)}<div class="drow"><button class="btn" data-act="dclose">Cerrar</button></div>`, `Mensaje de ${TRAIL.STATIONS[k]}`);
   }
   if (d.remind) {
-    const ios = isIOS(), g = '<button class="btn" data-act="remind-g">Agregar a Google Calendar</button>', i = '<button class="btn" data-act="remind-i">Agregar al calendario</button>';
-    return box(`<h2>Recordatorio diario</h2><p class="note">Elige a qué hora quieres que tu celular te recuerde practicar. Te avisará todos los días a esa hora hasta el 15 de febrero.</p><label class="tlab" for="rti">Hora del recordatorio</label><input id="rti" class="nmi" type="time" value="${esc(st.rtime || '19:00')}"><div class="drow">${ios ? i : g}</div><p class="note small">${ios ? 'Se descargará un archivo: ábrelo y toca «Agregar todo». ' : 'Se abrirá Google Calendar con el evento listo: solo toca «Guardar». '}<button class="lnk" data-act="${ios ? 'remind-g' : 'remind-i'}">${ios ? 'Prefiero Google Calendar' : 'Prefiero descargar el archivo de calendario (.ics)'}</button></p><div class="drow"><button class="btn ghost" data-act="dclose">Cerrar</button></div>`, 'Recordatorio diario');
+    const ics = !inFrame, ios = ics && isIOS(), g = '<button class="btn" data-act="remind-g">Agregar a Google Calendar</button>', i = '<button class="btn" data-act="remind-i">Agregar al calendario</button>';
+    return box(`<h2>Recordatorio diario</h2><p class="note">Elige a qué hora quieres que tu celular te recuerde practicar. Te avisará todos los días a esa hora hasta el 15 de febrero.</p><label class="tlab" for="rti">Hora del recordatorio</label><input id="rti" class="nmi" type="time" value="${esc(st.rtime || '19:00')}"><div class="drow">${ios ? i : g}</div><p class="note small">${ios ? 'Se descargará un archivo: ábrelo y toca «Agregar todo». ' : 'Se abrirá Google Calendar con el evento listo: solo toca «Guardar». '}${ics ? `<button class="lnk" data-act="${ios ? 'remind-g' : 'remind-i'}">${ios ? 'Prefiero Google Calendar' : 'Prefiero descargar el archivo de calendario (.ics)'}</button>` : ''}</p><div class="drow"><button class="btn ghost" data-act="dclose">Cerrar</button></div>`, 'Recordatorio diario');
   }
   if (d.rename) {
     return box(`<h2>¿Para quién es la app?</h2><p class="note">Este nombre aparece en el saludo, en el camino y en las celebraciones.</p><input id="nmi" class="nmi" maxlength="18" enterkeyhint="done" autocomplete="off" value="${esc(nm())}"><div class="drow"><button class="btn ghost" data-act="dclose">Cancelar</button><button class="btn" data-act="savename">Guardar</button></div>`, 'Cambiar nombre');
