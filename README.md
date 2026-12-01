@@ -2,7 +2,7 @@
 
 Juego de práctica para el examen de ingreso a la Normal de Camiri (ESFM Pluriétnica del Oriente y Chaco), gestión 2027.
 
-**App:** https://jhongith.github.io/cada-dia-mas-cerca/
+**App:** https://jhongith.github.io/Cada-dia-mas-cerca/
 
 - Simulacro completo con la estructura de 2026: 100 preguntas en 120 minutos (comprensión lectora 30, razonamiento lógico 30, conocimientos generales 20, habilidades socioemocionales 20).
 - Mini simulacro, práctica por ámbito, reto de 3 vidas y repaso de errores, con el sustento de cada respuesta.
