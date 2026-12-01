@@ -841,7 +841,7 @@ const FRASES = [
   'Tu meta está más cerca que ayer.'
 ];
 // Mensajes de ánimo que se abren al llegar a cada parada del camino (se pueden personalizar).
-const LETTER_FROM = 'Tu mamá, tu tío y tu tía';
+const LETTER_FROM = 'Tu mamá Luzbeth, tu tío Jhon y tu tía Margoth';
 const LETTERS = {
   10: n => `${n}: ya cruzaste el primer puente. Lo más difícil era empezar, y lo hiciste. Diez días de práctica dicen mucho de ti; sigue así, un día a la vez.`,
   20: n => `Ya vas por la mitad, ${n}. Todo lo que aprendiste en estos veinte días ya es tuyo y nadie te lo quita. Si algún día te cuesta, recuerda por qué empezaste: tu meta te está esperando.`,
@@ -2058,7 +2058,7 @@ async function famRedeem(d) {
 // ── diálogos de la familia
 function famDlg(d, box) {
   if (d.famjoin) {
-    return box(`<h2>Unirme a la familia</h2><p class="note">Escribe el código que aparece en la app de Nícol (en «Familia» › «Personas») y tu nombre tal como te llama Nícol, por ejemplo «Mamá», «Tío» o «Tía».</p><label class="tlab" for="fjc">Código de la familia</label><input id="fjc" class="nmi" maxlength="12" value="${esc(famCode(d.code || ''))}" autocomplete="off" autocapitalize="characters" placeholder="ABCD-EF23"><label class="tlab" for="fjn">Tu nombre</label><input id="fjn" class="nmi" maxlength="24" autocomplete="off" placeholder="Por ejemplo: Mamá, Tío o Tía"><div class="drow"><button class="btn ghost" data-act="dclose">Cancelar</button><button class="btn" data-act="famjoinok">Unirme</button></div>`, 'Unirme a la familia');
+    return box(`<h2>Unirme a la familia</h2><p class="note">Escribe el código que aparece en la app de Nícol (en «Familia» › «Personas») y tu nombre tal como te llama Nícol, por ejemplo «Mamá», «Tío Jhon» o «Tía Margoth».</p><label class="tlab" for="fjc">Código de la familia</label><input id="fjc" class="nmi" maxlength="12" value="${esc(famCode(d.code || ''))}" autocomplete="off" autocapitalize="characters" placeholder="ABCD-EF23"><label class="tlab" for="fjn">Tu nombre</label><input id="fjn" class="nmi" maxlength="24" autocomplete="off" placeholder="Por ejemplo: Tío Jhon"><div class="drow"><button class="btn ghost" data-act="dclose">Cancelar</button><button class="btn" data-act="famjoinok">Unirme</button></div>`, 'Unirme a la familia');
   }
   if (d.scan) {
     const v = d.scan, r = d.r || {}, quien = r.dueno || v.n || 'la estudiante';
