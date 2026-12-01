@@ -4,14 +4,14 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <link rel="icon" type="image/png" href="icon-192.png">
-<title>Cada día más cerca</title>
-<meta name="description" content="Juego de práctica para el examen de ingreso a la Normal de Camiri (ESFM 2027).">
+<title>Nícol, cada día más cerca</title>
+<meta name="description" content="La app de Nícol para prepararse al examen de ingreso a la Normal de Camiri (ESFM 2027): cada día de práctica la acerca a su meta.">
 <meta name="theme-color" content="#1d4b37">
 <link rel="manifest" href="manifest.json">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
-<meta name="apple-mobile-web-app-title" content="Más cerca">
+<meta name="apple-mobile-web-app-title" content="Nícol avanza">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -47,8 +47,24 @@ a{color:inherit;text-underline-offset:3px}
 .inst span{flex:1 1 200px;font-size:15.5px}
 .lead{margin:8px 0 0;color:var(--mut);font-size:17px}
 .daily{font:400 20px/1.3 Kalam,"Segoe Print",cursive;color:var(--acc);margin:12px 0 0;max-width:46ch}
-.cd{margin:10px 0 0;font-size:15px;color:var(--mut)}
-.cd b{color:var(--ink);font-size:18px;font-variant-numeric:tabular-nums}
+.hola{margin:0 0 4px;font:700 19px/1.2 Kalam,"Segoe Print",cursive;color:var(--acc)}
+.trailw{margin-bottom:22px}
+.thead{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:2px 18px;margin-bottom:10px}
+.thead h2{margin:0}
+.tmeta{margin:0;color:var(--mut);font-size:15px}
+.tmeta b{color:var(--ink);font-variant-numeric:tabular-nums}
+.trail{--sk1:#bfe3f7;--sk2:#f7eed6;--sun:#ffd76a;--star:transparent;--h1:#b7cfae;--h2:#93b884;--gr:#d8c79a;--rd:#efe0b8;--rde:#cdb57d;--rv:#6fbfe6;--tr:#a9bf74;--leaf:#5f9c57;--wall:#f6ecd6;--lh:#fff8e6;--tdone:#1d4b37;overflow-x:auto;overflow-y:hidden;border-radius:16px;border:1.5px solid var(--line);background:var(--gr);overscroll-behavior-x:contain;scrollbar-width:thin;-webkit-overflow-scrolling:touch}
+@supports (color:light-dark(#000,#fff)){.trail{--sk1:light-dark(#bfe3f7,#14213a);--sk2:light-dark(#f7eed6,#34405e);--sun:light-dark(#ffd76a,#f4f0da);--star:light-dark(transparent,#ffffff);--h1:light-dark(#b7cfae,#2d4a43);--h2:light-dark(#93b884,#24402f);--gr:light-dark(#d8c79a,#3e3a2b);--rd:light-dark(#efe0b8,#7b6f50);--rde:light-dark(#cdb57d,#5c5238);--rv:light-dark(#6fbfe6,#2f6f95);--tr:light-dark(#a9bf74,#6f8a4c);--leaf:light-dark(#5f9c57,#2f5f3a);--wall:light-dark(#f6ecd6,#d9cdb3);--lh:light-dark(#fff8e6,#10181a);--tdone:light-dark(#1d4b37,#f3cb4e)}}
+.tsvg{display:block;width:100%;min-width:760px;height:auto}
+.tsvg text{font-family:"Atkinson Hyperlegible",system-ui,sans-serif}
+.tl{font-size:15px;font-weight:700;fill:var(--ink);paint-order:stroke;stroke:var(--lh);stroke-width:5px;stroke-linejoin:round}
+.tl.done{fill:var(--tdone)}
+.dt{fill:#fff;stroke:#b79d62;stroke-width:2}
+.dt.on{fill:var(--yel);stroke:#a87f14}
+.dt.big{stroke-width:3}
+.tnote{margin:8px 0 0}
+.nmi{width:100%;font-family:inherit;font-weight:700;font-size:21px;line-height:1.3;padding:10px 14px;border-radius:12px;border:1.5px solid var(--line);background:var(--bg);color:var(--ink);margin-top:4px}
+.nmi:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
 .hud{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
 .hc{background:var(--card);border:1.5px solid var(--line);border-radius:14px;padding:10px 12px;display:flex;flex-direction:column;gap:1px;min-height:96px}
 .hc b{font-size:20px;line-height:1.15;font-variant-numeric:tabular-nums}
@@ -269,10 +285,10 @@ a{color:inherit;text-underline-offset:3px}
 <template id="tpl-guide">
 <section class="in guide">
 <div class="install" style="grid-column:1/-1">
-<h2>Instala «Más cerca» en tu celular</h2>
+<h2>Instala «Nícol avanza» en tu celular</h2>
 <p>La app instalada abre a pantalla completa, con su propio ícono, y funciona sin internet después de abrirla una vez. Ábrela desde <a href="https://jhongith.github.io/Cada-dia-mas-cerca/" target="_blank" rel="noopener">jhongith.github.io/Cada-dia-mas-cerca</a>.</p>
 <div class="steps">
-<div><h3>Android (Chrome)</h3><ol><li>Abre el enlace en Chrome.</li><li>Toca el botón «Instalar app» de la pantalla de inicio, o el menú ⋮ y luego «Instalar app» o «Agregar a la pantalla principal».</li><li>Confirma: aparecerá el ícono «Más cerca».</li></ol></div>
+<div><h3>Android (Chrome)</h3><ol><li>Abre el enlace en Chrome.</li><li>Toca el botón «Instalar app» de la pantalla de inicio, o el menú ⋮ y luego «Instalar app» o «Agregar a la pantalla principal».</li><li>Confirma: aparecerá el ícono «Nícol avanza».</li></ol></div>
 <div><h3>iPhone (Safari)</h3><ol><li>Abre el enlace en Safari.</li><li>Toca el botón Compartir (el cuadrado con la flecha hacia arriba).</li><li>Elige «Agregar a inicio» y luego «Agregar».</li></ol></div>
 </div>
 <p class="note">Tu progreso se guarda en cada dispositivo por separado. Para llevarlo a la app, usa «Copiar mi progreso» al pie de la pantalla de inicio y luego «Pegar un progreso» en la app.</p>
@@ -338,6 +354,98 @@ a{color:inherit;text-underline-offset:3px}
 </template>
 <script>
 {
+// Escena del camino: cada día con la meta cumplida, el personaje avanza un paso hasta la ESFM.
+const TRAIL = (() => {
+  const W = 960, H = 300, TOTAL = 40;
+  const P = t => [62 + t * 790, 246 - 100 * t + 34 * Math.sin(2.5 * Math.PI * t)];
+  const r1 = n => Math.round(n * 10) / 10;
+  const STATIONS = { 0: 'Inicio', 10: 'Puente del Parapetí', 20: 'Mitad del camino', 30: 'Mirador de la serranía', 40: 'ESFM Camiri' };
+  function road() {
+    let d = '';
+    for (let i = 0; i <= 120; i++) { const [x, y] = P(i / 120); d += `${i ? 'L' : 'M'}${r1(x)} ${r1(y)}`; }
+    return d;
+  }
+  const ROAD = road();
+  function toborochi(x, y, s = 1) {
+    // tronco en forma de botella y copa con flores rosadas
+    return `<g transform="translate(${x} ${y}) scale(${s})"><path d="M-7 0 C-12 -14 -14 -30 -6 -40 L-4 -52 L4 -52 L6 -40 C14 -30 12 -14 7 0 Z" style="fill:var(--tr)"/><path d="M-6 -40 C-2 -36 2 -36 6 -40" stroke="rgba(0,0,0,.12)" stroke-width="2" fill="none"/><g style="fill:var(--leaf)"><circle cx="-14" cy="-58" r="12"/><circle cx="2" cy="-66" r="14"/><circle cx="16" cy="-56" r="11"/></g><g fill="#f48fb1"><circle cx="-16" cy="-62" r="3"/><circle cx="-6" cy="-70" r="3"/><circle cx="6" cy="-74" r="3"/><circle cx="14" cy="-62" r="3"/><circle cx="20" cy="-52" r="2.6"/><circle cx="-2" cy="-58" r="2.6"/><circle cx="-12" cy="-50" r="2.4"/></g></g>`;
+  }
+  const bush = (x, y, s = 1) => `<g transform="translate(${x} ${y}) scale(${s})" style="fill:var(--leaf)"><circle cx="-8" cy="-5" r="7"/><circle cx="2" cy="-8" r="9"/><circle cx="11" cy="-4" r="6"/></g>`;
+  function building(x, y) {
+    // ESFM: edificio de dos pisos con techo de teja, letrero y bandera
+    return `<g transform="translate(${x} ${y})">
+<rect x="-6" y="-2" width="104" height="8" rx="3" fill="rgba(0,0,0,.18)"/>
+<rect x="0" y="-74" width="92" height="74" style="fill:var(--wall)" stroke="rgba(0,0,0,.18)" stroke-width="1.5"/>
+<path d="M-8 -74 L46 -102 L100 -74 Z" fill="#b5523b"/><path d="M-8 -74 L100 -74" stroke="#8e3d2b" stroke-width="3"/>
+<g fill="#7cc3ea" stroke="rgba(0,0,0,.2)" stroke-width="1"><rect x="10" y="-64" width="14" height="14" rx="2"/><rect x="68" y="-64" width="14" height="14" rx="2"/><rect x="10" y="-36" width="14" height="14" rx="2"/><rect x="68" y="-36" width="14" height="14" rx="2"/></g>
+<rect x="31" y="-64" width="30" height="13" rx="3" fill="#1d4b37"/><text x="46" y="-54" text-anchor="middle" font-size="10.5" font-weight="700" fill="#f3cb4e" style="paint-order:normal;stroke:none">ESFM</text>
+<path d="M36 0 V-30 Q46 -40 56 -30 V0 Z" fill="#6b3f22"/>
+<path d="M28 0 h36 v4 h-36 z" fill="rgba(0,0,0,.15)"/>
+<line x1="104" y1="0" x2="104" y2="-118" stroke="#8b8f94" stroke-width="3"/>
+<g class="flag"><rect x="105" y="-117" width="30" height="7" fill="#d52b1e"/><rect x="105" y="-110" width="30" height="7" fill="#f9e300"/><rect x="105" y="-103" width="30" height="7" fill="#007934"/></g>
+</g>`;
+  }
+  function avatar(name) {
+    const pw = Math.max(54, Math.round(String(name).replace(/&[#a-z0-9]+;/gi, 'x').length * 7.8 + 20));
+    return `<g class="nicol">
+<ellipse cx="0" cy="1" rx="15" ry="4" fill="rgba(0,0,0,.25)"/>
+<rect x="-8" y="-20" width="6.5" height="19" rx="3" fill="#2f3b63"/><rect x="1.5" y="-20" width="6.5" height="19" rx="3" fill="#2f3b63"/>
+<ellipse cx="-5" cy="-1" rx="5.5" ry="3" fill="#1b2140"/><ellipse cx="5" cy="-1" rx="5.5" ry="3" fill="#1b2140"/>
+<rect x="-15" y="-43" width="30" height="21" rx="7" fill="#f3cb4e" stroke="#c99a1e" stroke-width="1.5"/>
+<path d="M-13 -58 Q-16.5 -42 -12.5 -31 L12.5 -31 Q16.5 -42 13 -58 Z" fill="#2b1a12"/>
+<path d="M-11.5 -21 L-12.5 -38 Q0 -46 12.5 -38 L11.5 -21 Z" fill="#ff8a6e"/>
+<path d="M-7.5 -40 L-7 -24 M7.5 -40 L7 -24" stroke="#c99a1e" stroke-width="2.5" stroke-linecap="round"/>
+<path d="M-12.5 -36 Q-18 -28 -15 -21" stroke="#c98d63" stroke-width="5" stroke-linecap="round" fill="none"/>
+<path d="M12.5 -36 Q18 -28 15 -21" stroke="#c98d63" stroke-width="5" stroke-linecap="round" fill="none"/>
+<rect x="-3" y="-47" width="6" height="7" rx="2" fill="#c98d63"/>
+<circle cx="0" cy="-56" r="11.5" fill="#d39a6e"/>
+<path d="M-12 -56 Q-12.5 -71 0 -70 Q12.5 -71 12 -56 Q8 -64 1 -63 Q-7 -64 -12 -56 Z" fill="#2b1a12"/>
+<circle cx="-4.2" cy="-55.5" r="1.5" fill="#2b1a12"/><circle cx="4.2" cy="-55.5" r="1.5" fill="#2b1a12"/>
+<path d="M-3.6 -50.8 Q0 -48 3.6 -50.8" stroke="#7a3b26" stroke-width="1.5" fill="none" stroke-linecap="round"/>
+<circle cx="-7" cy="-52" r="2" fill="#ff8a6e" opacity=".45"/><circle cx="7" cy="-52" r="2" fill="#ff8a6e" opacity=".45"/>
+<g transform="translate(0 -84)"><rect x="${-pw / 2}" y="-11" width="${pw}" height="20" rx="10" fill="#1d4b37" stroke="#f3cb4e" stroke-width="1.5"/><text x="0" y="4" text-anchor="middle" font-size="12.5" font-weight="700" fill="#f4f7f2" style="paint-order:normal;stroke:none">${name}</text></g>
+</g>`;
+  }
+  function svg(done, name, from) {
+    const at = Math.max(0, Math.min(TOTAL, done));
+    const pts = []; for (let i = 0; i <= TOTAL; i++) pts.push(P(i / TOTAL).map(r1));
+    const [ax, ay] = pts[at];
+    let dots = '';
+    for (let i = 0; i <= TOTAL; i++) {
+      const [x, y] = pts[i], big = STATIONS[i] !== undefined, on = i <= at;
+      dots += `<circle cx="${x}" cy="${y}" r="${big ? 8 : 4.6}" class="${on ? 'dt on' : 'dt'}${big ? ' big' : ''}"/>`;
+    }
+    const lab = (i, dx, dy, anchor = 'middle') => { const [x, y] = pts[i]; return `<text x="${r1(x + dx)}" y="${r1(y + dy)}" text-anchor="${anchor}" class="tl${i <= at ? ' done' : ''}">${STATIONS[i]}</text>`; };
+    const [bx, by] = P(0.25), [mx, my] = P(0.75);
+    const ang = Math.atan2(P(0.27)[1] - P(0.23)[1], P(0.27)[0] - P(0.23)[0]) * 180 / Math.PI;
+    const stars = [[60, 30], [140, 60], [230, 24], [330, 48], [420, 20], [520, 52], [610, 28], [700, 58], [790, 22], [880, 44]].map(([x, y]) => `<circle cx="${x}" cy="${y}" r="1.6"/>`).join('');
+    return `<svg class="tsvg" viewBox="0 0 ${W} ${H}" role="img" aria-label="Camino de ${name} a la ESFM: paso ${at} de ${TOTAL}">
+<defs><linearGradient id="tsk" x1="0" y1="0" x2="0" y2="1"><stop offset="0" style="stop-color:var(--sk1)"/><stop offset="1" style="stop-color:var(--sk2)"/></linearGradient></defs>
+<rect width="${W}" height="${H}" fill="url(#tsk)"/>
+<g style="fill:var(--star)">${stars}</g>
+<circle cx="96" cy="58" r="26" style="fill:var(--sun)"/>
+<path d="M0 150 Q 90 96 190 128 T 390 112 T 600 120 T 800 96 T ${W} 118 V ${H} H 0 Z" style="fill:var(--h1)"/>
+<path d="M0 182 Q 120 140 250 168 T 520 150 T 760 160 T ${W} 150 V ${H} H 0 Z" style="fill:var(--h2)"/>
+<path d="M0 214 Q 160 190 330 206 T 660 196 T ${W} 192 V ${H} H 0 Z" style="fill:var(--gr)"/>
+<path d="M200 168 C 236 200, 250 232, 286 258 S 330 290, 352 300" style="stroke:var(--rv)" stroke-width="22" fill="none" stroke-linecap="round"/>
+<path d="M200 168 C 236 200, 250 232, 286 258 S 330 290, 352 300" stroke="rgba(255,255,255,.35)" stroke-width="3" fill="none" stroke-dasharray="10 14"/>
+${toborochi(470, 132, 0.9)}${toborochi(700, 290, 1)}${toborochi(150, 222, 0.8)}
+${bush(330, 176)}${bush(790, 230, 1.2)}${bush(40, 262, 1.1)}${bush(520, 282, 1.3)}
+<g transform="translate(${r1(mx + 6)} ${r1(my - 40)})"><path d="M0 0 V-30" stroke="#8b6a45" stroke-width="3"/><path d="M0 -30 L18 -25 L0 -20 Z" style="fill:var(--cg)"/></g>
+<path d="${ROAD}" style="stroke:var(--rde)" stroke-width="30" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="${ROAD}" style="stroke:var(--rd)" stroke-width="23" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<g transform="translate(${r1(bx)} ${r1(by)}) rotate(${r1(ang)})" stroke="#7b4f2e" stroke-width="3.5" stroke-linecap="round"><path d="M-30 -15 H30 M-30 15 H30"/><path d="M-24 -15 v-7 M-8 -15 v-7 M8 -15 v-7 M24 -15 v-7 M-24 15 v7 M-8 15 v7 M8 15 v7 M24 15 v7"/></g>
+${building(858, 178)}
+<g transform="translate(${pts[0][0] - 41} ${pts[0][1] - 4})"><path d="M0 0 V-30" stroke="#8b6a45" stroke-width="3"/><rect x="-20" y="-46" width="40" height="18" rx="3" style="fill:var(--wall)" stroke="rgba(0,0,0,.2)"/><text x="0" y="-33" text-anchor="middle" font-size="11" font-weight="700" fill="#5b3b20" style="paint-order:normal;stroke:none">Inicio</text></g>
+${dots}
+${lab(10, 0, 34)}${lab(20, 13, 52)}${lab(30, -4, 34, 'end')}
+<text x="904" y="206" text-anchor="middle" class="tl${at >= TOTAL ? ' done' : ''}">ESFM Camiri</text>
+<g class="walker" data-x="${ax}" data-y="${ay}" transform="translate(${ax} ${ay - 2})">${avatar(name)}</g>
+</svg>`;
+  }
+  return { svg, TOTAL, STATIONS, P, W, H };
+})();
+
 const GEN = (() => {
   const R = (a, b) => a + Math.floor(Math.random() * (b - a + 1));
   const P = a => a[Math.floor(Math.random() * a.length)];
@@ -588,7 +696,7 @@ const I = {
 };
 let BANK = [], TX = {}, TXL = [], HSES = [];
 const KEY = 'prepa-esfm-camiri-v1';
-const blank = () => ({ v: 1, area: {}, sub: {}, seen: {}, wrong: {}, hist: [], best: 0, pts: 0, days: {}, snd: true });
+const blank = () => ({ v: 1, area: {}, sub: {}, seen: {}, wrong: {}, hist: [], best: 0, pts: 0, days: {}, snd: true, name: 'Nícol' });
 let st = blank();
 try { const s = JSON.parse(localStorage.getItem(KEY) || 'null'); if (s && s.v === 1) st = Object.assign(blank(), s); } catch (e) { }
 const save = () => { try { localStorage.setItem(KEY, JSON.stringify(st)); } catch (e) { } };
@@ -624,6 +732,10 @@ function lvOf(p) {
   return { n, name: LVN[Math.min(n, LVN.length) - 1], lo: 50 * n * (n - 1), hi: 50 * (n + 1) * n };
 }
 function daysLeft() { const t = new Date(); t.setHours(0, 0, 0, 0); return Math.round((EXAM - t) / 864e5); }
+const nm = () => (st.name || 'Nícol').trim() || 'Nícol';
+const goalDays = () => Object.values(st.days || {}).filter(n => n >= GOAL).length;
+const steps = () => Math.min(TRAIL.TOTAL, goalDays());
+const STATION_MSG = { 10: '¡Cruzó el Puente del Parapetí!', 20: '¡Llegó a la mitad del camino!', 30: 'Llegó al Mirador de la serranía: ya se ve la ESFM.', 40: '¡Llegó a la ESFM Camiri! Ahora a mantener el ritmo hasta el examen.' };
 function frase() { const t = new Date(), y = new Date(t.getFullYear(), 0, 0); return FRASES[Math.floor((t - y) / 864e5) % FRASES.length]; }
 
 // ── Sonido y vibración
@@ -751,9 +863,13 @@ function est() {
 const mark = () => ({ lv: lvOf(st.pts).n, g: today() >= GOAL });
 function cele(c) { S.dlg = { cele: c }; render(); SND.win(); buzz([25, 60, 25]); FX.rain(); }
 function milestone(b) {
-  const L = lvOf(st.pts), sk = streak();
-  if (L.n > b.lv) return cele({ t: '¡Subiste de nivel!', big: `Nivel ${L.n}`, sub: L.name, m: 'Cada respuesta te acerca a la Normal. Sigue así.' });
-  if (!b.g && today() >= GOAL) return cele({ t: '¡Meta del día cumplida!', big: `${GOAL} preguntas`, sub: `${pl(sk, 'día')} de racha`, m: 'Cada día más cerca. Mañana, otra vez.' });
+  const L = lvOf(st.pts), sk = streak(), n = nm(), up = L.n > b.lv;
+  if (!b.g && today() >= GOAL) {
+    const raw = goalDays(), p = Math.min(TRAIL.TOTAL, raw), extra = up ? `Además subiste al nivel ${L.n}: ${L.name}. ` : '';
+    if (raw > TRAIL.TOTAL) return cele({ t: `¡Meta del día cumplida, ${n}!`, big: '¡Ya en la ESFM!', sub: 'Hoy sumaste otro día de preparación para el examen.', m: `${extra}${pl(sk, 'día')} de racha. Cada día más cerca.` });
+    return cele({ t: `¡Meta del día cumplida, ${n}!`, big: `Paso ${p} de ${TRAIL.TOTAL}`, sub: STATION_MSG[p] || `${n} avanzó un paso en su camino a la ESFM.`, m: `${extra}${pl(sk, 'día')} de racha. Cada día más cerca.` });
+  }
+  if (up) return cele({ t: `¡Subiste de nivel, ${n}!`, big: `Nivel ${L.n}`, sub: L.name, m: 'Cada respuesta te acerca a la Normal. Sigue así.' });
 }
 function fxAnswer(ok, pts, root) {
   if (!root) return;
@@ -918,6 +1034,27 @@ function areaBars() {
     return `<div class="abar"><span class="an">${esc(AREAS[a].n)}</span><span class="av">${A.n ? p + ' %' : '—'}</span><span class="track"><i class="${AREAS[a].v}" style="width:${A.n ? p : 0}%"></i></span><span class="ac">${A.n ? `${A.ok} de ${A.n} correctas` : 'Sin respuestas todavía'}</span></div>`;
   }).join('')}</div>`;
 }
+function trailBand() {
+  const n = nm(), p = steps(), td = today(), dl = daysLeft();
+  const hoy = td >= GOAL ? 'hoy ya avanzó' : `hoy: ${Math.min(td, GOAL)}/${GOAL} para avanzar`;
+  return `<section class="in trailw"><div class="thead"><h2>El camino de ${esc(n)} a la ESFM</h2><p class="tmeta"><b>Paso ${p} de ${TRAIL.TOTAL}</b> · ${hoy}${dl > 0 ? ` · ${dl} días para el examen (fecha estimada: 19 de enero)` : ''}</p></div><div class="trail" id="trail">${TRAIL.svg(p, esc(n))}</div><p class="note tnote">Cada día que cumples la meta de ${GOAL} preguntas, ${esc(n)} avanza un paso. Son ${TRAIL.TOTAL} pasos hasta la ESFM.</p></section>`;
+}
+function walk() {
+  const tr = $('#trail'); if (!tr) return;
+  const w = tr.querySelector('.walker'), p = steps();
+  const sc = tr.scrollWidth / TRAIL.W, [nx] = TRAIL.P(p / TRAIL.TOTAL);
+  tr.scrollLeft = Math.max(0, nx * sc - tr.clientWidth / 2);
+  if (S.dlg) return;
+  const from = Math.min(typeof st.walked === 'number' ? st.walked : p, p);
+  let calm = false; try { calm = matchMedia('(prefers-reduced-motion: reduce)').matches; } catch (e) { }
+  if (w && from < p && !calm && w.animate) {
+    const r = tr.getBoundingClientRect(), away = r.top < 0 || r.bottom > innerHeight, delay = away ? 500 : 150;
+    if (away) tr.scrollIntoView({ behavior: 'smooth', block: 'center' });
+    const fr = []; for (let i = from; i <= p; i++) { const [x, y] = TRAIL.P(i / TRAIL.TOTAL); fr.push({ transform: `translate(${x}px, ${y - 2}px)` }); }
+    try { w.animate(fr, { duration: Math.min(4000, 700 + (p - from) * 450), delay, easing: 'ease-in-out', fill: 'backwards' }); setTimeout(() => SND.combo(), delay); } catch (e) { }
+  }
+  if (st.walked !== p) { st.walked = p; save(); }
+}
 function week() {
   const d = new Date(); d.setDate(d.getDate() - 6); let h = '';
   for (let i = 0; i < 7; i++) {
@@ -932,13 +1069,13 @@ function hist() {
   return `<h3>Tus simulacros</h3><ol class="hist">${st.hist.slice(0, 6).map(h => `<li><span>${esc(new Date(h.t).toLocaleDateString('es-BO', { day: 'numeric', month: 'short' }))} · ${h.m === 'sim' ? 'Completo' : 'Mini'}</span><b>${pct(h.ok, h.n)} de 100</b></li>`).join('')}</ol>`;
 }
 function vHome() {
-  const wn = Object.keys(st.wrong).length, dl = daysLeft();
+  const wn = Object.keys(st.wrong).length;
   const weak = Object.entries(st.sub).filter(([, v]) => v.n >= 3).map(([k, v]) => [k, pct(v.ok, v.n)]).filter(x => x[1] < 80).sort((a, b) => a[1] - b[1]).slice(0, 3);
-  const inst = S.canInstall && !standalone() ? '<div class="in inst"><p><span><b>Instala «Más cerca» en tu celular:</b> abre a pantalla completa y funciona sin internet.</span><button class="btn sm" data-act="install">' + I.down + 'Instalar</button></p></div>' : '';
-  return `<header class="top in"><div class="tools">${sndBtn()}</div><div class="ttl"><h1>Cada día más cerca</h1><p class="lead">Tu entrenamiento para entrar a la Normal de Camiri</p><p class="daily">${esc(frase())}</p>${dl > 0 ? `<p class="cd"><b>${dl}</b> días para el examen <span>· fecha estimada: 19 de enero</span></p>` : ''}</div>${hud()}</header>${inst}
+  const inst = S.canInstall && !standalone() ? '<div class="in inst"><p><span><b>Instala «Nícol avanza» en tu celular:</b> abre a pantalla completa y funciona sin internet.</span><button class="btn sm" data-act="install">' + I.down + 'Instalar</button></p></div>' : '';
+  return `<header class="top in"><div class="tools">${sndBtn()}</div><div class="ttl"><p class="hola">¡Hola, ${esc(nm())}!</p><h1>Cada día más cerca</h1><p class="lead">Tu entrenamiento para entrar a la Normal de Camiri</p><p class="daily">${esc(frase())}</p></div>${hud()}</header>${inst}${trailBand()}
 <section class="in hero"><div class="board" id="quick">${quickCard()}</div><div class="modes"><h2>Elige cómo practicar</h2><div class="mgrid">${tiles(wn)}</div></div></section>
 <section class="in prog"><div class="sheet">${sheet(est())}</div><div class="stats">${areaBars()}${weak.length ? `<p class="weak">Para reforzar: ${weak.map(([k, p]) => `<b>${esc(k)}</b> ${p} %`).join(' · ')}</p>` : ''}${week()}${hist()}</div></section>
-<footer class="in foot"><p>Preguntas de práctica elaboradas con la estructura del repositorio oficial 2026 del Ministerio de Educación; no son las preguntas oficiales. Los textos de lectura y sus cifras son ilustrativos. Tu progreso se guarda en este dispositivo: usa «Copiar mi progreso» para llevarlo a otro.</p><div class="flinks"><button class="lnk" data-act="export">Copiar mi progreso</button><button class="lnk" data-act="import">Pegar un progreso</button><button class="lnk" data-act="reset">Reiniciar progreso</button></div></footer>`;
+<footer class="in foot"><p>Preguntas de práctica elaboradas con la estructura del repositorio oficial 2026 del Ministerio de Educación; no son las preguntas oficiales. Los textos de lectura y sus cifras son ilustrativos. Tu progreso se guarda en este dispositivo: usa «Copiar mi progreso» para llevarlo a otro.</p><div class="flinks"><button class="lnk" data-act="rename">Cambiar nombre</button><button class="lnk" data-act="export">Copiar mi progreso</button><button class="lnk" data-act="import">Pegar un progreso</button><button class="lnk" data-act="reset">Reiniciar progreso</button></div></footer>`;
 }
 const qbar = (t, right = '', back = 'home', bl = '‹ Inicio') => `<div class="qbar"><div class="in"><button class="back" data-act="${back}">${bl}</button><b class="qt">${esc(t)}</b><span class="right">${right}${sndBtn()}</span></div></div>`;
 function vPick() {
@@ -974,9 +1111,10 @@ function vQuiz() {
   return `${qbar(z.label, right, 'exit', '‹ Salir')}<section class="in quiz"><div class="pline${z.mode === 'reto' ? ' hot' : ''}"><i style="width:${pw}%"></i></div><p class="count">${prog}</p>${text}<div class="board">${card(it, M.fb, 'z')}</div><div class="nav">${nav}</div>${endl ? `<p class="endl">${endl}</p>` : ''}</section>`;
 }
 function verdict(sc) {
-  if (sc >= META) return 'Nivel competitivo: mantén este ritmo.';
-  if (sc >= 70) return 'Vas bien, pero en 2026 compitieron más de 90 mil postulantes por 3.010 plazas: busca unos puntos más.';
-  return 'Toca reforzar: revisa tus errores y practica por ámbito. Cada día más cerca.';
+  const n = nm();
+  if (sc >= META) return `${n}, estás en nivel competitivo: mantén este ritmo.`;
+  if (sc >= 70) return `${n}, vas bien, pero en 2026 compitieron más de 90 mil postulantes por 3.010 plazas: busca unos puntos más.`;
+  return `${n}, toca reforzar: revisa tus errores y practica por ámbito. Cada día más cerca.`;
 }
 function vResult() {
   const r = S.res, M = MODES[r.mode], sc = pct(r.ok, r.n);
@@ -1001,6 +1139,9 @@ function vDlg() {
     const c = d.cele;
     return box(`<div class="cele"><p class="ct">${esc(c.t)}</p><p class="cb">${esc(c.big)}</p><p class="cs">${esc(c.sub)}</p><p class="cm">${esc(c.m)}</p><button class="btn" data-act="dclose">¡Sigamos!</button></div>`, c.t);
   }
+  if (d.rename) {
+    return box(`<h2>¿Para quién es la app?</h2><p class="note">Este nombre aparece en el saludo, en el camino y en las celebraciones.</p><input id="nmi" class="nmi" maxlength="18" enterkeyhint="done" autocomplete="off" value="${esc(nm())}"><div class="drow"><button class="btn ghost" data-act="dclose">Cancelar</button><button class="btn" data-act="savename">Guardar</button></div>`, 'Cambiar nombre');
+  }
   if (d.code !== undefined) {
     const imp = d.code === '';
     return box(`<h2>${imp ? 'Pegar un progreso' : 'Tu código de progreso'}</h2><p class="note">${imp ? 'Pega aquí el código que copiaste en el otro dispositivo. Reemplazará el progreso de este.' : 'No se pudo copiar automáticamente. Selecciona todo el texto, cópialo y pégalo en el otro dispositivo con «Pegar un progreso».'}</p><textarea id="code" class="code" rows="5" spellcheck="false"${imp ? '' : ' readonly'}>${esc(d.code)}</textarea><div class="drow"><button class="btn ghost" data-act="dclose">Cerrar</button>${imp ? '<button class="btn" data-act="doimport">Importar</button>' : ''}</div>`, 'Código de progreso');
@@ -1012,6 +1153,7 @@ function render() {
   app.innerHTML = v === 'quiz' && S.quiz ? vQuiz() : v === 'result' && S.res ? vResult() : v === 'pick' ? vPick() : v === 'guide' ? vGuide() : vHome();
   if (v === 'guide') $('#gslot').append($('#tpl-guide').content.cloneNode(true));
   if (S.dlg) app.insertAdjacentHTML('beforeend', vDlg());
+  if (v === 'home') requestAnimationFrame(walk);
 }
 
 // ── Exportar e importar progreso
@@ -1062,14 +1204,17 @@ app.addEventListener('click', e => {
       if (!o) { toast('Ese código no es válido. Cópialo completo, desde MASCERCA1:'); return; }
       st = Object.assign(blank(), o); save(); S.dlg = null; S.quick = null; render(); toast('¡Progreso importado!'); SND.win(); return;
     }
+    case 'rename': S.dlg = { rename: true }; render(); setTimeout(() => $('#nmi')?.select(), 30); return;
+    case 'savename': { const v = ($('#nmi')?.value || '').trim().slice(0, 18); if (!v) { toast('Escribe un nombre.'); return; } st.name = v; save(); S.dlg = null; render(); toast(`¡Listo, ${v}! Vamos por la ESFM.`); return; }
     case 'reset': S.dlg = { t: '¿Reiniciar tu progreso?', m: 'Se borrarán tus puntos, racha, estadísticas, errores e historial de simulacros en este dispositivo.', yes: 'Reiniciar', act: 'doreset' }; break;
-    case 'doreset': { const snd = st.snd; st = blank(); st.snd = snd; save(); S.dlg = null; S.quick = null; S.qs = 0; break; }
+    case 'doreset': { const snd = st.snd, name = st.name; st = blank(); st.snd = snd; st.name = name; save(); S.dlg = null; S.quick = null; S.qs = 0; break; }
     case 'reload': location.reload(); return;
     default: return;
   }
   render();
 });
 D.addEventListener('keydown', e => {
+  if (S.dlg && S.dlg.rename && e.key === 'Enter' && e.target.id === 'nmi') { e.preventDefault(); $('[data-act="savename"]')?.click(); return; }
   if (e.altKey || e.ctrlKey || e.metaKey || e.target.closest?.('input,textarea,select')) return;
   if (S.dlg) { if (e.key === 'Escape') { S.dlg = null; render(); } return; }
   const k = e.key.length === 1 ? Math.max('1234'.indexOf(e.key), 'abcd'.indexOf(e.key.toLowerCase())) : -1;
@@ -1080,7 +1225,7 @@ D.addEventListener('keydown', e => {
   if (e.key === 'ArrowLeft' && MODES[S.quiz.mode].exam && S.quiz.i > 0) { S.quiz.i--; render(); }
 });
 addEventListener('beforeinstallprompt', e => { e.preventDefault(); installEv = e; S.canInstall = true; if (S.view === 'home' && !S.dlg && BANK.length) render(); });
-addEventListener('appinstalled', () => { installEv = null; S.canInstall = false; toast('¡Listo! Ya tienes «Más cerca» en tu celular.'); if (S.view === 'home' && BANK.length) render(); });
+addEventListener('appinstalled', () => { installEv = null; S.canInstall = false; toast(`¡Listo! Ya tienes «Nícol avanza» en tu celular.`); if (S.view === 'home' && BANK.length) render(); });
 
 // ── Arranque
 window.claude?.hot?.snapshot?.(() => ({ view: S.view === 'result' ? 'home' : S.view, quiz: S.quiz, quick: S.quick }));

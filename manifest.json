@@ -1,7 +1,7 @@
 {
-  "name": "Cada día más cerca · Prepa ESFM",
-  "short_name": "Más cerca",
-  "description": "Juego de práctica para el examen de ingreso a la Normal de Camiri (ESFM 2027): simulacros, retos y repaso de errores.",
+  "name": "Nícol, cada día más cerca",
+  "short_name": "Nícol avanza",
+  "description": "La app de Nícol para entrar a la Normal de Camiri (ESFM 2027): cada día de práctica es un paso más en su camino a la ESFM.",
   "lang": "es-BO",
   "id": "./",
   "start_url": "./",
