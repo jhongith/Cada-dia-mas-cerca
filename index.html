@@ -1846,7 +1846,7 @@ async function famSync() {
   } finally { famBusy = false; famSchedule(); }
 }
 function famMerge(d) {
-  const prev = S.fam.d, nuevos = (d.mensajes || []).filter(m => m.id > (S.fam.last || 0));
+  const prev = S.fam.d, prevRol = st.fam.rol, nuevos = (d.mensajes || []).filter(m => m.id > (S.fam.last || 0));
   if (nuevos.length) { S.fam.msgs = S.fam.msgs.concat(nuevos).slice(-150); S.fam.last = S.fam.msgs[S.fam.msgs.length - 1].id; }
   S.fam.d = d;
   Object.assign(st.fam, { rol: d.yo.rol, nombre: d.yo.nombre, miembro: d.yo.id, codigo: d.codigo });
@@ -1864,6 +1864,13 @@ function famMerge(d) {
     const abierto = famReto();
     if (abierto && abierto.estado === 'sala' && abierto.creador !== st.fam.miembro && !(prev.retos || []).some(r => r.id === abierto.id)) SND.combo();
   }
+  // the role of this phone changed (student <-> family): the whole screen is different, so rebuild it
+  if (prevRol && prevRol !== d.yo.rol) {
+    if (S.dlg && (S.dlg.famjoin || S.dlg.famnoes)) S.dlg = null;
+    render();
+    toast(d.yo.rol === 'estudiante' ? `Ahora este es el celular de ${d.yo.nombre}: aquí suma su avance y recibe sus premios.` : 'Este celular ahora es de la familia.');
+    return;
+  }
   famPaint();
 }
 async function famKidSync(d) {
@@ -1874,6 +1881,11 @@ async function famKidSync(d) {
   let changed = false;
   mine.forEach(r => {
     let v = st.vales.find(x => x.id === r.id);
+    if (!v && r.clave !== 'R') {
+      // the same prize was also earned on this phone before it became the student's: keep one voucher, the one the family sees
+      v = st.vales.find(x => x.k === r.clave && !byId[x.id]);
+      if (v) { Object.assign(v, { id: r.id, n: r.dueno, p: r.premio, r: r.motivo, d: r.fecha, c: r.codigo }); changed = true; }
+    }
     if (!v) { v = { id: r.id, k: r.clave, n: r.dueno, p: r.premio, r: r.motivo, d: r.fecha, c: r.codigo, x: null }; st.vales.push(v); changed = true; }
     if (r.canjeado && !v.x) {
       v.x = String(r.canjeado).slice(0, 10); v.por = r.por || ''; changed = true;

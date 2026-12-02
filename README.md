@@ -16,7 +16,7 @@ La app de Nicol para prepararse al examen de ingreso a la Normal de Camiri (ESFM
   - Nicol se une desde su propio celular con «Tengo un código» y marcando «Soy Nicol: este es mi celular». Cada grupo admite un solo celular de estudiante.
   - Si el grupo se creó por error en el celular de otra persona, en «Familia» › «Personas» se toca «¿Este no es el celular de Nicol?» y ese perfil pasa a ser de la familia.
   - **Fotos de perfil:** cada persona pone o cambia su foto y su nombre en «Familia» › «Personas». La foto se recorta y se achica en el celular, y solo la ve la familia; no se publica en la app ni en este repositorio.
-- **Servidor:** Supabase (proyecto `nicol-avanza`). Las tablas están cerradas y la app usa solo funciones que validan un token secreto por celular; el esquema está en `server/001_familia.sql` y `server/002_fotos_roles.sql`.
+- **Servidor:** Supabase (proyecto `nicol-avanza`). Las tablas están cerradas y la app usa solo funciones que validan un token secreto por celular; el esquema está en la carpeta `server/` (archivos `001` a `003`, en orden). Cada estudiante tiene un solo vale por premio.
 - **Música de fondo:** suave, generada por la app (sin archivos de audio); se prende o apaga con el botón de la nota musical y se pausa al salir de la app.
 - 60 preguntas de habilidades socioemocionales (antes 30).
 - El nombre se puede cambiar con «Cambiar nombre», al pie de la pantalla de inicio.
